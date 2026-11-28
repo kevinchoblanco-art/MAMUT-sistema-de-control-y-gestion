@@ -89,7 +89,7 @@ namespace MAMUT
 
         private void gESTIONDEPROVEEDORESToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            GESTION_PROVEEDORES gest_proveedores = new GESTION_PROVEEDORES();
+            PROVEEDORES gest_proveedores = new PROVEEDORES();
             gest_proveedores.ShowDialog();
         }
 

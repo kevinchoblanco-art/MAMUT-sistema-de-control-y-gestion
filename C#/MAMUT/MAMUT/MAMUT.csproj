@@ -159,12 +159,6 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="CONEXION_BD.cs" />
-    <Compile Include="GESTION_PROVEEDORES.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="GESTION_PROVEEDORES.Designer.cs">
-      <DependentUpon>GESTION_PROVEEDORES.cs</DependentUpon>
-    </Compile>
     <Compile Include="GEST_REPORTES.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -203,6 +197,12 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PROVEEDORES.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PROVEEDORES.Designer.cs">
+      <DependentUpon>PROVEEDORES.cs</DependentUpon>
+    </Compile>
     <Compile Include="REPORTAR.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -245,6 +245,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="PROVEEDORES.resx">
+      <DependentUpon>PROVEEDORES.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="REPORTAR.resx">
       <DependentUpon>REPORTAR.cs</DependentUpon>
     </EmbeddedResource>
