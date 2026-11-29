@@ -36,9 +36,6 @@
             this.cERRARSESIONToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.sALIRToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mANTENIMIENTOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.gESTIONJDELOTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.gESTIONDEPERSONALToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.gESTIONDEMOVIMIENTOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.gESTIONDEREPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.gESTIONDEPROVEEDORESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.aYUDAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -47,7 +44,6 @@
             this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.qUEESUNMOVIMIENTOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lOSREPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.btnMATERIAL = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.btnLOTES_CAUCHO = new System.Windows.Forms.Button();
@@ -66,6 +62,7 @@
             this.apellidoM = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.REPORT = new System.Windows.Forms.Button();
+            this.rEPORTARERRORDELSISTEMAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -129,32 +126,11 @@
             // mANTENIMIENTOToolStripMenuItem
             // 
             this.mANTENIMIENTOToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.gESTIONJDELOTESToolStripMenuItem,
-            this.gESTIONDEPERSONALToolStripMenuItem,
-            this.gESTIONDEMOVIMIENTOSToolStripMenuItem,
             this.gESTIONDEREPORTESToolStripMenuItem,
             this.gESTIONDEPROVEEDORESToolStripMenuItem});
             this.mANTENIMIENTOToolStripMenuItem.Name = "mANTENIMIENTOToolStripMenuItem";
             this.mANTENIMIENTOToolStripMenuItem.Size = new System.Drawing.Size(114, 20);
             this.mANTENIMIENTOToolStripMenuItem.Text = "MANTENIMIENTO";
-            // 
-            // gESTIONJDELOTESToolStripMenuItem
-            // 
-            this.gESTIONJDELOTESToolStripMenuItem.Name = "gESTIONJDELOTESToolStripMenuItem";
-            this.gESTIONJDELOTESToolStripMenuItem.Size = new System.Drawing.Size(220, 22);
-            this.gESTIONJDELOTESToolStripMenuItem.Text = "GESTION DE LOTES";
-            // 
-            // gESTIONDEPERSONALToolStripMenuItem
-            // 
-            this.gESTIONDEPERSONALToolStripMenuItem.Name = "gESTIONDEPERSONALToolStripMenuItem";
-            this.gESTIONDEPERSONALToolStripMenuItem.Size = new System.Drawing.Size(220, 22);
-            this.gESTIONDEPERSONALToolStripMenuItem.Text = "GESTION DE PERSONAL";
-            // 
-            // gESTIONDEMOVIMIENTOSToolStripMenuItem
-            // 
-            this.gESTIONDEMOVIMIENTOSToolStripMenuItem.Name = "gESTIONDEMOVIMIENTOSToolStripMenuItem";
-            this.gESTIONDEMOVIMIENTOSToolStripMenuItem.Size = new System.Drawing.Size(220, 22);
-            this.gESTIONDEMOVIMIENTOSToolStripMenuItem.Text = "GESTION DE MOVIMIENTOS";
             // 
             // gESTIONDEREPORTESToolStripMenuItem
             // 
@@ -213,12 +189,6 @@
             this.lOSREPORTESToolStripMenuItem.Name = "lOSREPORTESToolStripMenuItem";
             this.lOSREPORTESToolStripMenuItem.Size = new System.Drawing.Size(266, 22);
             this.lOSREPORTESToolStripMenuItem.Text = "LOS REPORTES";
-            // 
-            // rEPORTARERRORDELSISTEMAToolStripMenuItem
-            // 
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Name = "rEPORTARERRORDELSISTEMAToolStripMenuItem";
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Size = new System.Drawing.Size(240, 22);
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Text = "REPORTAR ERROR DEL SISTEMA";
             // 
             // btnMATERIAL
             // 
@@ -390,6 +360,12 @@
             this.REPORT.UseVisualStyleBackColor = true;
             this.REPORT.Click += new System.EventHandler(this.REPORT_Click);
             // 
+            // rEPORTARERRORDELSISTEMAToolStripMenuItem
+            // 
+            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Name = "rEPORTARERRORDELSISTEMAToolStripMenuItem";
+            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Size = new System.Drawing.Size(240, 22);
+            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Text = "REPORTAR ERROR DEL SISTEMA";
+            // 
             // MAIN_MENU
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -462,12 +438,9 @@
         private System.Windows.Forms.Label apellidoM;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.ToolStripMenuItem mANTENIMIENTOToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem gESTIONJDELOTESToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem gESTIONDEPERSONALToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem gESTIONDEMOVIMIENTOSToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem gESTIONDEREPORTESToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem rEPORTARERRORDELSISTEMAToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem gESTIONDEPROVEEDORESToolStripMenuItem;
         private System.Windows.Forms.Button REPORT;
+        private System.Windows.Forms.ToolStripMenuItem rEPORTARERRORDELSISTEMAToolStripMenuItem;
     }
 }

@@ -1,4 +1,6 @@
-﻿using System;
+﻿//KEVIN CHOQUETARQUI BLANCO
+
+using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Linq;
@@ -10,7 +12,7 @@ namespace SistemaLogin
     public class ConexionBD
     {
         private static string cadena =
-            @"Server=DESKTOP-0TTAEMV;
+            @"Server=AFK®25;
             Database=MAMUT;
             Integrated Security=True;
             TrustServerCertificate=True;";

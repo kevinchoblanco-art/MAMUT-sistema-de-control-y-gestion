@@ -1,4 +1,6 @@
-﻿using SistemaLogin;
+﻿//HENRY OMAR MAMANI HUANCA
+
+using SistemaLogin;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;

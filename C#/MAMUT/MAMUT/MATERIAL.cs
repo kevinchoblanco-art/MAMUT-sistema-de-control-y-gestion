@@ -1,4 +1,6 @@
-﻿using SistemaLogin;
+﻿//GIOVANI VICTOR MAYTA CHURA	
+
+using SistemaLogin;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
