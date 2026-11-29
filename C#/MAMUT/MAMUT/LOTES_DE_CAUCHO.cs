@@ -1,4 +1,4 @@
-﻿//
+﻿//JOSE ARMANDO ARAJA GUTIERREZ
 
 using SistemaLogin;
 using System;
