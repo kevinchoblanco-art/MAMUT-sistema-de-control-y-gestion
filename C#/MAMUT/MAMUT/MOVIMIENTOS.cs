@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SistemaLogin;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -8,8 +9,6 @@ namespace MAMUT
 {
     public partial class MOVIMIENTOS : Form
     {
-        private readonly string cadenaConexion = "Data Source=DESKTOP-0TTAEMV;Initial Catalog=MAMUT;Integrated Security=True;TrustServerCertificate=True;";
-
         public MOVIMIENTOS()
         {
             InitializeComponent();
@@ -20,8 +19,9 @@ namespace MAMUT
         {
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
+                    con.Open();
                     SqlDataAdapter da = new SqlDataAdapter("SELECT * FROM MOVIMIENTO", con);
                     DataTable dt = new DataTable();
                     da.Fill(dt);
@@ -34,22 +34,34 @@ namespace MAMUT
             }
         }
 
+        private DataTable ObtenerEsquemaTabla(SqlConnection con)
+        {
+            SqlDataAdapter da = new SqlDataAdapter("SELECT TOP 0 * FROM MOVIMIENTO", con);
+            DataTable schema = new DataTable();
+            da.FillSchema(schema, SchemaType.Source);
+            return schema;
+        }
+
         private void btnGuardar_Click(object sender, EventArgs e)
         {
+            if (!decimal.TryParse(txtCantidad_Movimiento.Text, out decimal cantidad))
+            {
+                MessageBox.Show("Ingresa una cantidad numérica válida.");
+                return;
+            }
+
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
-                    SqlDataAdapter da = new SqlDataAdapter("SELECT TOP 0 * FROM MOVIMIENTO", con);
-                    DataTable schema = new DataTable();
-                    da.FillSchema(schema, SchemaType.Source);
+                    DataTable schema = ObtenerEsquemaTabla(con);
 
                     object[] datos = {
                         txtId_movimiento.Text,
                         txtId_Lote.Text,
                         txtId_Personal.Text,
-                        decimal.Parse(txtCantidad_Movimiento.Text),
+                        cantidad,
                         dtcFecha_Movimiento.Value,
                         cbx_Movimiento.Text
                     };
@@ -59,6 +71,7 @@ namespace MAMUT
 
                     using (SqlCommand cmd = new SqlCommand("", con))
                     {
+                        // Si la primera columna es IDENTITY, se omite en el INSERT
                         int inicio = schema.Columns[0].AutoIncrement ? 1 : 0;
                         for (int i = inicio; i < schema.Columns.Count && i < datos.Length; i++)
                         {
@@ -87,22 +100,30 @@ namespace MAMUT
             if (string.IsNullOrWhiteSpace(id) && dtgMovimientos.CurrentRow != null)
                 id = dtgMovimientos.CurrentRow.Cells[0].Value?.ToString();
 
-            if (string.IsNullOrWhiteSpace(id)) return;
+            if (string.IsNullOrWhiteSpace(id))
+            {
+                MessageBox.Show("Selecciona un movimiento de la tabla primero.");
+                return;
+            }
+
+            if (!decimal.TryParse(txtCantidad_Movimiento.Text, out decimal cantidad))
+            {
+                MessageBox.Show("Ingresa una cantidad numérica válida.");
+                return;
+            }
 
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
-                    SqlDataAdapter da = new SqlDataAdapter("SELECT TOP 0 * FROM MOVIMIENTO", con);
-                    DataTable schema = new DataTable();
-                    da.FillSchema(schema, SchemaType.Source);
+                    DataTable schema = ObtenerEsquemaTabla(con);
 
                     object[] datos = {
                         id,
                         txtId_Lote.Text,
                         txtId_Personal.Text,
-                        decimal.Parse(txtCantidad_Movimiento.Text),
+                        cantidad,
                         dtcFecha_Movimiento.Value,
                         cbx_Movimiento.Text
                     };
@@ -139,17 +160,22 @@ namespace MAMUT
             if (string.IsNullOrWhiteSpace(id) && dtgMovimientos.CurrentRow != null)
                 id = dtgMovimientos.CurrentRow.Cells[0].Value?.ToString();
 
-            if (string.IsNullOrWhiteSpace(id)) return;
+            if (string.IsNullOrWhiteSpace(id))
+            {
+                MessageBox.Show("Selecciona un movimiento de la tabla primero.");
+                return;
+            }
+
+            if (MessageBox.Show("¿Seguro que deseas eliminar este movimiento?", "Confirmar",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
+                return;
 
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
-                    SqlDataAdapter da = new SqlDataAdapter("SELECT TOP 0 * FROM MOVIMIENTO", con);
-                    DataTable schema = new DataTable();
-                    da.FillSchema(schema, SchemaType.Source);
-                    string colId = schema.Columns[0].ColumnName;
+                    string colId = ObtenerEsquemaTabla(con).Columns[0].ColumnName;
 
                     using (SqlCommand cmd = new SqlCommand($"DELETE FROM MOVIMIENTO WHERE [{colId}] = @id", con))
                     {
