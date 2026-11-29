@@ -1,4 +1,7 @@
-﻿using System;
+﻿//DEYVID JHON ALARCON LINARES 
+
+using SistemaLogin;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -8,17 +11,15 @@ namespace MAMUT
 {
     public partial class USUARIOS : Form
     {
-        private readonly string cadenaConexion = "Data Source=DESKTOP-0TTAEMV;Initial Catalog=MAMUT;Integrated Security=True;TrustServerCertificate=True;";
-
         public USUARIOS()
         {
             InitializeComponent();
             txtContraseña.UseSystemPasswordChar = true;
-            CargarUsuarios();
         }
 
         private void USUARIOS_Load(object sender, EventArgs e)
         {
+            checactivo.Text = checactivo.Checked ? "ACTIVO" : "INACTIVO";
             CargarUsuarios();
         }
 
@@ -26,21 +27,21 @@ namespace MAMUT
         {
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
-                    string query = "SELECT * FROM PERSONAL";
-                    SqlDataAdapter da = new SqlDataAdapter(query, con);
+                    con.Open();
+                    SqlDataAdapter da = new SqlDataAdapter("SELECT * FROM PERSONAL", con);
                     DataTable dt = new DataTable();
                     da.Fill(dt);
 
                     dtgUsuarios.AutoGenerateColumns = true;
-                    dtgUsuarios.Columns.Clear();
                     dtgUsuarios.DataSource = dt;
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error al cargar datos de SQL Server:\n" + ex.Message, "Error de Base de Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Error al cargar datos de SQL Server:\n" + ex.Message,
+                    "Error de Base de Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -56,14 +57,14 @@ namespace MAMUT
         {
             return new object[]
             {
-                txtId_Persona.Text,
-                txtNombre.Text,
-                txtApellido_Paterno.Text,
-                txtApellido_Materno.Text,
-                cmbCargo.Text,
-                txtUsuario.Text,
-                txtContraseña.Text,
-                checactivo.Checked
+            txtId_Persona.Text,
+            txtNombre.Text,
+            txtApellido_Paterno.Text,
+            txtApellido_Materno.Text,
+            cmbCargo.Text,
+            txtUsuario.Text,
+            txtContraseña.Text,
+            checactivo.Checked
             };
         }
 
@@ -71,7 +72,7 @@ namespace MAMUT
         {
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
                     DataTable schema = ObtenerEsquemaTabla(con);
@@ -82,7 +83,6 @@ namespace MAMUT
 
                     using (SqlCommand cmd = new SqlCommand("", con))
                     {
-                        // Si la primera columna es autoincremental (IDENTITY), se omite en el INSERT
                         int inicio = schema.Columns[0].AutoIncrement ? 1 : 0;
 
                         for (int i = inicio; i < schema.Columns.Count && i < datos.Length; i++)
@@ -117,7 +117,7 @@ namespace MAMUT
 
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
                     DataTable schema = ObtenerEsquemaTabla(con);
@@ -152,7 +152,6 @@ namespace MAMUT
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            // Toma el ID de la caja de texto o directamente de la fila seleccionada en la tabla
             string id = txtId_Persona.Text;
             if (string.IsNullOrWhiteSpace(id) && dtgUsuarios.CurrentRow != null)
             {
@@ -165,15 +164,20 @@ namespace MAMUT
                 return;
             }
 
-            if (MessageBox.Show("¿Seguro que deseas eliminar este usuario?", "Confirmar", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
+            if (MessageBox.Show("¿Seguro que deseas eliminar este usuario?", "Confirmar",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
                 return;
 
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
-                    using (SqlCommand cmd = new SqlCommand("DELETE FROM PERSONAL WHERE IdPersonal = @id", con))
+
+                    // El nombre de la columna ID se toma del esquema, no se escribe fijo
+                    string colId = ObtenerEsquemaTabla(con).Columns[0].ColumnName;
+
+                    using (SqlCommand cmd = new SqlCommand($"DELETE FROM PERSONAL WHERE [{colId}] = @id", con))
                     {
                         cmd.Parameters.AddWithValue("@id", id);
                         cmd.ExecuteNonQuery();
@@ -203,9 +207,6 @@ namespace MAMUT
             checactivo.Checked = false;
         }
 
-        private void chkMostrarContrasena_CheckedChanged(object sender, EventArgs e) =>
-            txtContraseña.UseSystemPasswordChar = !checMostrarContraseña.Checked;
-
         private void dgvUsuarios_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             if (e.RowIndex < 0) return;
@@ -219,7 +220,8 @@ namespace MAMUT
             txtContraseña.Text = f.Cells[6].Value?.ToString();
             if (f.Cells.Count > 7)
             {
-                checactivo.Checked = Convert.ToBoolean(f.Cells[7].Value ?? false);
+                object v = f.Cells[7].Value;
+                checactivo.Checked = v != null && v != DBNull.Value && Convert.ToBoolean(v);
             }
         }
 
@@ -230,9 +232,7 @@ namespace MAMUT
 
         private void checactivo_CheckedChanged(object sender, EventArgs e)
         {
-            {
-                checactivo.Text = checactivo.Checked ? "ACTIVO" : "INACTIVO";
-            }
+            checactivo.Text = checactivo.Checked ? "ACTIVO" : "INACTIVO";
         }
     }
 }
