@@ -66,7 +66,6 @@
             this.textUSUARIO.Name = "textUSUARIO";
             this.textUSUARIO.Size = new System.Drawing.Size(266, 20);
             this.textUSUARIO.TabIndex = 2;
-            this.textUSUARIO.Text = "a";
             // 
             // textCLAVE
             // 
