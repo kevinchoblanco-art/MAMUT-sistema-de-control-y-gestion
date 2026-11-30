@@ -221,6 +221,9 @@
     <EmbeddedResource Include="LOGIN.resx">
       <DependentUpon>LOGIN.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="LOTES_DE_CAUCHO.resx">
+      <DependentUpon>LOTES_DE_CAUCHO.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MAIN_MENU.resx">
       <DependentUpon>MAIN_MENU.cs</DependentUpon>
     </EmbeddedResource>

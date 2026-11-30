@@ -127,5 +127,10 @@ namespace MAMUT
         {
 
         }
+
+        private void textUSUARIO_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
