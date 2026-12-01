@@ -33,10 +33,7 @@
             this.GUARDAR = new System.Windows.Forms.Button();
             this.LIMPIAR = new System.Windows.Forms.Button();
             this.ELIMINAR = new System.Windows.Forms.Button();
-            this.textIDPROVEEDOR = new System.Windows.Forms.TextBox();
-            this.textIDPERSONAL = new System.Windows.Forms.TextBox();
             this.comboTIPO_MATERIAL = new System.Windows.Forms.ComboBox();
-            this.FECHA_RECEP = new System.Windows.Forms.DateTimePicker();
             this.textCANTIDADKG = new System.Windows.Forms.TextBox();
             this.rbdisponible = new System.Windows.Forms.RadioButton();
             this.rbenprocesso = new System.Windows.Forms.RadioButton();
@@ -51,6 +48,9 @@
             this.textbusqueda = new System.Windows.Forms.TextBox();
             this.label7 = new System.Windows.Forms.Label();
             this.ACTUALIZAR = new System.Windows.Forms.Button();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.DGBMATERIAL)).BeginInit();
             this.SuspendLayout();
             // 
@@ -104,22 +104,9 @@
             this.ELIMINAR.UseVisualStyleBackColor = true;
             this.ELIMINAR.Click += new System.EventHandler(this.ELIMINAR_Click);
             // 
-            // textIDPROVEEDOR
-            // 
-            this.textIDPROVEEDOR.Location = new System.Drawing.Point(30, 59);
-            this.textIDPROVEEDOR.Name = "textIDPROVEEDOR";
-            this.textIDPROVEEDOR.Size = new System.Drawing.Size(152, 20);
-            this.textIDPROVEEDOR.TabIndex = 5;
-            // 
-            // textIDPERSONAL
-            // 
-            this.textIDPERSONAL.Location = new System.Drawing.Point(33, 97);
-            this.textIDPERSONAL.Name = "textIDPERSONAL";
-            this.textIDPERSONAL.Size = new System.Drawing.Size(149, 20);
-            this.textIDPERSONAL.TabIndex = 6;
-            // 
             // comboTIPO_MATERIAL
             // 
+            this.comboTIPO_MATERIAL.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboTIPO_MATERIAL.FormattingEnabled = true;
             this.comboTIPO_MATERIAL.Items.AddRange(new object[] {
             "Neumatico usado",
@@ -131,14 +118,6 @@
             this.comboTIPO_MATERIAL.Size = new System.Drawing.Size(152, 21);
             this.comboTIPO_MATERIAL.TabIndex = 8;
             this.comboTIPO_MATERIAL.SelectedIndexChanged += new System.EventHandler(this.comboTIPO_MATERIAL_SelectedIndexChanged);
-            // 
-            // FECHA_RECEP
-            // 
-            this.FECHA_RECEP.Location = new System.Drawing.Point(30, 321);
-            this.FECHA_RECEP.Name = "FECHA_RECEP";
-            this.FECHA_RECEP.Size = new System.Drawing.Size(141, 20);
-            this.FECHA_RECEP.TabIndex = 9;
-            this.FECHA_RECEP.ValueChanged += new System.EventHandler(this.dateTimePicker1_ValueChanged);
             // 
             // textCANTIDADKG
             // 
@@ -176,7 +155,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(27, 43);
+            this.label2.Location = new System.Drawing.Point(27, 56);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(95, 13);
             this.label2.TabIndex = 12;
@@ -186,7 +165,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(30, 81);
+            this.label3.Location = new System.Drawing.Point(27, 97);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(82, 13);
             this.label3.TabIndex = 13;
@@ -224,6 +203,7 @@
             // 
             // combobusqueda
             // 
+            this.combobusqueda.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.combobusqueda.FormattingEnabled = true;
             this.combobusqueda.Items.AddRange(new object[] {
             "IdMaterial",
@@ -266,7 +246,7 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(9, 294);
+            this.label7.Location = new System.Drawing.Point(9, 298);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(202, 13);
             this.label7.TabIndex = 21;
@@ -282,11 +262,41 @@
             this.ACTUALIZAR.UseVisualStyleBackColor = true;
             this.ACTUALIZAR.Click += new System.EventHandler(this.btnactualizar_Click);
             // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Location = new System.Drawing.Point(141, 97);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(35, 13);
+            this.label8.TabIndex = 23;
+            this.label8.Text = "label8";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(87, 326);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(35, 13);
+            this.label9.TabIndex = 24;
+            this.label9.Text = "label9";
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Location = new System.Drawing.Point(141, 56);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(41, 13);
+            this.label10.TabIndex = 25;
+            this.label10.Text = "label10";
+            // 
             // MATERIAL
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(855, 497);
+            this.Controls.Add(this.label10);
+            this.Controls.Add(this.label9);
+            this.Controls.Add(this.label8);
             this.Controls.Add(this.ACTUALIZAR);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.textbusqueda);
@@ -300,11 +310,8 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.rbenprocesso);
             this.Controls.Add(this.rbdisponible);
-            this.Controls.Add(this.FECHA_RECEP);
             this.Controls.Add(this.comboTIPO_MATERIAL);
             this.Controls.Add(this.textCANTIDADKG);
-            this.Controls.Add(this.textIDPERSONAL);
-            this.Controls.Add(this.textIDPROVEEDOR);
             this.Controls.Add(this.ELIMINAR);
             this.Controls.Add(this.LIMPIAR);
             this.Controls.Add(this.GUARDAR);
@@ -326,10 +333,7 @@
         private System.Windows.Forms.Button GUARDAR;
         private System.Windows.Forms.Button LIMPIAR;
         private System.Windows.Forms.Button ELIMINAR;
-        private System.Windows.Forms.TextBox textIDPROVEEDOR;
-        private System.Windows.Forms.TextBox textIDPERSONAL;
         private System.Windows.Forms.ComboBox comboTIPO_MATERIAL;
-        private System.Windows.Forms.DateTimePicker FECHA_RECEP;
         private System.Windows.Forms.TextBox textCANTIDADKG;
         private System.Windows.Forms.RadioButton rbdisponible;
         private System.Windows.Forms.RadioButton rbenprocesso;
@@ -344,5 +348,8 @@
         private System.Windows.Forms.TextBox textbusqueda;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Button ACTUALIZAR;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label10;
     }
 }

@@ -2,16 +2,8 @@
 
 using SistemaLogin;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
 using System.Data.SqlClient;
-using System.Drawing;
-using System.Drawing.Text;
-using System.Linq;
-using System.Security.Cryptography;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace MAMUT
@@ -23,7 +15,7 @@ namespace MAMUT
         {
             InitializeComponent();
         }
-       
+
         private void ListarMateriales()
         {
             try
@@ -37,7 +29,7 @@ namespace MAMUT
                     {
                         DataTable tabla = new DataTable();
                         adaptador.Fill(tabla);
-                        DGBMATERIAL.DataSource = tabla; 
+                        DGBMATERIAL.DataSource = tabla;
                     }
                 }
             }
@@ -48,8 +40,47 @@ namespace MAMUT
         }
         private void MATERIAL_Load(object sender, EventArgs e)
         {
-            
+
             ListarMateriales();
+
+            label8.Text = contadores.id;
+            label9.Text = contadores.fecha;
+
+            CargarUltimoIdProveedor();
+        }
+
+        private void CargarUltimoIdProveedor()
+        {
+           
+            
+
+            string consulta = "SELECT TOP 1 IdProveedor FROM PROVEEDOR ORDER BY IdProveedor DESC";
+
+            try
+            {
+                using (SqlConnection conexion = ConexionBD.Conectar()) 
+                {
+                    conexion.Open();
+                    using (SqlCommand comando = new SqlCommand(consulta, conexion))
+                    {
+                        object resultado = comando.ExecuteScalar();
+
+                        if (resultado != null && resultado != DBNull.Value)
+                        {
+                            // Cambia "lblIdProveedor" por el nombre real de tu Label
+                            label10.Text = resultado.ToString();
+                        }
+                        else
+                        {
+                            label10.Text = "Sin registros";
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al obtener el ID de proveedor: " + ex.Message);
+            }
         }
         private void label1_Click(object sender, EventArgs e)
         {
@@ -66,9 +97,9 @@ namespace MAMUT
                         DGBMATERIAL.SelectedRows[0].Cells["IdMaterial"].Value);
 
                     DialogResult respuesta = MessageBox.Show("DESEA ELIMINAR EL REGISTRO SELECIONADO ?",
-                        "CONFIRMAR ELIMINACION",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+                        "CONFIRMAR ELIMINACION", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
-                    if(respuesta == DialogResult.No)
+                    if (respuesta == DialogResult.No)
                     {
                         return;
                     }
@@ -103,13 +134,13 @@ namespace MAMUT
 
         private void LIMPIAR_Click(object sender, EventArgs e)
         {
-            textIDPROVEEDOR.Clear();
-            textIDPERSONAL.Clear();
+
+
             textCANTIDADKG.Clear();
             comboTIPO_MATERIAL.SelectedIndex = -1;
             rbdisponible.Checked = false;
             rbenprocesso.Checked = false;
-            FECHA_RECEP.Value = DateTime.Now;
+
         }
 
         private void GUARDAR_Click(object sender, EventArgs e)
@@ -120,17 +151,17 @@ namespace MAMUT
                 {
                     conexion.Open();
                     string sql = "INSERT INTO MATERIAL " +
-                        "(IdProveedor, IdPersonal, TipoMaterial, Estado, CantidadKg, FechaRecep)"+
+                        "(IdProveedor, IdPersonal, TipoMaterial, Estado, CantidadKg, FechaRecep)" +
                         " VALUES (@idProv, @idPers, @tipo, @estado, @cant, @fecha)";
 
                     using (SqlCommand cmd = new SqlCommand(sql, conexion))
                     {
-                        cmd.Parameters.AddWithValue("@idProv", int.Parse(textIDPROVEEDOR.Text));
-                        cmd.Parameters.AddWithValue("@idPers", int.Parse(textIDPERSONAL.Text));
+
+                        cmd.Parameters.AddWithValue("@idPers", int.Parse(contadores.id));
                         cmd.Parameters.AddWithValue("@tipo", comboTIPO_MATERIAL.Text);
                         cmd.Parameters.AddWithValue("@estado", rbdisponible.Checked ? "Disponible" : "En proceso");
                         cmd.Parameters.AddWithValue("@cant", decimal.Parse(textCANTIDADKG.Text));
-                        cmd.Parameters.AddWithValue("@fecha", FECHA_RECEP.Value);
+                        cmd.Parameters.AddWithValue("@fecha", Convert.ToDateTime(contadores.fecha));
 
                         cmd.ExecuteNonQuery();
                     }
@@ -169,7 +200,7 @@ namespace MAMUT
                 MessageBox.Show("Error al buscar: " + ex.Message);
             }
         }
-        
+
 
         private void dateTimePicker1_ValueChanged(object sender, EventArgs e)
         {
@@ -201,8 +232,8 @@ namespace MAMUT
 
         }
         int selectedRowIndex = -1;
-       
-     
+
+
 
         private void comboTIPO_MATERIAL_SelectedIndexChanged(object sender, EventArgs e)
         {
@@ -231,7 +262,7 @@ namespace MAMUT
                     {
                         conexion.Open();
                         string sql = "UPDATE MATERIAL SET " +
-                            "IdProveedor = @idProv, " +
+                           
                             "IdPersonal = @idPers, " +
                             "TipoMaterial = @tipo, " +
                             "Estado = @estado, " +
@@ -240,12 +271,14 @@ namespace MAMUT
                             "WHERE IdMaterial = @id";
                         using (SqlCommand cmd = new SqlCommand(sql, conexion))
                         {
-                            cmd.Parameters.AddWithValue("@idProv", int.Parse(textIDPROVEEDOR.Text));
-                            cmd.Parameters.AddWithValue("@idPers", int.Parse(textIDPERSONAL.Text));
+                            cmd.Parameters.AddWithValue("@idProv", int.Parse(label10.Text));
+                    
+
+                            cmd.Parameters.AddWithValue("@idPers", int.Parse(contadores.id));
                             cmd.Parameters.AddWithValue("@tipo", comboTIPO_MATERIAL.Text);
                             cmd.Parameters.AddWithValue("@estado", rbdisponible.Checked ? "Disponible" : "En proceso");
                             cmd.Parameters.AddWithValue("@cant", decimal.Parse(textCANTIDADKG.Text));
-                            cmd.Parameters.AddWithValue("@fecha", FECHA_RECEP.Value);
+                            cmd.Parameters.AddWithValue("@fecha", Convert.ToDateTime(contadores.fecha));
                             cmd.Parameters.AddWithValue("@id", idSeleccionado);
                             cmd.ExecuteNonQuery();
                         }
@@ -264,23 +297,23 @@ namespace MAMUT
                 MessageBox.Show("Error al actualizar: " + ex.Message);
             }
         }
-            
-            
+
+
 
         private void DGBMATERIALES_Cell_Click(object sender, DataGridViewCellEventArgs e)
-        {   
-            
+        {
+
 
             if (e.RowIndex >= 0)
             {
 
                 DataGridViewRow columna = DGBMATERIAL.Rows[e.RowIndex];
 
-                textIDPROVEEDOR.Text = columna.Cells["IdProveedor"].Value.ToString();
-                textIDPERSONAL.Text = columna.Cells["IdPersonal"].Value.ToString();
+                label10.Text = columna.Cells["IdProveedor"].Value.ToString();
+
                 comboTIPO_MATERIAL.Text = columna.Cells["TipoMaterial"].Value.ToString();
                 textCANTIDADKG.Text = columna.Cells["CantidadKg"].Value.ToString();
-                FECHA_RECEP.Value = Convert.ToDateTime(columna.Cells["FechaRecep"].Value);
+
 
                 string estado = columna.Cells["Estado"].Value.ToString();
                 rbdisponible.Checked = (estado == "Disponible");
@@ -288,5 +321,7 @@ namespace MAMUT
 
             }
         }
+
+
     }
-}   
+}

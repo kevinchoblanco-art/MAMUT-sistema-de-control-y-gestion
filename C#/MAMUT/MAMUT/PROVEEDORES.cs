@@ -76,11 +76,12 @@ namespace MAMUT
         private void AGREGAR_Click(object sender, EventArgs e)
         {
             try
-            {
-                using (SqlConnection con = ConexionBD.Conectar())
+            {   
+                using (SqlConnection conexion = ConexionBD.Conectar())
                 {
+                    conexion.Open();
                     string query = "INSERT INTO PROVEEDOR (Nombre, Direccion, Telefono, TipoProv) VALUES (@nombre, @direccion, @telefono, @tipo)";
-                    SqlCommand cmd = new SqlCommand(query, con);
+                    SqlCommand cmd = new SqlCommand(query, conexion);
                     cmd.Parameters.AddWithValue("@nombre", textnombre.Text);
                     cmd.Parameters.AddWithValue("@direccion", textdireccion.Text);
                     cmd.Parameters.AddWithValue("@telefono", texttelefono.Text);
