@@ -234,5 +234,10 @@ namespace MAMUT
         {
             checactivo.Text = checactivo.Checked ? "ACTIVO" : "INACTIVO";
         }
+
+        private void USUARIOS_Load_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -12,7 +12,7 @@ namespace SistemaLogin
     public class ConexionBD
     {
         private static string cadena =
-            @"Server=DESKTOP-BNE5NMK\SQLEXPRESS;
+            @"Server=DESKTOP-0TTAEMV;
             Database=MAMUT;
             Integrated Security=True;
             TrustServerCertificate=True;";
