@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MOVIMIENTOS));
             this.label1 = new System.Windows.Forms.Label();
             this.lblId_Movimiento = new System.Windows.Forms.Label();
             this.lblId_Lote = new System.Windows.Forms.Label();
@@ -46,10 +45,8 @@
             this.txtId_Personal = new System.Windows.Forms.TextBox();
             this.txtCantidad_Movimiento = new System.Windows.Forms.TextBox();
             this.cbx_Movimiento = new System.Windows.Forms.ComboBox();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.txtFecha_Movimiento = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dtgMovimientos)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -232,18 +229,6 @@
             this.cbx_Movimiento.Name = "cbx_Movimiento";
             this.cbx_Movimiento.Size = new System.Drawing.Size(121, 24);
             this.cbx_Movimiento.TabIndex = 16;
-           
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(0, -17);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(1017, 575);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 18;
-            this.pictureBox1.TabStop = false;
             // 
             // txtFecha_Movimiento
             // 
@@ -275,12 +260,10 @@
             this.Controls.Add(this.lblId_Lote);
             this.Controls.Add(this.lblId_Movimiento);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.pictureBox1);
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "MOVIMIENTOS";
             this.Text = "MOVIMIENTOS";
             ((System.ComponentModel.ISupportInitialize)(this.dtgMovimientos)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -305,7 +288,6 @@
         private System.Windows.Forms.TextBox txtId_Personal;
         private System.Windows.Forms.TextBox txtCantidad_Movimiento;
         private System.Windows.Forms.ComboBox cbx_Movimiento;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.TextBox txtFecha_Movimiento;
     }
 }

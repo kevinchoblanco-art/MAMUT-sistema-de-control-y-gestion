@@ -223,8 +223,8 @@ namespace MAMUT
 
         private void llenarCargo()
         {
-            cbx_Movimiento.Items.Clear(); // Evita que se dupliquen los cargos
-            cbx_Movimiento.DropDownStyle = ComboBoxStyle.DropDownList; // Solo permite elegir de la lista, sin escribir encima
+            cbx_Movimiento.Items.Clear(); 
+            cbx_Movimiento.DropDownStyle = ComboBoxStyle.DropDownList; 
 
             cbx_Movimiento.Items.Add("Ingreso");
             cbx_Movimiento.Items.Add("Traslado");

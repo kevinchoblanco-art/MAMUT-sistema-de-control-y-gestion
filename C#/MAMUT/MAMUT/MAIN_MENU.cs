@@ -100,5 +100,10 @@ namespace MAMUT
             REPORTAR report = new REPORTAR();
             report.ShowDialog();
         }
+
+        private void usuario_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

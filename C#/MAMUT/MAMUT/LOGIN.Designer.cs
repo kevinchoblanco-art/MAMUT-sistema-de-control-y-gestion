@@ -38,34 +38,35 @@
             this.checkCLAVE = new System.Windows.Forms.CheckBox();
             this.LIMPIAR = new System.Windows.Forms.Button();
             this.MOST_OCULT = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             this.SuspendLayout();
             // 
             // textUSUARIO
             // 
-            this.textUSUARIO.Location = new System.Drawing.Point(481, 219);
+            this.textUSUARIO.Location = new System.Drawing.Point(641, 270);
+            this.textUSUARIO.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.textUSUARIO.Name = "textUSUARIO";
-            this.textUSUARIO.Size = new System.Drawing.Size(228, 20);
+            this.textUSUARIO.Size = new System.Drawing.Size(303, 22);
             this.textUSUARIO.TabIndex = 2;
             this.textUSUARIO.TextChanged += new System.EventHandler(this.textUSUARIO_TextChanged);
             // 
             // textCLAVE
             // 
-            this.textCLAVE.Location = new System.Drawing.Point(481, 267);
+            this.textCLAVE.Location = new System.Drawing.Point(641, 329);
+            this.textCLAVE.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.textCLAVE.Name = "textCLAVE";
-            this.textCLAVE.Size = new System.Drawing.Size(228, 20);
+            this.textCLAVE.Size = new System.Drawing.Size(303, 22);
             this.textCLAVE.TabIndex = 3;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(478, 203);
+            this.label3.Location = new System.Drawing.Point(637, 250);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(63, 13);
+            this.label3.Size = new System.Drawing.Size(77, 17);
             this.label3.TabIndex = 4;
             this.label3.Text = "USUARIO";
             // 
@@ -73,9 +74,10 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(478, 251);
+            this.label4.Location = new System.Drawing.Point(637, 309);
+            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(91, 13);
+            this.label4.Size = new System.Drawing.Size(113, 17);
             this.label4.TabIndex = 5;
             this.label4.Text = "CONTRASEÑA";
             // 
@@ -85,9 +87,10 @@
             this.INGRESAR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.INGRESAR.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.INGRESAR.ForeColor = System.Drawing.SystemColors.Control;
-            this.INGRESAR.Location = new System.Drawing.Point(589, 357);
+            this.INGRESAR.Location = new System.Drawing.Point(782, 473);
+            this.INGRESAR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.INGRESAR.Name = "INGRESAR";
-            this.INGRESAR.Size = new System.Drawing.Size(107, 37);
+            this.INGRESAR.Size = new System.Drawing.Size(143, 32);
             this.INGRESAR.TabIndex = 6;
             this.INGRESAR.Text = "INGRESAR";
             this.INGRESAR.UseVisualStyleBackColor = false;
@@ -98,9 +101,10 @@
             this.SALIR.BackColor = System.Drawing.Color.Chocolate;
             this.SALIR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SALIR.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SALIR.Location = new System.Drawing.Point(467, 357);
+            this.SALIR.Location = new System.Drawing.Point(617, 473);
+            this.SALIR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.SALIR.Name = "SALIR";
-            this.SALIR.Size = new System.Drawing.Size(107, 37);
+            this.SALIR.Size = new System.Drawing.Size(143, 32);
             this.SALIR.TabIndex = 7;
             this.SALIR.Text = "SALIR";
             this.SALIR.UseVisualStyleBackColor = false;
@@ -109,9 +113,10 @@
             // checkCLAVE
             // 
             this.checkCLAVE.AutoSize = true;
-            this.checkCLAVE.Location = new System.Drawing.Point(519, 293);
+            this.checkCLAVE.Location = new System.Drawing.Point(692, 361);
+            this.checkCLAVE.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.checkCLAVE.Name = "checkCLAVE";
-            this.checkCLAVE.Size = new System.Drawing.Size(15, 14);
+            this.checkCLAVE.Size = new System.Drawing.Size(18, 17);
             this.checkCLAVE.TabIndex = 8;
             this.checkCLAVE.UseVisualStyleBackColor = true;
             this.checkCLAVE.CheckedChanged += new System.EventHandler(this.checkCLAVE_CheckedChanged_1);
@@ -121,9 +126,10 @@
             this.LIMPIAR.BackColor = System.Drawing.Color.Gray;
             this.LIMPIAR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.LIMPIAR.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.LIMPIAR.Location = new System.Drawing.Point(528, 326);
+            this.LIMPIAR.Location = new System.Drawing.Point(703, 434);
+            this.LIMPIAR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.LIMPIAR.Name = "LIMPIAR";
-            this.LIMPIAR.Size = new System.Drawing.Size(107, 25);
+            this.LIMPIAR.Size = new System.Drawing.Size(143, 31);
             this.LIMPIAR.TabIndex = 9;
             this.LIMPIAR.Text = "LIMPIAR";
             this.LIMPIAR.UseVisualStyleBackColor = false;
@@ -131,37 +137,29 @@
             // MOST_OCULT
             // 
             this.MOST_OCULT.AutoSize = true;
-            this.MOST_OCULT.Location = new System.Drawing.Point(540, 294);
+            this.MOST_OCULT.Location = new System.Drawing.Point(720, 362);
+            this.MOST_OCULT.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.MOST_OCULT.Name = "MOST_OCULT";
-            this.MOST_OCULT.Size = new System.Drawing.Size(138, 13);
+            this.MOST_OCULT.Size = new System.Drawing.Size(172, 16);
             this.MOST_OCULT.TabIndex = 11;
             this.MOST_OCULT.Text = "MOSTRAR CONTRASEÑA";
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(-1, -3);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(769, 423);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 12;
-            this.pictureBox1.TabStop = false;
             // 
             // pictureBox3
             // 
             this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(439, 202);
+            this.pictureBox3.Location = new System.Drawing.Point(585, 249);
+            this.pictureBox3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(49, 93);
+            this.pictureBox3.Size = new System.Drawing.Size(65, 114);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox3.TabIndex = 14;
             this.pictureBox3.TabStop = false;
             // 
             // LOGIN
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(769, 419);
+            this.ClientSize = new System.Drawing.Size(1025, 542);
             this.Controls.Add(this.MOST_OCULT);
             this.Controls.Add(this.LIMPIAR);
             this.Controls.Add(this.checkCLAVE);
@@ -172,11 +170,10 @@
             this.Controls.Add(this.textCLAVE);
             this.Controls.Add(this.textUSUARIO);
             this.Controls.Add(this.pictureBox3);
-            this.Controls.Add(this.pictureBox1);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "LOGIN";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.LOGIN_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -193,7 +190,6 @@
         private System.Windows.Forms.CheckBox checkCLAVE;
         private System.Windows.Forms.Button LIMPIAR;
         private System.Windows.Forms.Label MOST_OCULT;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.PictureBox pictureBox3;
     }
 }

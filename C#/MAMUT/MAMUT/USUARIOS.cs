@@ -247,8 +247,8 @@ namespace MAMUT
 
         private void llenarCargo()
         {
-            cmbCargo.Items.Clear(); // Evita que se dupliquen los cargos
-            cmbCargo.DropDownStyle = ComboBoxStyle.DropDownList; // Solo permite elegir de la lista, sin escribir encima
+            cmbCargo.Items.Clear(); 
+            cmbCargo.DropDownStyle = ComboBoxStyle.DropDownList; 
 
             cmbCargo.Items.Add("Tecnico de sistemas");
             cmbCargo.Items.Add("Encargado");
