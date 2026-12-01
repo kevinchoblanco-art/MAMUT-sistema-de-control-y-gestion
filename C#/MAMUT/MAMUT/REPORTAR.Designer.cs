@@ -53,12 +53,11 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Segoe UI Black", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Chocolate;
-            this.label1.Location = new System.Drawing.Point(150, 62);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(90, 27);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(327, 39);
+            this.label1.Size = new System.Drawing.Size(313, 47);
             this.label1.TabIndex = 0;
             this.label1.Text = "NUEVO REPORTE";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -66,55 +65,50 @@
             // reporte1
             // 
             this.reporte1.AutoSize = true;
-            this.reporte1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.reporte1.Location = new System.Drawing.Point(24, 145);
-            this.reporte1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.reporte1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.reporte1.Location = new System.Drawing.Point(18, 99);
             this.reporte1.Name = "reporte1";
-            this.reporte1.Size = new System.Drawing.Size(208, 20);
+            this.reporte1.Size = new System.Drawing.Size(140, 17);
             this.reporte1.TabIndex = 1;
             this.reporte1.Text = "CODIGO DE REPORTE";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(388, 145);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(291, 100);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(148, 20);
+            this.label2.Size = new System.Drawing.Size(103, 17);
             this.label2.TabIndex = 2;
             this.label2.Text = "ID DE USUARIO";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(24, 190);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(18, 130);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(91, 20);
+            this.label3.Size = new System.Drawing.Size(64, 17);
             this.label3.TabIndex = 3;
             this.label3.Text = "USUARIO";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(388, 190);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(291, 129);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(71, 20);
+            this.label4.Size = new System.Drawing.Size(49, 17);
             this.label4.TabIndex = 4;
             this.label4.Text = "FECHA";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(24, 262);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(18, 167);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(176, 20);
+            this.label5.Size = new System.Drawing.Size(119, 17);
             this.label5.TabIndex = 5;
             this.label5.Text = "TIPO DE REPORTE";
             // 
@@ -128,51 +122,46 @@
             "REPORTE DE LOTE",
             "REPORTE DE PROVEEDOR",
             "REPORTE DE ERROR DE SISTEMA"});
-            this.TIPO_REPO.Location = new System.Drawing.Point(275, 257);
-            this.TIPO_REPO.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.TIPO_REPO.Location = new System.Drawing.Point(184, 167);
             this.TIPO_REPO.Name = "TIPO_REPO";
-            this.TIPO_REPO.Size = new System.Drawing.Size(371, 29);
+            this.TIPO_REPO.Size = new System.Drawing.Size(279, 25);
             this.TIPO_REPO.TabIndex = 9;
             // 
             // NOMBREREPO
             // 
             this.NOMBREREPO.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.NOMBREREPO.Location = new System.Drawing.Point(275, 327);
-            this.NOMBREREPO.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.NOMBREREPO.Location = new System.Drawing.Point(184, 214);
             this.NOMBREREPO.Name = "NOMBREREPO";
-            this.NOMBREREPO.Size = new System.Drawing.Size(371, 22);
+            this.NOMBREREPO.Size = new System.Drawing.Size(279, 20);
             this.NOMBREREPO.TabIndex = 10;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(24, 332);
-            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(18, 213);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(214, 20);
+            this.label6.Size = new System.Drawing.Size(144, 17);
             this.label6.TabIndex = 11;
             this.label6.Text = "NOMBRE DE REPORTE";
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(24, 405);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label7.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(19, 254);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(217, 20);
+            this.label7.Size = new System.Drawing.Size(143, 17);
             this.label7.TabIndex = 12;
             this.label7.Text = "DETALLE DE REPORTE";
             // 
             // DETALLREPO
             // 
             this.DETALLREPO.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.DETALLREPO.Location = new System.Drawing.Point(275, 405);
-            this.DETALLREPO.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.DETALLREPO.Location = new System.Drawing.Point(184, 255);
             this.DETALLREPO.Multiline = true;
             this.DETALLREPO.Name = "DETALLREPO";
-            this.DETALLREPO.Size = new System.Drawing.Size(371, 232);
+            this.DETALLREPO.Size = new System.Drawing.Size(279, 162);
             this.DETALLREPO.TabIndex = 13;
             this.DETALLREPO.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             // 
@@ -180,10 +169,9 @@
             // 
             this.COD.AutoSize = true;
             this.COD.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.COD.Location = new System.Drawing.Point(260, 145);
-            this.COD.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.COD.Location = new System.Drawing.Point(191, 100);
             this.COD.Name = "COD";
-            this.COD.Size = new System.Drawing.Size(36, 20);
+            this.COD.Size = new System.Drawing.Size(28, 16);
             this.COD.TabIndex = 14;
             this.COD.Text = "001";
             // 
@@ -191,10 +179,9 @@
             // 
             this.IDU.AutoSize = true;
             this.IDU.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.IDU.Location = new System.Drawing.Point(573, 145);
-            this.IDU.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.IDU.Location = new System.Drawing.Point(435, 101);
             this.IDU.Name = "IDU";
-            this.IDU.Size = new System.Drawing.Size(36, 20);
+            this.IDU.Size = new System.Drawing.Size(28, 16);
             this.IDU.TabIndex = 15;
             this.IDU.Text = "001";
             // 
@@ -202,10 +189,9 @@
             // 
             this.USERREPO.AutoSize = true;
             this.USERREPO.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.USERREPO.Location = new System.Drawing.Point(255, 190);
-            this.USERREPO.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.USERREPO.Location = new System.Drawing.Point(191, 130);
             this.USERREPO.Name = "USERREPO";
-            this.USERREPO.Size = new System.Drawing.Size(55, 20);
+            this.USERREPO.Size = new System.Drawing.Size(45, 16);
             this.USERREPO.TabIndex = 16;
             this.USERREPO.Text = "USER";
             // 
@@ -213,10 +199,9 @@
             // 
             this.FECHAREPO.AutoSize = true;
             this.FECHAREPO.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.FECHAREPO.Location = new System.Drawing.Point(523, 190);
-            this.FECHAREPO.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.FECHAREPO.Location = new System.Drawing.Point(392, 130);
             this.FECHAREPO.Name = "FECHAREPO";
-            this.FECHAREPO.Size = new System.Drawing.Size(93, 20);
+            this.FECHAREPO.Size = new System.Drawing.Size(71, 16);
             this.FECHAREPO.TabIndex = 17;
             this.FECHAREPO.Text = "2007-01-12";
             // 
@@ -226,12 +211,11 @@
             this.GUARDARREPO.Enabled = false;
             this.GUARDARREPO.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.GUARDARREPO.FlatAppearance.BorderSize = 2;
-            this.GUARDARREPO.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.GUARDARREPO.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.GUARDARREPO.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.GUARDARREPO.Location = new System.Drawing.Point(347, 660);
-            this.GUARDARREPO.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.GUARDARREPO.Location = new System.Drawing.Point(266, 435);
             this.GUARDARREPO.Name = "GUARDARREPO";
-            this.GUARDARREPO.Size = new System.Drawing.Size(257, 53);
+            this.GUARDARREPO.Size = new System.Drawing.Size(181, 43);
             this.GUARDARREPO.TabIndex = 18;
             this.GUARDARREPO.Text = "GUARDAR REPORTE";
             this.GUARDARREPO.UseCompatibleTextRendering = true;
@@ -244,12 +228,11 @@
             this.salir.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.salir.FlatAppearance.BorderSize = 2;
             this.salir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.salir.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.salir.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.salir.ForeColor = System.Drawing.Color.SeaShell;
-            this.salir.Location = new System.Drawing.Point(56, 660);
-            this.salir.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.salir.Location = new System.Drawing.Point(55, 435);
             this.salir.Name = "salir";
-            this.salir.Size = new System.Drawing.Size(241, 53);
+            this.salir.Size = new System.Drawing.Size(181, 43);
             this.salir.TabIndex = 19;
             this.salir.Text = "SALIR";
             this.salir.UseVisualStyleBackColor = false;
@@ -258,19 +241,18 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(-3, -164);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pictureBox1.Location = new System.Drawing.Point(-3, -215);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(668, 970);
+            this.pictureBox1.Size = new System.Drawing.Size(501, 788);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 20;
             this.pictureBox1.TabStop = false;
             // 
             // REPORTAR
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(664, 727);
+            this.ClientSize = new System.Drawing.Size(498, 498);
             this.Controls.Add(this.salir);
             this.Controls.Add(this.GUARDARREPO);
             this.Controls.Add(this.FECHAREPO);
@@ -289,7 +271,6 @@
             this.Controls.Add(this.reporte1);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "REPORTAR";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "REPORTAR";

@@ -602,6 +602,11 @@ namespace MAMUT
             REPORTAR report = new REPORTAR();
             report.ShowDialog();
         }
+
+        private void DETALLE_DE_EDIT_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 

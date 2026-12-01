@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MOVIMIENTOS));
             this.label1 = new System.Windows.Forms.Label();
             this.lblId_Movimiento = new System.Windows.Forms.Label();
             this.lblId_Lote = new System.Windows.Forms.Label();
@@ -46,101 +47,110 @@
             this.txtCantidad_Movimiento = new System.Windows.Forms.TextBox();
             this.cbx_Movimiento = new System.Windows.Forms.ComboBox();
             this.txtFecha_Movimiento = new System.Windows.Forms.TextBox();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.dtgMovimientos)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Segoe UI Black", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Chocolate;
-            this.label1.Location = new System.Drawing.Point(204, 50);
+            this.label1.Location = new System.Drawing.Point(81, 35);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(281, 39);
+            this.label1.Size = new System.Drawing.Size(292, 47);
             this.label1.TabIndex = 0;
             this.label1.Text = "MOVIMIENTOS ";
             // 
             // lblId_Movimiento
             // 
             this.lblId_Movimiento.AutoSize = true;
-            this.lblId_Movimiento.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblId_Movimiento.Location = new System.Drawing.Point(69, 116);
+            this.lblId_Movimiento.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblId_Movimiento.Location = new System.Drawing.Point(52, 94);
+            this.lblId_Movimiento.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblId_Movimiento.Name = "lblId_Movimiento";
-            this.lblId_Movimiento.Size = new System.Drawing.Size(150, 20);
+            this.lblId_Movimiento.Size = new System.Drawing.Size(112, 17);
             this.lblId_Movimiento.TabIndex = 1;
             this.lblId_Movimiento.Text = "ID MOVIMIENTO";
             // 
             // lblId_Lote
             // 
             this.lblId_Lote.AutoSize = true;
-            this.lblId_Lote.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblId_Lote.Location = new System.Drawing.Point(337, 116);
+            this.lblId_Lote.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblId_Lote.Location = new System.Drawing.Point(253, 94);
+            this.lblId_Lote.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblId_Lote.Name = "lblId_Lote";
-            this.lblId_Lote.Size = new System.Drawing.Size(82, 20);
+            this.lblId_Lote.Size = new System.Drawing.Size(57, 17);
             this.lblId_Lote.TabIndex = 2;
             this.lblId_Lote.Text = "ID LOTE";
             // 
             // lblId_Personal
             // 
             this.lblId_Personal.AutoSize = true;
-            this.lblId_Personal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblId_Personal.Location = new System.Drawing.Point(69, 185);
+            this.lblId_Personal.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblId_Personal.Location = new System.Drawing.Point(52, 150);
+            this.lblId_Personal.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblId_Personal.Name = "lblId_Personal";
-            this.lblId_Personal.Size = new System.Drawing.Size(133, 20);
+            this.lblId_Personal.Size = new System.Drawing.Size(92, 17);
             this.lblId_Personal.TabIndex = 3;
             this.lblId_Personal.Text = "ID PERSONAL";
             // 
             // lblCantidad_Movimiento
             // 
             this.lblCantidad_Movimiento.AutoSize = true;
-            this.lblCantidad_Movimiento.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCantidad_Movimiento.Location = new System.Drawing.Point(337, 182);
+            this.lblCantidad_Movimiento.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCantidad_Movimiento.Location = new System.Drawing.Point(253, 148);
+            this.lblCantidad_Movimiento.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblCantidad_Movimiento.Name = "lblCantidad_Movimiento";
-            this.lblCantidad_Movimiento.Size = new System.Drawing.Size(205, 18);
+            this.lblCantidad_Movimiento.Size = new System.Drawing.Size(170, 17);
             this.lblCantidad_Movimiento.TabIndex = 4;
             this.lblCantidad_Movimiento.Text = "CANTIDAD MOVIMIENTO ";
             // 
             // lblFecha_Movimiento
             // 
             this.lblFecha_Movimiento.AutoSize = true;
-            this.lblFecha_Movimiento.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFecha_Movimiento.Location = new System.Drawing.Point(69, 247);
+            this.lblFecha_Movimiento.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFecha_Movimiento.Location = new System.Drawing.Point(52, 201);
+            this.lblFecha_Movimiento.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblFecha_Movimiento.Name = "lblFecha_Movimiento";
-            this.lblFecha_Movimiento.Size = new System.Drawing.Size(193, 20);
+            this.lblFecha_Movimiento.Size = new System.Drawing.Size(139, 17);
             this.lblFecha_Movimiento.TabIndex = 5;
             this.lblFecha_Movimiento.Text = "FECHA MOVIMIENTO";
             // 
             // lblTipo_Movimiento
             // 
             this.lblTipo_Movimiento.AutoSize = true;
-            this.lblTipo_Movimiento.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTipo_Movimiento.Location = new System.Drawing.Point(337, 247);
+            this.lblTipo_Movimiento.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTipo_Movimiento.Location = new System.Drawing.Point(253, 201);
+            this.lblTipo_Movimiento.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTipo_Movimiento.Name = "lblTipo_Movimiento";
-            this.lblTipo_Movimiento.Size = new System.Drawing.Size(173, 20);
+            this.lblTipo_Movimiento.Size = new System.Drawing.Size(128, 17);
             this.lblTipo_Movimiento.TabIndex = 6;
             this.lblTipo_Movimiento.Text = "TIPO MOVIMIENTO";
             // 
             // dtgMovimientos
             // 
             this.dtgMovimientos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dtgMovimientos.Location = new System.Drawing.Point(43, 412);
-            this.dtgMovimientos.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.dtgMovimientos.Location = new System.Drawing.Point(23, 272);
+            this.dtgMovimientos.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.dtgMovimientos.Name = "dtgMovimientos";
             this.dtgMovimientos.RowHeadersWidth = 51;
             this.dtgMovimientos.RowTemplate.Height = 24;
-            this.dtgMovimientos.Size = new System.Drawing.Size(749, 128);
+            this.dtgMovimientos.Size = new System.Drawing.Size(501, 158);
             this.dtgMovimientos.TabIndex = 7;
             // 
             // btnGuardar
             // 
             this.btnGuardar.BackColor = System.Drawing.Color.Chocolate;
             this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnGuardar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnGuardar.Location = new System.Drawing.Point(53, 353);
-            this.btnGuardar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnGuardar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnGuardar.Location = new System.Drawing.Point(563, 286);
+            this.btnGuardar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnGuardar.Name = "btnGuardar";
-            this.btnGuardar.Size = new System.Drawing.Size(151, 41);
+            this.btnGuardar.Size = new System.Drawing.Size(164, 33);
             this.btnGuardar.TabIndex = 8;
             this.btnGuardar.Text = "GUARDAR";
             this.btnGuardar.UseVisualStyleBackColor = false;
@@ -150,11 +160,11 @@
             // 
             this.btnActualizar.BackColor = System.Drawing.SystemColors.AppWorkspace;
             this.btnActualizar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnActualizar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnActualizar.Location = new System.Drawing.Point(232, 353);
-            this.btnActualizar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnActualizar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnActualizar.Location = new System.Drawing.Point(563, 323);
+            this.btnActualizar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnActualizar.Name = "btnActualizar";
-            this.btnActualizar.Size = new System.Drawing.Size(151, 41);
+            this.btnActualizar.Size = new System.Drawing.Size(164, 33);
             this.btnActualizar.TabIndex = 9;
             this.btnActualizar.Text = "ACTUALIZAR";
             this.btnActualizar.UseVisualStyleBackColor = false;
@@ -164,11 +174,11 @@
             // 
             this.btnLimpiar.BackColor = System.Drawing.SystemColors.ControlDarkDark;
             this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLimpiar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLimpiar.Location = new System.Drawing.Point(413, 353);
-            this.btnLimpiar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnLimpiar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLimpiar.Location = new System.Drawing.Point(563, 360);
+            this.btnLimpiar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnLimpiar.Name = "btnLimpiar";
-            this.btnLimpiar.Size = new System.Drawing.Size(151, 41);
+            this.btnLimpiar.Size = new System.Drawing.Size(164, 33);
             this.btnLimpiar.TabIndex = 10;
             this.btnLimpiar.Text = "LIMPIAR";
             this.btnLimpiar.UseVisualStyleBackColor = false;
@@ -178,12 +188,12 @@
             // 
             this.btnEliminar.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEliminar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEliminar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEliminar.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnEliminar.Location = new System.Drawing.Point(587, 353);
-            this.btnEliminar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnEliminar.Location = new System.Drawing.Point(563, 397);
+            this.btnEliminar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnEliminar.Name = "btnEliminar";
-            this.btnEliminar.Size = new System.Drawing.Size(149, 41);
+            this.btnEliminar.Size = new System.Drawing.Size(164, 33);
             this.btnEliminar.TabIndex = 11;
             this.btnEliminar.Text = "ELIMINAR";
             this.btnEliminar.UseVisualStyleBackColor = false;
@@ -191,57 +201,68 @@
             // 
             // txtId_movimiento
             // 
-            this.txtId_movimiento.Location = new System.Drawing.Point(73, 134);
-            this.txtId_movimiento.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtId_movimiento.Location = new System.Drawing.Point(55, 109);
+            this.txtId_movimiento.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtId_movimiento.Name = "txtId_movimiento";
-            this.txtId_movimiento.Size = new System.Drawing.Size(129, 22);
+            this.txtId_movimiento.Size = new System.Drawing.Size(98, 20);
             this.txtId_movimiento.TabIndex = 12;
             // 
             // txtId_Lote
             // 
-            this.txtId_Lote.Location = new System.Drawing.Point(341, 134);
-            this.txtId_Lote.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtId_Lote.Location = new System.Drawing.Point(256, 109);
+            this.txtId_Lote.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtId_Lote.Name = "txtId_Lote";
-            this.txtId_Lote.Size = new System.Drawing.Size(121, 22);
+            this.txtId_Lote.Size = new System.Drawing.Size(92, 20);
             this.txtId_Lote.TabIndex = 13;
             // 
             // txtId_Personal
             // 
-            this.txtId_Personal.Location = new System.Drawing.Point(73, 203);
-            this.txtId_Personal.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtId_Personal.Location = new System.Drawing.Point(55, 165);
+            this.txtId_Personal.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtId_Personal.Name = "txtId_Personal";
-            this.txtId_Personal.Size = new System.Drawing.Size(129, 22);
+            this.txtId_Personal.Size = new System.Drawing.Size(98, 20);
             this.txtId_Personal.TabIndex = 14;
             // 
             // txtCantidad_Movimiento
             // 
-            this.txtCantidad_Movimiento.Location = new System.Drawing.Point(340, 203);
-            this.txtCantidad_Movimiento.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtCantidad_Movimiento.Location = new System.Drawing.Point(255, 165);
+            this.txtCantidad_Movimiento.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtCantidad_Movimiento.Name = "txtCantidad_Movimiento";
-            this.txtCantidad_Movimiento.Size = new System.Drawing.Size(123, 22);
+            this.txtCantidad_Movimiento.Size = new System.Drawing.Size(93, 20);
             this.txtCantidad_Movimiento.TabIndex = 15;
             // 
             // cbx_Movimiento
             // 
             this.cbx_Movimiento.FormattingEnabled = true;
-            this.cbx_Movimiento.Location = new System.Drawing.Point(341, 277);
-            this.cbx_Movimiento.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cbx_Movimiento.Location = new System.Drawing.Point(256, 225);
+            this.cbx_Movimiento.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.cbx_Movimiento.Name = "cbx_Movimiento";
-            this.cbx_Movimiento.Size = new System.Drawing.Size(121, 24);
+            this.cbx_Movimiento.Size = new System.Drawing.Size(92, 21);
             this.cbx_Movimiento.TabIndex = 16;
             // 
             // txtFecha_Movimiento
             // 
-            this.txtFecha_Movimiento.Location = new System.Drawing.Point(73, 279);
+            this.txtFecha_Movimiento.Location = new System.Drawing.Point(55, 227);
+            this.txtFecha_Movimiento.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtFecha_Movimiento.Name = "txtFecha_Movimiento";
-            this.txtFecha_Movimiento.Size = new System.Drawing.Size(129, 22);
+            this.txtFecha_Movimiento.Size = new System.Drawing.Size(98, 20);
             this.txtFecha_Movimiento.TabIndex = 19;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(2, -49);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(765, 507);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 20;
+            this.pictureBox1.TabStop = false;
             // 
             // MOVIMIENTOS
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1016, 554);
+            this.ClientSize = new System.Drawing.Size(762, 450);
             this.Controls.Add(this.txtFecha_Movimiento);
             this.Controls.Add(this.cbx_Movimiento);
             this.Controls.Add(this.txtCantidad_Movimiento);
@@ -260,10 +281,11 @@
             this.Controls.Add(this.lblId_Lote);
             this.Controls.Add(this.lblId_Movimiento);
             this.Controls.Add(this.label1);
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Controls.Add(this.pictureBox1);
             this.Name = "MOVIMIENTOS";
             this.Text = "MOVIMIENTOS";
             ((System.ComponentModel.ISupportInitialize)(this.dtgMovimientos)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -289,5 +311,6 @@
         private System.Windows.Forms.TextBox txtCantidad_Movimiento;
         private System.Windows.Forms.ComboBox cbx_Movimiento;
         private System.Windows.Forms.TextBox txtFecha_Movimiento;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }
