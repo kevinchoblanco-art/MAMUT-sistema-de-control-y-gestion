@@ -15,7 +15,12 @@ namespace MAMUT
         {
             InitializeComponent();
             txtContraseña.UseSystemPasswordChar = true;
+            checactivo.Text = checactivo.Checked ? "ACTIVO" : "INACTIVO";
+            llenarCargo();
+            CargarUsuarios();
         }
+
+        
 
         private void USUARIOS_Load(object sender, EventArgs e)
         {
@@ -238,6 +243,18 @@ namespace MAMUT
         private void USUARIOS_Load_1(object sender, EventArgs e)
         {
 
+        }
+
+        private void llenarCargo()
+        {
+            cmbCargo.Items.Clear(); // Evita que se dupliquen los cargos
+            cmbCargo.DropDownStyle = ComboBoxStyle.DropDownList; // Solo permite elegir de la lista, sin escribir encima
+
+            cmbCargo.Items.Add("Tecnico de sistemas");
+            cmbCargo.Items.Add("Encargado");
+            cmbCargo.Items.Add("Supervisor");
+            cmbCargo.Items.Add("Operador");
+            cmbCargo.Items.Add("Almacenera");
         }
     }
 }

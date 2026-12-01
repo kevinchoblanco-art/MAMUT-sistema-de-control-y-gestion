@@ -15,6 +15,7 @@ namespace MAMUT
         {
             InitializeComponent();
             CargarMovimientos();
+            llenarCargo();
         }
 
         private void CargarMovimientos()
@@ -64,7 +65,7 @@ namespace MAMUT
                         txtId_Lote.Text,
                         txtId_Personal.Text,
                         cantidad,
-                        dtcFecha_Movimiento.Value,
+                        txtFecha_Movimiento.Text,
                         cbx_Movimiento.Text
                     };
 
@@ -126,8 +127,8 @@ namespace MAMUT
                         txtId_Lote.Text,
                         txtId_Personal.Text,
                         cantidad,
-                        dtcFecha_Movimiento.Value,
-                        cbx_Movimiento.Text
+                        txtFecha_Movimiento.Text,
+                    cbx_Movimiento.Text
                     };
 
                     string colId = schema.Columns[0].ColumnName;
@@ -203,7 +204,7 @@ namespace MAMUT
             txtId_Lote.Clear();
             txtId_Personal.Clear();
             txtCantidad_Movimiento.Clear();
-            dtcFecha_Movimiento.Value = DateTime.Now;
+            txtFecha_Movimiento.Text = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
             cbx_Movimiento.SelectedIndex = -1;
         }
 
@@ -216,8 +217,20 @@ namespace MAMUT
             txtId_Personal.Text = f.Cells[2].Value?.ToString();
             txtCantidad_Movimiento.Text = f.Cells[3].Value?.ToString();
             if (DateTime.TryParse(f.Cells[4].Value?.ToString(), out DateTime fecha))
-                dtcFecha_Movimiento.Value = fecha;
+                txtFecha_Movimiento.Text = fecha.ToString("yyyy-MM-dd HH:mm:ss");
             cbx_Movimiento.Text = f.Cells[5].Value?.ToString();
         }
+
+        private void llenarCargo()
+        {
+            cbx_Movimiento.Items.Clear(); // Evita que se dupliquen los cargos
+            cbx_Movimiento.DropDownStyle = ComboBoxStyle.DropDownList; // Solo permite elegir de la lista, sin escribir encima
+
+            cbx_Movimiento.Items.Add("Ingreso");
+            cbx_Movimiento.Items.Add("Traslado");
+            cbx_Movimiento.Items.Add("Salida");
+          
+        }
     }
+
 }

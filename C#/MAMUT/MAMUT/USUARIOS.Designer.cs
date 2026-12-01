@@ -236,6 +236,7 @@
             this.cmbCargo.Name = "cmbCargo";
             this.cmbCargo.Size = new System.Drawing.Size(200, 24);
             this.cmbCargo.TabIndex = 17;
+         
             // 
             // checactivo
             // 
