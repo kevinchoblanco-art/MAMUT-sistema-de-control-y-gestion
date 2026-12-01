@@ -1,16 +1,17 @@
 ﻿//HENRY OMAR MAMANI HUANCA
 
+using Microsoft.IdentityModel.Protocols;
 using SistemaLogin;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Data.SqlClient;
 
 namespace MAMUT
 {
@@ -132,27 +133,33 @@ namespace MAMUT
         {
             int? idProveedor = ObtenerIdSeleccionado();
             if (idProveedor == null) return;
-
+            string cadenaConexion = "Data Source=DESKTOP-0TTAEMV;" +
+                                    "Initial Catalog=MAMUT" +
+                                    ";" +
+                                    "Integrated Security=True;";
             try
             {
-                using (SqlConnection con = ConexionBD.Conectar())
+                using (SqlConnection con = new SqlConnection(cadenaConexion))
                 {
-                    string query = "DELETE FROM PROVEEDOR WHERE IdProveedor=@id";
-                    SqlCommand cmd = new SqlCommand(query, con);
-                    cmd.Parameters.AddWithValue("@id", idProveedor.Value);
+                    con.Open();
 
-                    cmd.ExecuteNonQuery();
-                    MessageBox.Show("Proveedor eliminado correctamente.");
-                    CargarProveedores();
-                    LimpiarCampos();
+                    string query = "DELETE FROM PROVEEDOR WHERE IdProveedor = @Id";
+                    using (SqlCommand cmd = new SqlCommand(query, con))
+                    {
+                        cmd.Parameters.Add("@Id", SqlDbType.Int).Value = idProveedor.Value;
+                        cmd.ExecuteNonQuery();
+                    }
                 }
+
+                MessageBox.Show("Proveedor eliminado correctamente.");
+                CargarProveedores();
+                LimpiarCampos();
             }
             catch (Exception ex)
             {
                 MessageBox.Show("Error al eliminar: " + ex.Message);
             }
         }
-
         private void CONSULTAR_Click(object sender, EventArgs e)
         {
             try

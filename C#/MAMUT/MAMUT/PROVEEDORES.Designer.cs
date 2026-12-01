@@ -123,7 +123,7 @@ namespace MAMUT
             // textnombre
             // 
             this.textnombre.Location = new System.Drawing.Point(224, 116);
-            this.textnombre.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.textnombre.Margin = new System.Windows.Forms.Padding(4);
             this.textnombre.Name = "textnombre";
             this.textnombre.Size = new System.Drawing.Size(252, 22);
             this.textnombre.TabIndex = 8;
@@ -131,7 +131,7 @@ namespace MAMUT
             // textdireccion
             // 
             this.textdireccion.Location = new System.Drawing.Point(224, 153);
-            this.textdireccion.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.textdireccion.Margin = new System.Windows.Forms.Padding(4);
             this.textdireccion.Name = "textdireccion";
             this.textdireccion.Size = new System.Drawing.Size(252, 22);
             this.textdireccion.TabIndex = 9;
@@ -139,7 +139,7 @@ namespace MAMUT
             // texttelefono
             // 
             this.texttelefono.Location = new System.Drawing.Point(224, 190);
-            this.texttelefono.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.texttelefono.Margin = new System.Windows.Forms.Padding(4);
             this.texttelefono.Name = "texttelefono";
             this.texttelefono.Size = new System.Drawing.Size(252, 22);
             this.texttelefono.TabIndex = 10;
@@ -147,7 +147,7 @@ namespace MAMUT
             // texttipo
             // 
             this.texttipo.Location = new System.Drawing.Point(224, 225);
-            this.texttipo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.texttipo.Margin = new System.Windows.Forms.Padding(4);
             this.texttipo.Name = "texttipo";
             this.texttipo.Size = new System.Drawing.Size(252, 22);
             this.texttipo.TabIndex = 11;
@@ -156,7 +156,7 @@ namespace MAMUT
             // 
             this.textId.FormattingEnabled = true;
             this.textId.Location = new System.Drawing.Point(224, 261);
-            this.textId.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.textId.Margin = new System.Windows.Forms.Padding(4);
             this.textId.Name = "textId";
             this.textId.Size = new System.Drawing.Size(251, 24);
             this.textId.TabIndex = 12;
@@ -168,7 +168,7 @@ namespace MAMUT
             this.MODIFICAR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.MODIFICAR.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.MODIFICAR.Location = new System.Drawing.Point(32, 330);
-            this.MODIFICAR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.MODIFICAR.Margin = new System.Windows.Forms.Padding(4);
             this.MODIFICAR.Name = "MODIFICAR";
             this.MODIFICAR.Size = new System.Drawing.Size(120, 39);
             this.MODIFICAR.TabIndex = 13;
@@ -182,7 +182,7 @@ namespace MAMUT
             this.AGREGAR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AGREGAR.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.AGREGAR.Location = new System.Drawing.Point(160, 331);
-            this.AGREGAR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.AGREGAR.Margin = new System.Windows.Forms.Padding(4);
             this.AGREGAR.Name = "AGREGAR";
             this.AGREGAR.Size = new System.Drawing.Size(120, 38);
             this.AGREGAR.TabIndex = 14;
@@ -197,7 +197,7 @@ namespace MAMUT
             this.CONSULTAR.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.CONSULTAR.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.CONSULTAR.Location = new System.Drawing.Point(288, 332);
-            this.CONSULTAR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.CONSULTAR.Margin = new System.Windows.Forms.Padding(4);
             this.CONSULTAR.Name = "CONSULTAR";
             this.CONSULTAR.Size = new System.Drawing.Size(135, 38);
             this.CONSULTAR.TabIndex = 15;
@@ -212,7 +212,7 @@ namespace MAMUT
             this.ELIMINAR.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ELIMINAR.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.ELIMINAR.Location = new System.Drawing.Point(559, 331);
-            this.ELIMINAR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.ELIMINAR.Margin = new System.Windows.Forms.Padding(4);
             this.ELIMINAR.Name = "ELIMINAR";
             this.ELIMINAR.Size = new System.Drawing.Size(120, 38);
             this.ELIMINAR.TabIndex = 16;
@@ -223,8 +223,8 @@ namespace MAMUT
             // dataGridView1
             // 
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(32, 388);
-            this.dataGridView1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dataGridView1.Location = new System.Drawing.Point(32, 389);
+            this.dataGridView1.Margin = new System.Windows.Forms.Padding(4);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.Size = new System.Drawing.Size(964, 174);
@@ -238,7 +238,7 @@ namespace MAMUT
             this.LIMPIAR.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LIMPIAR.ForeColor = System.Drawing.SystemColors.Desktop;
             this.LIMPIAR.Location = new System.Drawing.Point(431, 331);
-            this.LIMPIAR.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.LIMPIAR.Margin = new System.Windows.Forms.Padding(4);
             this.LIMPIAR.Name = "LIMPIAR";
             this.LIMPIAR.Size = new System.Drawing.Size(120, 39);
             this.LIMPIAR.TabIndex = 18;
@@ -250,7 +250,7 @@ namespace MAMUT
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.Location = new System.Drawing.Point(3, -2);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(1012, 604);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -280,7 +280,7 @@ namespace MAMUT
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "PROVEEDORES";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
