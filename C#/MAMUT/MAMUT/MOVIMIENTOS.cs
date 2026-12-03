@@ -37,65 +37,7 @@ namespace MAMUT
             }
         }
 
-        private DataTable ObtenerEsquemaTabla(SqlConnection con)
-        {
-            SqlDataAdapter da = new SqlDataAdapter("SELECT TOP 0 * FROM MOVIMIENTO", con);
-            DataTable schema = new DataTable();
-            da.FillSchema(schema, SchemaType.Source);
-            return schema;
-        }
-
-        private void btnGuardar_Click(object sender, EventArgs e)
-        {
-            if (!decimal.TryParse(txtCantidad_Movimiento.Text, out decimal cantidad))
-            {
-                MessageBox.Show("Ingresa una cantidad numérica válida.");
-                return;
-            }
-
-            try
-            {
-                using (SqlConnection con = ConexionBD.Conectar())
-                {
-                    con.Open();
-                    DataTable schema = ObtenerEsquemaTabla(con);
-
-                    object[] datos = {
-                        txtId_movimiento.Text,
-                        txtId_Lote.Text,
-                        txtId_Personal.Text,
-                        cantidad,
-                        txtFecha_Movimiento.Text,
-                        cbx_Movimiento.Text
-                    };
-
-                    var cols = new List<string>();
-                    var vals = new List<string>();
-
-                    using (SqlCommand cmd = new SqlCommand("", con))
-                    {
-                        // Si la primera columna es IDENTITY, se omite en el INSERT
-                        int inicio = schema.Columns[0].AutoIncrement ? 1 : 0;
-                        for (int i = inicio; i < schema.Columns.Count && i < datos.Length; i++)
-                        {
-                            cols.Add($"[{schema.Columns[i].ColumnName}]");
-                            vals.Add($"@p{i}");
-                            cmd.Parameters.AddWithValue($"@p{i}", datos[i]);
-                        }
-
-                        cmd.CommandText = $"INSERT INTO MOVIMIENTO ({string.Join(", ", cols)}) VALUES ({string.Join(", ", vals)})";
-                        cmd.ExecuteNonQuery();
-                    }
-                }
-                MessageBox.Show("Movimiento guardado.");
-                CargarMovimientos();
-                Limpiar();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error al guardar: " + ex.Message);
-            }
-        }
+        
 
         private void btnActualizar_Click(object sender, EventArgs e)
         {
@@ -120,36 +62,31 @@ namespace MAMUT
                 using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
-                    DataTable schema = ObtenerEsquemaTabla(con);
 
-                    object[] datos = {
-                        id,
-                        txtId_Lote.Text,
-                        txtId_Personal.Text,
-                        cantidad,
-                        txtFecha_Movimiento.Text,
-                    cbx_Movimiento.Text
-                    };
+                    string query = @"UPDATE MOVIMIENTO
+                         SET IdLote = @IdLote,
+                             IdPersonal = @IdPersonal,
+                             CantidadMovida = @CantidadMovida,
+                             FechaMovimiento = @FechaMovimiento,
+                             TipoMovimiento = @TipoMovimiento
+                         WHERE IdMovimiento = @IdMovimiento";
 
-                    string colId = schema.Columns[0].ColumnName;
-                    var sets = new List<string>();
-
-                    using (SqlCommand cmd = new SqlCommand("", con))
+                    using (SqlCommand cmd = new SqlCommand(query, con))
                     {
-                        for (int i = 1; i < schema.Columns.Count && i < datos.Length; i++)
-                        {
-                            sets.Add($"[{schema.Columns[i].ColumnName}] = @p{i}");
-                            cmd.Parameters.AddWithValue($"@p{i}", datos[i]);
-                        }
+                        cmd.Parameters.AddWithValue("@IdMovimiento", id);
+                        cmd.Parameters.AddWithValue("@IdLote", txtId_Lote.Text.Trim());
+                        cmd.Parameters.AddWithValue("@IdPersonal", txtId_Personal.Text.Trim());
+                        cmd.Parameters.AddWithValue("@CantidadMovida", cantidad);
+                        cmd.Parameters.AddWithValue("@FechaMovimiento", txtFecha_Movimiento.Text.Trim());
+                        cmd.Parameters.AddWithValue("@TipoMovimiento", cbx_Movimiento.Text.Trim());
 
-                        cmd.Parameters.AddWithValue("@id", id);
-                        cmd.CommandText = $"UPDATE MOVIMIENTO SET {string.Join(", ", sets)} WHERE [{colId}] = @id";
                         cmd.ExecuteNonQuery();
                     }
                 }
-                MessageBox.Show("Movimiento actualizado.");
-                CargarMovimientos();
+
+                MessageBox.Show("Movimiento actualizado correctamente.");
                 Limpiar();
+                CargarMovimientos();
             }
             catch (Exception ex)
             {
@@ -159,18 +96,19 @@ namespace MAMUT
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            string id = txtId_movimiento.Text;
-            if (string.IsNullOrWhiteSpace(id) && dtgMovimientos.CurrentRow != null)
-                id = dtgMovimientos.CurrentRow.Cells[0].Value?.ToString();
-
-            if (string.IsNullOrWhiteSpace(id))
+            if (string.IsNullOrWhiteSpace(txtId_movimiento.Text))
             {
-                MessageBox.Show("Selecciona un movimiento de la tabla primero.");
+                MessageBox.Show("Selecciona o ingresa un movimiento para eliminar.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            if (MessageBox.Show("¿Seguro que deseas eliminar este movimiento?", "Confirmar",
-                MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
+            DialogResult respuesta = MessageBox.Show(
+                "¿Seguro que deseas eliminar este movimiento?",
+                "Confirmar",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question);
+
+            if (respuesta != DialogResult.Yes)
                 return;
 
             try
@@ -178,17 +116,24 @@ namespace MAMUT
                 using (SqlConnection con = ConexionBD.Conectar())
                 {
                     con.Open();
-                    string colId = ObtenerEsquemaTabla(con).Columns[0].ColumnName;
 
-                    using (SqlCommand cmd = new SqlCommand($"DELETE FROM MOVIMIENTO WHERE [{colId}] = @id", con))
+                    string query = "DELETE FROM MOVIMIENTO WHERE IdMovimiento = @id";
+                    using (SqlCommand cmd = new SqlCommand(query, con))
                     {
-                        cmd.Parameters.AddWithValue("@id", id);
-                        cmd.ExecuteNonQuery();
+                        cmd.Parameters.Add("@id", SqlDbType.VarChar, 50).Value = txtId_movimiento.Text.Trim();
+                        int filasAfectadas = cmd.ExecuteNonQuery();
+
+                        if (filasAfectadas == 0)
+                        {
+                            MessageBox.Show("No se encontró ningún movimiento con ese ID.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            return;
+                        }
                     }
                 }
+
                 MessageBox.Show("Movimiento eliminado.");
-                CargarMovimientos();
                 Limpiar();
+                CargarMovimientos();
             }
             catch (Exception ex)
             {
@@ -230,6 +175,11 @@ namespace MAMUT
             cbx_Movimiento.Items.Add("Traslado");
             cbx_Movimiento.Items.Add("Salida");
           
+        }
+
+        private void cbx_Movimiento_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 
