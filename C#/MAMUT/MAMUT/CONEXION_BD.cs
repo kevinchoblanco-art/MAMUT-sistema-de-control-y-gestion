@@ -12,7 +12,7 @@ namespace SistemaLogin
     public class ConexionBD
     {
         private static string cadena =
-            @"Server=DESKTOP-0TTAEMV;
+            @"Server=DESKTOP-BNE5NMK\SQLEXPRESS;
             Database=MAMUT;
             Integrated Security=True;
             TrustServerCertificate=True;";
@@ -34,6 +34,8 @@ namespace SistemaLogin
         public static string cargo { get; set; }
         public static int ultimoreporte { get; set; }
         public static string fecha { get; set; }
+
+        public static int idAlmacen { get; set; }
     }
 
 }

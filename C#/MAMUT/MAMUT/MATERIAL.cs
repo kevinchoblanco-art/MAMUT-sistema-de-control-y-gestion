@@ -10,10 +10,11 @@ namespace MAMUT
 {
     public partial class MATERIAL : Form
     {
-        private int idSeleccionado;
+        
         public MATERIAL()
         {
             InitializeComponent();
+            contadores.idAlmacen = 1;
         }
 
         private void ListarMateriales()
@@ -45,6 +46,7 @@ namespace MAMUT
 
             label8.Text = contadores.id;
             label9.Text = contadores.fecha;
+            labelALmacen.Text = contadores.idAlmacen.ToString();
 
             CargarUltimoIdProveedor();
         }
@@ -67,7 +69,7 @@ namespace MAMUT
 
                         if (resultado != null && resultado != DBNull.Value)
                         {
-                            // Cambia "lblIdProveedor" por el nombre real de tu Label
+                            
                             label10.Text = resultado.ToString();
                         }
                         else
@@ -109,11 +111,11 @@ namespace MAMUT
                     using (SqlConnection conexion = ConexionBD.Conectar())
                     {
                         conexion.Open();
-                        string sql = "DELETE FROM MATERIAL WHERE IdMaterial = @id";
+                        string sql = "DELETE FROM MATERIAL WHERE IdMaterial = @idMaterial";
 
                         using (SqlCommand cmd = new SqlCommand(sql, conexion))
                         {
-                            cmd.Parameters.AddWithValue("@id", idSeleccionado);
+                            cmd.Parameters.AddWithValue("@idMaterial", idSeleccionado);
                             cmd.ExecuteNonQuery();
                         }
                     }
@@ -140,6 +142,7 @@ namespace MAMUT
             comboTIPO_MATERIAL.SelectedIndex = -1;
             rbdisponible.Checked = false;
             rbenprocesso.Checked = false;
+            textCantidadLlantas.Clear();
 
         }
 
@@ -149,18 +152,21 @@ namespace MAMUT
             {
                 using (SqlConnection conexion = ConexionBD.Conectar())
                 {
+                    contadores.idAlmacen = 1;
                     conexion.Open();
                     string sql = "INSERT INTO MATERIAL " +
-                        "(IdProveedor, IdPersonal, TipoMaterial, Estado, CantidadKg, FechaRecep)" +
-                        " VALUES (@idProv, @idPers, @tipo, @estado, @cant, @fecha)";
+                        "(IdProveedor, IdPersonal, IdAlmacen, TipoMaterial, Estado, CantidadLlantas, CantidadKg, FechaRecep)" +
+                        " VALUES (@idProv, @idPers, @idAlm, @tipo, @estado, @cantLlantas, @cantKg, @fecha)";
 
                     using (SqlCommand cmd = new SqlCommand(sql, conexion))
                     {
-
+                        cmd.Parameters.AddWithValue("@idProv", int.Parse(label10.Text));
                         cmd.Parameters.AddWithValue("@idPers", int.Parse(contadores.id));
+                        cmd.Parameters.AddWithValue("@idAlm", (contadores.idAlmacen));
                         cmd.Parameters.AddWithValue("@tipo", comboTIPO_MATERIAL.Text);
                         cmd.Parameters.AddWithValue("@estado", rbdisponible.Checked ? "Disponible" : "En proceso");
-                        cmd.Parameters.AddWithValue("@cant", decimal.Parse(textCANTIDADKG.Text));
+                        cmd.Parameters.AddWithValue("@cantLlantas", int.Parse(textCantidadLlantas.Text));
+                        cmd.Parameters.AddWithValue("@cantKg", decimal.Parse(textCANTIDADKG.Text));
                         cmd.Parameters.AddWithValue("@fecha", Convert.ToDateTime(contadores.fecha));
 
                         cmd.ExecuteNonQuery();
@@ -202,10 +208,7 @@ namespace MAMUT
         }
 
 
-        private void dateTimePicker1_ValueChanged(object sender, EventArgs e)
-        {
-
-        }
+        
 
         private void rbdisponible_CheckedChanged(object sender, EventArgs e)
         {
@@ -231,7 +234,7 @@ namespace MAMUT
         {
 
         }
-        int selectedRowIndex = -1;
+       
 
 
 
@@ -256,33 +259,67 @@ namespace MAMUT
             {
                 if (DGBMATERIAL.SelectedRows.Count > 0)
                 {
-                    int idSeleccionado = Convert.ToInt32(
-                        DGBMATERIAL.SelectedRows[0].Cells["IdMaterial"].Value);
+                    
+                    if (!int.TryParse(textCantidadLlantas.Text, out int cantLlantas) ||
+                        !decimal.TryParse(textCANTIDADKG.Text, out decimal cantKg))
+                    {
+                        MessageBox.Show("Verifica que la cantidad de llantas y los kilogramos sean números válidos.");
+                        return;
+                    }
+
+                    if (!int.TryParse(label10.Text, out int idProveedor) ||
+                        !int.TryParse(contadores.id, out int idPersonal))
+                    {
+                        MessageBox.Show("El ID de proveedor o de personal no tiene un formato numérico válido.");
+                        return;
+                    }
+
+                    int idSeleccionado = Convert.ToInt32(DGBMATERIAL.SelectedRows[0].Cells["IdMaterial"].Value);
+
+                    
+                    object idAlmacenParam = DBNull.Value;
+                    if (int.TryParse(labelALmacen.Text, out int idAlm) && idAlm > 0)
+                    {
+                        idAlmacenParam = idAlm;
+                    }
+                    else if (contadores.idAlmacen > 0)
+                    {
+                        idAlmacenParam = contadores.idAlmacen;
+                    }
+
+                    
+                    DateTime fechaRecep = DateTime.TryParse(contadores.fecha, out DateTime f) ? f : DateTime.Now;
+
                     using (SqlConnection conexion = ConexionBD.Conectar())
                     {
                         conexion.Open();
                         string sql = "UPDATE MATERIAL SET " +
-                           
+                            "IdProveedor = @idProv, " +
                             "IdPersonal = @idPers, " +
+                            "IdAlmacen = @idAlm, " +
+                            "CantidadLlantas = @cantLlantas, " +
                             "TipoMaterial = @tipo, " +
                             "Estado = @estado, " +
                             "CantidadKg = @cant, " +
                             "FechaRecep = @fecha " +
-                            "WHERE IdMaterial = @id";
+                            "WHERE IdMaterial = @idMaterial";
+
                         using (SqlCommand cmd = new SqlCommand(sql, conexion))
                         {
-                            cmd.Parameters.AddWithValue("@idProv", int.Parse(label10.Text));
-                    
-
-                            cmd.Parameters.AddWithValue("@idPers", int.Parse(contadores.id));
+                            cmd.Parameters.AddWithValue("@idProv", idProveedor);
+                            cmd.Parameters.AddWithValue("@idPers", idPersonal);
+                            cmd.Parameters.AddWithValue("@idAlm", idAlmacenParam); // 2. Parámetro agregado
+                            cmd.Parameters.AddWithValue("@cantLlantas", cantLlantas);
                             cmd.Parameters.AddWithValue("@tipo", comboTIPO_MATERIAL.Text);
                             cmd.Parameters.AddWithValue("@estado", rbdisponible.Checked ? "Disponible" : "En proceso");
-                            cmd.Parameters.AddWithValue("@cant", decimal.Parse(textCANTIDADKG.Text));
-                            cmd.Parameters.AddWithValue("@fecha", Convert.ToDateTime(contadores.fecha));
-                            cmd.Parameters.AddWithValue("@id", idSeleccionado);
+                            cmd.Parameters.AddWithValue("@cant", cantKg);
+                            cmd.Parameters.AddWithValue("@fecha", fechaRecep);
+                            cmd.Parameters.AddWithValue("@idMaterial", idSeleccionado);
+
                             cmd.ExecuteNonQuery();
                         }
                     }
+
                     MessageBox.Show("Material actualizado con éxito.");
                     ListarMateriales();
                     LIMPIAR_Click(sender, e);
@@ -302,26 +339,37 @@ namespace MAMUT
 
         private void DGBMATERIALES_Cell_Click(object sender, DataGridViewCellEventArgs e)
         {
-
-
             if (e.RowIndex >= 0)
             {
-
                 DataGridViewRow columna = DGBMATERIAL.Rows[e.RowIndex];
 
                 label10.Text = columna.Cells["IdProveedor"].Value.ToString();
-
                 comboTIPO_MATERIAL.Text = columna.Cells["TipoMaterial"].Value.ToString();
                 textCANTIDADKG.Text = columna.Cells["CantidadKg"].Value.ToString();
 
+               
+                textCantidadLlantas.Text = columna.Cells["CantidadLlantas"].Value.ToString();
+
+               
+                if (columna.Cells["IdAlmacen"].Value != DBNull.Value)
+                {
+                    labelALmacen.Text = columna.Cells["IdAlmacen"].Value.ToString();
+                }
 
                 string estado = columna.Cells["Estado"].Value.ToString();
                 rbdisponible.Checked = (estado == "Disponible");
                 rbenprocesso.Checked = (estado == "En proceso");
-
             }
         }
 
+        private void textCantidadLlantas_TextChanged(object sender, EventArgs e)
+        {
 
+        }
+
+        private void labelALmacen_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
