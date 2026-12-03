@@ -203,6 +203,12 @@
     <Compile Include="PROVEEDORES.Designer.cs">
       <DependentUpon>PROVEEDORES.cs</DependentUpon>
     </Compile>
+    <Compile Include="REGISTRO_NUEVO_PROVEEDOR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REGISTRO_NUEVO_PROVEEDOR.Designer.cs">
+      <DependentUpon>REGISTRO_NUEVO_PROVEEDOR.cs</DependentUpon>
+    </Compile>
     <Compile Include="REPORTAR.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -244,6 +250,9 @@
     </Compile>
     <EmbeddedResource Include="PROVEEDORES.resx">
       <DependentUpon>PROVEEDORES.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REGISTRO_NUEVO_PROVEEDOR.resx">
+      <DependentUpon>REGISTRO_NUEVO_PROVEEDOR.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="REPORTAR.resx">
       <DependentUpon>REPORTAR.cs</DependentUpon>

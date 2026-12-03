@@ -322,6 +322,10 @@ namespace MAMUT
             }
         }
 
-
+        private void button2_Click(object sender, EventArgs e)
+        {
+            REGISTRO_NUEVO_PROVEEDOR newprov = new REGISTRO_NUEVO_PROVEEDOR();
+            newprov.ShowDialog();
+        }
     }
 }

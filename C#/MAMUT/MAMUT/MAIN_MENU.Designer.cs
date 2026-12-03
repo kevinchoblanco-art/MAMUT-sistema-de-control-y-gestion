@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MAIN_MENU));
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
@@ -37,7 +36,8 @@
             this.sALIRToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mANTENIMIENTOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.gESTIONDEREPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.gESTIONDEPROVEEDORESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.gESTIONDEUSUSARIOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.gESTIONDEMOVIMIENTOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.aYUDAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.aCERCADEToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -47,8 +47,6 @@
             this.rEPORTARERRORDELSISTEMAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.btnMATERIAL = new System.Windows.Forms.Button();
             this.btnLOTES_CAUCHO = new System.Windows.Forms.Button();
-            this.btnMOVIMIENTOS = new System.Windows.Forms.Button();
-            this.btnUSUARIOS = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
@@ -61,10 +59,8 @@
             this.IDuser = new System.Windows.Forms.Label();
             this.apellidoM = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
-            this.REPORT = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.PROVEEDOR = new System.Windows.Forms.Button();
             this.menuStrip1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label2
@@ -138,9 +134,10 @@
             // 
             this.mANTENIMIENTOToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.gESTIONDEREPORTESToolStripMenuItem,
-            this.gESTIONDEPROVEEDORESToolStripMenuItem});
+            this.gESTIONDEUSUSARIOToolStripMenuItem,
+            this.gESTIONDEMOVIMIENTOSToolStripMenuItem});
             this.mANTENIMIENTOToolStripMenuItem.Name = "mANTENIMIENTOToolStripMenuItem";
-            this.mANTENIMIENTOToolStripMenuItem.Size = new System.Drawing.Size(116, 20);
+            this.mANTENIMIENTOToolStripMenuItem.Size = new System.Drawing.Size(114, 20);
             this.mANTENIMIENTOToolStripMenuItem.Text = "MANTENIMIENTO";
             // 
             // gESTIONDEREPORTESToolStripMenuItem
@@ -151,13 +148,19 @@
             this.gESTIONDEREPORTESToolStripMenuItem.Text = "GESTION DE REPORTES";
             this.gESTIONDEREPORTESToolStripMenuItem.Click += new System.EventHandler(this.gESTIONDEREPORTESToolStripMenuItem_Click);
             // 
-            // gESTIONDEPROVEEDORESToolStripMenuItem
+            // gESTIONDEUSUSARIOToolStripMenuItem
             // 
-            this.gESTIONDEPROVEEDORESToolStripMenuItem.BackColor = System.Drawing.Color.Silver;
-            this.gESTIONDEPROVEEDORESToolStripMenuItem.Name = "gESTIONDEPROVEEDORESToolStripMenuItem";
-            this.gESTIONDEPROVEEDORESToolStripMenuItem.Size = new System.Drawing.Size(220, 22);
-            this.gESTIONDEPROVEEDORESToolStripMenuItem.Text = "GESTION DE PROVEEDORES";
-            this.gESTIONDEPROVEEDORESToolStripMenuItem.Click += new System.EventHandler(this.gESTIONDEPROVEEDORESToolStripMenuItem_Click);
+            this.gESTIONDEUSUSARIOToolStripMenuItem.Name = "gESTIONDEUSUSARIOToolStripMenuItem";
+            this.gESTIONDEUSUSARIOToolStripMenuItem.Size = new System.Drawing.Size(220, 22);
+            this.gESTIONDEUSUSARIOToolStripMenuItem.Text = "GESTION DE USUSARIO";
+            this.gESTIONDEUSUSARIOToolStripMenuItem.Click += new System.EventHandler(this.gESTIONDEUSUSARIOToolStripMenuItem_Click);
+            // 
+            // gESTIONDEMOVIMIENTOSToolStripMenuItem
+            // 
+            this.gESTIONDEMOVIMIENTOSToolStripMenuItem.Name = "gESTIONDEMOVIMIENTOSToolStripMenuItem";
+            this.gESTIONDEMOVIMIENTOSToolStripMenuItem.Size = new System.Drawing.Size(220, 22);
+            this.gESTIONDEMOVIMIENTOSToolStripMenuItem.Text = "GESTION DE MOVIMIENTOS";
+            this.gESTIONDEMOVIMIENTOSToolStripMenuItem.Click += new System.EventHandler(this.gESTIONDEMOVIMIENTOSToolStripMenuItem_Click);
             // 
             // aYUDAToolStripMenuItem
             // 
@@ -178,7 +181,7 @@
             this.qUEESUNMOVIMIENTOToolStripMenuItem,
             this.lOSREPORTESToolStripMenuItem});
             this.aCERCADEToolStripMenuItem.Name = "aCERCADEToolStripMenuItem";
-            this.aCERCADEToolStripMenuItem.Size = new System.Drawing.Size(242, 22);
+            this.aCERCADEToolStripMenuItem.Size = new System.Drawing.Size(240, 22);
             this.aCERCADEToolStripMenuItem.Text = "ACERCA DE ";
             // 
             // cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem
@@ -213,7 +216,7 @@
             // 
             this.rEPORTARERRORDELSISTEMAToolStripMenuItem.BackColor = System.Drawing.Color.Silver;
             this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Name = "rEPORTARERRORDELSISTEMAToolStripMenuItem";
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Size = new System.Drawing.Size(242, 22);
+            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Size = new System.Drawing.Size(240, 22);
             this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Text = "REPORTAR ERROR DEL SISTEMA";
             // 
             // btnMATERIAL
@@ -221,9 +224,9 @@
             this.btnMATERIAL.BackColor = System.Drawing.Color.Chocolate;
             this.btnMATERIAL.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnMATERIAL.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnMATERIAL.Location = new System.Drawing.Point(505, 289);
+            this.btnMATERIAL.Location = new System.Drawing.Point(501, 308);
             this.btnMATERIAL.Name = "btnMATERIAL";
-            this.btnMATERIAL.Size = new System.Drawing.Size(289, 33);
+            this.btnMATERIAL.Size = new System.Drawing.Size(289, 46);
             this.btnMATERIAL.TabIndex = 5;
             this.btnMATERIAL.Text = "MATERIAL";
             this.btnMATERIAL.UseVisualStyleBackColor = false;
@@ -234,40 +237,13 @@
             this.btnLOTES_CAUCHO.BackColor = System.Drawing.Color.Gray;
             this.btnLOTES_CAUCHO.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLOTES_CAUCHO.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLOTES_CAUCHO.Location = new System.Drawing.Point(505, 367);
+            this.btnLOTES_CAUCHO.Location = new System.Drawing.Point(501, 360);
             this.btnLOTES_CAUCHO.Name = "btnLOTES_CAUCHO";
-            this.btnLOTES_CAUCHO.Size = new System.Drawing.Size(289, 33);
+            this.btnLOTES_CAUCHO.Size = new System.Drawing.Size(289, 46);
             this.btnLOTES_CAUCHO.TabIndex = 7;
             this.btnLOTES_CAUCHO.Text = "LOTES DE CAUCHO";
             this.btnLOTES_CAUCHO.UseVisualStyleBackColor = false;
             this.btnLOTES_CAUCHO.Click += new System.EventHandler(this.btnLOTES_CAUCHO_Click);
-            // 
-            // btnMOVIMIENTOS
-            // 
-            this.btnMOVIMIENTOS.BackColor = System.Drawing.Color.Silver;
-            this.btnMOVIMIENTOS.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnMOVIMIENTOS.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnMOVIMIENTOS.Location = new System.Drawing.Point(505, 328);
-            this.btnMOVIMIENTOS.Name = "btnMOVIMIENTOS";
-            this.btnMOVIMIENTOS.Size = new System.Drawing.Size(289, 33);
-            this.btnMOVIMIENTOS.TabIndex = 8;
-            this.btnMOVIMIENTOS.Text = "MOVIMIENTOS";
-            this.btnMOVIMIENTOS.UseVisualStyleBackColor = false;
-            this.btnMOVIMIENTOS.Click += new System.EventHandler(this.btnMOVIMIENTOS_Click);
-            // 
-            // btnUSUARIOS
-            // 
-            this.btnUSUARIOS.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.btnUSUARIOS.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnUSUARIOS.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnUSUARIOS.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.btnUSUARIOS.Location = new System.Drawing.Point(505, 406);
-            this.btnUSUARIOS.Name = "btnUSUARIOS";
-            this.btnUSUARIOS.Size = new System.Drawing.Size(289, 33);
-            this.btnUSUARIOS.TabIndex = 9;
-            this.btnUSUARIOS.Text = "USUARIOS";
-            this.btnUSUARIOS.UseVisualStyleBackColor = false;
-            this.btnUSUARIOS.Click += new System.EventHandler(this.btnUSUARIOS_Click);
             // 
             // label3
             // 
@@ -318,7 +294,6 @@
             this.usuario.Size = new System.Drawing.Size(53, 17);
             this.usuario.TabIndex = 15;
             this.usuario.Text = "usuario";
-            this.usuario.Click += new System.EventHandler(this.usuario_Click);
             // 
             // apellidoP
             // 
@@ -339,7 +314,6 @@
             this.nombre.Size = new System.Drawing.Size(56, 17);
             this.nombre.TabIndex = 17;
             this.nombre.Text = "nombre";
-            this.nombre.Click += new System.EventHandler(this.nombre_Click);
             // 
             // cargo
             // 
@@ -391,29 +365,19 @@
             this.label8.TabIndex = 21;
             this.label8.Text = "APELLIDO MATERNO";
             // 
-            // REPORT
+            // PROVEEDOR
             // 
-            this.REPORT.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.REPORT.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.REPORT.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.REPORT.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.REPORT.Location = new System.Drawing.Point(505, 445);
-            this.REPORT.Name = "REPORT";
-            this.REPORT.Size = new System.Drawing.Size(289, 33);
-            this.REPORT.TabIndex = 23;
-            this.REPORT.Text = "REPORTAR";
-            this.REPORT.UseVisualStyleBackColor = false;
-            this.REPORT.Click += new System.EventHandler(this.REPORT_Click);
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(0, 12);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(868, 487);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 24;
-            this.pictureBox1.TabStop = false;
+            this.PROVEEDOR.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.PROVEEDOR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.PROVEEDOR.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.PROVEEDOR.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.PROVEEDOR.Location = new System.Drawing.Point(501, 412);
+            this.PROVEEDOR.Name = "PROVEEDOR";
+            this.PROVEEDOR.Size = new System.Drawing.Size(289, 46);
+            this.PROVEEDOR.TabIndex = 23;
+            this.PROVEEDOR.Text = "PROVEEDORES";
+            this.PROVEEDOR.UseVisualStyleBackColor = false;
+            this.PROVEEDOR.Click += new System.EventHandler(this.PROVEEDOR_Click);
             // 
             // MAIN_MENU
             // 
@@ -422,7 +386,7 @@
             this.AutoSize = true;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(868, 498);
-            this.Controls.Add(this.REPORT);
+            this.Controls.Add(this.PROVEEDOR);
             this.Controls.Add(this.apellidoM);
             this.Controls.Add(this.label8);
             this.Controls.Add(this.ID);
@@ -435,21 +399,18 @@
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.btnUSUARIOS);
-            this.Controls.Add(this.btnMOVIMIENTOS);
             this.Controls.Add(this.btnLOTES_CAUCHO);
             this.Controls.Add(this.btnMATERIAL);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.menuStrip1);
-            this.Controls.Add(this.pictureBox1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "MAIN_MENU";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.MAIN_MENU_Load);
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -467,8 +428,6 @@
         private System.Windows.Forms.ToolStripMenuItem aCERCADEToolStripMenuItem;
         private System.Windows.Forms.Button btnMATERIAL;
         private System.Windows.Forms.Button btnLOTES_CAUCHO;
-        private System.Windows.Forms.Button btnMOVIMIENTOS;
-        private System.Windows.Forms.Button btnUSUARIOS;
         private System.Windows.Forms.ToolStripMenuItem cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem cOMOCAMBIARMICONTRASEÑAToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem qUEESUNMOVIMIENTOToolStripMenuItem;
@@ -487,9 +446,9 @@
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.ToolStripMenuItem mANTENIMIENTOToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem gESTIONDEREPORTESToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem gESTIONDEPROVEEDORESToolStripMenuItem;
-        private System.Windows.Forms.Button REPORT;
+        private System.Windows.Forms.Button PROVEEDOR;
         private System.Windows.Forms.ToolStripMenuItem rEPORTARERRORDELSISTEMAToolStripMenuItem;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ToolStripMenuItem gESTIONDEUSUSARIOToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem gESTIONDEMOVIMIENTOSToolStripMenuItem;
     }
 }

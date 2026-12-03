@@ -60,48 +60,32 @@ namespace MAMUT
             LOTES_DE_CAUCHO lotes = new LOTES_DE_CAUCHO();
             lotes.ShowDialog();
         }
-
-        private void btnMOVIMIENTOS_Click(object sender, EventArgs e)
-        {
-            MOVIMIENTOS material = new MOVIMIENTOS();
-            material.ShowDialog();
-        }
-
-        private void btnUSUARIOS_Click(object sender, EventArgs e)
-        {
-            USUARIOS usuarios = new USUARIOS();
-            usuarios.ShowDialog();
-        }
-
-        private void pictureBox1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void nombre_Click(object sender, EventArgs e)
-        {
-
-        }
-
+    
         private void gESTIONDEREPORTESToolStripMenuItem_Click(object sender, EventArgs e)
         {
             GEST_REPORTES gest_reportes = new GEST_REPORTES();
             gest_reportes.ShowDialog();
-        }
 
-        private void gESTIONDEPROVEEDORESToolStripMenuItem_Click(object sender, EventArgs e)
+        }
+        private void PROVEEDOR_Click(object sender, EventArgs e)
         {
             PROVEEDORES gest_proveedores = new PROVEEDORES();
             gest_proveedores.ShowDialog();
         }
 
-        private void REPORT_Click(object sender, EventArgs e)
+        private void gESTIONDEMOVIMIENTOSToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            REPORTAR report = new REPORTAR();
-            report.ShowDialog();
+            MOVIMIENTOS material = new MOVIMIENTOS();
+            material.ShowDialog();
         }
 
-        private void usuario_Click(object sender, EventArgs e)
+        private void gESTIONDEUSUSARIOToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            USUARIOS usuarios = new USUARIOS();
+            usuarios.ShowDialog();
+        }
+
+        private void MAIN_MENU_Load(object sender, EventArgs e)
         {
 
         }
