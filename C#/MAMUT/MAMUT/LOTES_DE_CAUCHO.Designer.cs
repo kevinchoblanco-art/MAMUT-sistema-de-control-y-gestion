@@ -94,7 +94,7 @@
             this.label2.Size = new System.Drawing.Size(148, 17);
             this.label2.TabIndex = 5;
             this.label2.Text = "ID ALMACENAMIENTO";
-            this.label2.Click += new System.EventHandler(this.label2_Click);
+            
             // 
             // label3
             // 
@@ -117,7 +117,7 @@
             this.label4.Size = new System.Drawing.Size(40, 17);
             this.label4.TabIndex = 7;
             this.label4.Text = "PESO";
-            this.label4.Click += new System.EventHandler(this.label4_Click);
+           
             // 
             // comboCalidad
             // 
@@ -131,7 +131,7 @@
             this.comboCalidad.Name = "comboCalidad";
             this.comboCalidad.Size = new System.Drawing.Size(129, 21);
             this.comboCalidad.TabIndex = 8;
-            this.comboCalidad.SelectedIndexChanged += new System.EventHandler(this.comboCalidad_SelectedIndexChanged);
+           
             // 
             // button1
             // 
@@ -216,7 +216,7 @@
             this.DBGLotes.RowTemplate.Height = 24;
             this.DBGLotes.Size = new System.Drawing.Size(437, 169);
             this.DBGLotes.TabIndex = 14;
-            this.DBGLotes.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DBGLotes_CellContentClick);
+            
             // 
             // label5
             // 
