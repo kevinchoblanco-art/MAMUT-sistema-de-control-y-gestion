@@ -52,18 +52,24 @@
             this.label8 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
             this.label10 = new System.Windows.Forms.Label();
-            this.button2 = new System.Windows.Forms.Button();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.textCantidadLlantas = new System.Windows.Forms.TextBox();
+            this.label11 = new System.Windows.Forms.Label();
+            this.labelALmacen = new System.Windows.Forms.Label();
+            this.label = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.DGBMATERIAL)).BeginInit();
             this.SuspendLayout();
             // 
             // DGBMATERIAL
             // 
+            this.DGBMATERIAL.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.DGBMATERIAL.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.DGBMATERIAL.Location = new System.Drawing.Point(247, 183);
+            this.DGBMATERIAL.Location = new System.Drawing.Point(219, 174);
             this.DGBMATERIAL.Name = "DGBMATERIAL";
+            this.DGBMATERIAL.ReadOnly = true;
             this.DGBMATERIAL.RowHeadersWidth = 51;
             this.DGBMATERIAL.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.DGBMATERIAL.Size = new System.Drawing.Size(603, 251);
+            this.DGBMATERIAL.Size = new System.Drawing.Size(647, 274);
             this.DGBMATERIAL.TabIndex = 0;
             this.DGBMATERIAL.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DGBMATERIALES_Cell_Click);
             // 
@@ -175,7 +181,7 @@
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(377, 101);
+            this.label2.Location = new System.Drawing.Point(347, 102);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(107, 17);
             this.label2.TabIndex = 12;
@@ -187,7 +193,7 @@
             this.label3.AutoSize = true;
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(138, 101);
+            this.label3.Location = new System.Drawing.Point(158, 102);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(93, 17);
             this.label3.TabIndex = 13;
@@ -279,11 +285,11 @@
             this.label7.AutoSize = true;
             this.label7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(0, 381);
+            this.label7.Location = new System.Drawing.Point(24, 382);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(231, 17);
+            this.label7.Size = new System.Drawing.Size(167, 17);
             this.label7.TabIndex = 21;
-            this.label7.Text = "INSERTAR FECHA DE RECEBIMIENTO";
+            this.label7.Text = "FECHA DE RECEBIMIENTO";
             // 
             // ACTUALIZAR
             // 
@@ -323,7 +329,7 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(520, 101);
+            this.label10.Location = new System.Drawing.Point(473, 102);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(52, 17);
             this.label10.TabIndex = 25;
@@ -812,6 +818,5 @@
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Label labelALmacen;
         private System.Windows.Forms.Label label;
->>>>>>> 3a3a02bc8a97d7e0348cd2fb082fe0c281f83ca0
     }
 }

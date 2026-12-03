@@ -12,11 +12,7 @@ namespace SistemaLogin
     public class ConexionBD
     {
         private static string cadena =
-<<<<<<< HEAD
-            @"Server=AFK®25;
-=======
             @"Server=DESKTOP-BNE5NMK\SQLEXPRESS;
->>>>>>> 3a3a02bc8a97d7e0348cd2fb082fe0c281f83ca0
             Database=MAMUT;
             Integrated Security=True;
             TrustServerCertificate=True;";
