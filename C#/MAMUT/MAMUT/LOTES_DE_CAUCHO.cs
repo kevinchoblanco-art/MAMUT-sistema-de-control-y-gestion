@@ -1,91 +1,71 @@
 ﻿//JOSE ARMANDO ARAJA GUTIERREZ
-
 using SistemaLogin;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
 using System.Data.SqlClient;
+using System.Windows.Forms;
 
 namespace MAMUT
 {
     public partial class LOTES_DE_CAUCHO : Form
     {
-        public LOTES_DE_CAUCHO()
+        private readonly int _idPersonalActual;
+
+        public LOTES_DE_CAUCHO() : this(1)
+        {
+        }
+
+        public LOTES_DE_CAUCHO(int idPersonalActual)
         {
             InitializeComponent();
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void DBGLotes_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
-        }
-        private void listar_lotes()
-        {
-            try
-            {
-                using (SqlConnection conexion = ConexionBD.Conectar())
-                {
-                    if (conexion.State != ConnectionState.Open)
-                    {
-                        conexion.Open();
-                    }
-
-                    string sql = "SELECT * FROM LOTE_DE_CAUCHO";
-
-                    using (SqlDataAdapter adaptador = new SqlDataAdapter(sql, conexion))
-                    {
-                        DataTable tabla = new DataTable();
-                        adaptador.Fill(tabla);
-                        DBGLotes.DataSource = tabla;
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error al listar: " + ex.Message);
-            }
+            _idPersonalActual = idPersonalActual;
         }
 
         private void LOTES_DE_CAUCHO_Load(object sender, EventArgs e)
         {
-            listar_lotes();
+            Listar_lotes();
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
             try
             {
+                string idLote = textID_Lote.Text.Trim();
+                decimal pesoKg = decimal.Parse(textPeso.Text.Trim());
+
                 using (SqlConnection conexion = ConexionBD.Conectar())
                 {
                     if (conexion.State != ConnectionState.Open)
                     {
                         conexion.Open();
                     }
-                    string sql = "INSERT INTO LOTE_DE_CAUCHO (IdLote, IdAlmacen, Calidad, PesoKg) VALUES (@IdLote, @IdAlmacen, @Calidad, @PesoKg)";
+
+                    const string sql = "INSERT INTO LOTE_DE_CAUCHO (IdLote, IdAlmacen, Calidad, PesoKg) VALUES (@IdLote, @IdAlmacen, @Calidad, @PesoKg)";
                     using (SqlCommand cmd = new SqlCommand(sql, conexion))
                     {
-                        cmd.Parameters.AddWithValue("@IdLote", textID_Lote.Text.Trim());
+                        cmd.Parameters.AddWithValue("@IdLote", idLote);
                         cmd.Parameters.AddWithValue("@IdAlmacen", textID_Almacenamiento.Text.Trim());
                         cmd.Parameters.AddWithValue("@Calidad", comboCalidad.Text.Trim());
-                        cmd.Parameters.AddWithValue("@PesoKg", textPeso.Text.Trim());
+                        cmd.Parameters.AddWithValue("@PesoKg", pesoKg);
 
                         cmd.ExecuteNonQuery();
                     }
                 }
 
+                MovimientoService.RegistrarMovimientoSilencioso(
+                    idLote: idLote,
+                    idPersonal: _idPersonalActual,
+                    cantidadMovida: pesoKg,
+                    fechaMovimiento: DateTime.Now,
+                    tipoMovimiento: "Ingreso"
+                );
+
                 MessageBox.Show("Registrado correctamente");
                 Listar_lotes();
+            }
+            catch (FormatException)
+            {
+                MessageBox.Show("Ingresa un peso numérico válido.");
             }
             catch (Exception ex)
             {
@@ -97,7 +77,7 @@ namespace MAMUT
         {
             try
             {
-                string sql = "SELECT * FROM LOTE_DE_CAUCHO";
+                const string sql = "SELECT * FROM LOTE_DE_CAUCHO";
                 using (SqlConnection con = ConexionBD.Conectar())
                 using (SqlDataAdapter adaptador = new SqlDataAdapter(sql, con))
                 {
@@ -112,7 +92,6 @@ namespace MAMUT
             }
         }
 
-
         private void button2_Click(object sender, EventArgs e)
         {
             try
@@ -124,16 +103,20 @@ namespace MAMUT
                         con.Open();
                     }
 
-                    string sql = "UPDATE LOTE_DE_CAUCHO SET IdAlmacen = @alm, Calidad = @cal, PesoKg = @peso WHERE IdLote = @id";
-                    SqlCommand cmd = new SqlCommand(sql, con);
-                    cmd.Parameters.AddWithValue("@id", textID_Lote.Text.Trim());
-                    cmd.Parameters.AddWithValue("@alm", textID_Almacenamiento.Text.Trim());
-                    cmd.Parameters.AddWithValue("@cal", comboCalidad.Text.Trim());
-                    cmd.Parameters.AddWithValue("@peso", textPeso.Text.Trim());
+                    const string sql = "UPDATE LOTE_DE_CAUCHO SET IdAlmacen = @alm, Calidad = @cal, PesoKg = @peso WHERE IdLote = @id";
+                    using (SqlCommand cmd = new SqlCommand(sql, con))
+                    {
+                        cmd.Parameters.AddWithValue("@id", textID_Lote.Text.Trim());
+                        cmd.Parameters.AddWithValue("@alm", textID_Almacenamiento.Text.Trim());
+                        cmd.Parameters.AddWithValue("@cal", comboCalidad.Text.Trim());
+                        cmd.Parameters.AddWithValue("@peso", textPeso.Text.Trim());
 
-                    cmd.ExecuteNonQuery();
+                        cmd.ExecuteNonQuery();
+                    }
+
                     MessageBox.Show("Actualizado");
                 }
+
                 Listar_lotes();
             }
             catch (Exception ex)
@@ -162,25 +145,29 @@ namespace MAMUT
                     return;
                 }
 
-                using (SqlConnection con = ConexionBD.Conectar()) // Si usas otro nombre de conexión en tu clase, cámbialo aquí
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
-                    string sql = "SELECT * FROM LOTE_DE_CAUCHO WHERE IdLote = @id";
-                    SqlCommand cmd = new SqlCommand(sql, con);
-                    cmd.Parameters.AddWithValue("@id", textID_Lote.Text.Trim());
-
-                    SqlDataAdapter da = new SqlDataAdapter(cmd);
-                    DataTable dt = new DataTable();
-                    da.Fill(dt);
-
-                    if (dt.Rows.Count > 0)
+                    const string sql = "SELECT * FROM LOTE_DE_CAUCHO WHERE IdLote = @id";
+                    using (SqlCommand cmd = new SqlCommand(sql, con))
                     {
-                        textID_Almacenamiento.Text = dt.Rows[0]["IdAlmacen"].ToString();
-                        comboCalidad.Text = dt.Rows[0]["Calidad"].ToString();
-                        textPeso.Text = dt.Rows[0]["PesoKg"].ToString();
-                    }
-                    else
-                    {
-                        MessageBox.Show("No se encontró ese lote.");
+                        cmd.Parameters.AddWithValue("@id", textID_Lote.Text.Trim());
+
+                        using (SqlDataAdapter da = new SqlDataAdapter(cmd))
+                        {
+                            DataTable dt = new DataTable();
+                            da.Fill(dt);
+
+                            if (dt.Rows.Count > 0)
+                            {
+                                textID_Almacenamiento.Text = dt.Rows[0]["IdAlmacen"].ToString();
+                                comboCalidad.Text = dt.Rows[0]["Calidad"].ToString();
+                                textPeso.Text = dt.Rows[0]["PesoKg"].ToString();
+                            }
+                            else
+                            {
+                                MessageBox.Show("No se encontró ese lote.");
+                            }
+                        }
                     }
                 }
             }
@@ -212,27 +199,28 @@ namespace MAMUT
                     return;
                 }
 
-                using (SqlConnection con = ConexionBD.Conectar()) // Usa aquí tu conexión actual
+                using (SqlConnection con = ConexionBD.Conectar())
                 {
-                    string sql = "DELETE FROM LOTE_DE_CAUCHO WHERE UPPER(LTRIM(RTRIM(IdLote))) = UPPER(@id)";
-                    SqlCommand cmd = new SqlCommand(sql, con);
-                    cmd.Parameters.AddWithValue("@id", textID_Lote.Text.Trim());
-
-                    con.Open();
-                    int filas = cmd.ExecuteNonQuery();
-
-                    if (filas > 0)
+                    const string sql = "DELETE FROM LOTE_DE_CAUCHO WHERE UPPER(LTRIM(RTRIM(IdLote))) = UPPER(@id)";
+                    using (SqlCommand cmd = new SqlCommand(sql, con))
                     {
-                        MessageBox.Show("Lote eliminado correctamente.");
-                        textID_Lote.Clear();
-                        textID_Almacenamiento.Clear();
-                        textPeso.Clear();
-                        Listar_lotes();
-                        // Aquí llamas a tu método para limpiar y recargar DBGLotes
-                    }
-                    else
-                    {
-                        MessageBox.Show("No se encontró ese ID_Lote para eliminar.");
+                        cmd.Parameters.AddWithValue("@id", textID_Lote.Text.Trim());
+
+                        con.Open();
+                        int filas = cmd.ExecuteNonQuery();
+
+                        if (filas > 0)
+                        {
+                            MessageBox.Show("Lote eliminado correctamente.");
+                            textID_Lote.Clear();
+                            textID_Almacenamiento.Clear();
+                            textPeso.Clear();
+                            Listar_lotes();
+                        }
+                        else
+                        {
+                            MessageBox.Show("No se encontró ese ID_Lote para eliminar.");
+                        }
                     }
                 }
             }
@@ -240,16 +228,6 @@ namespace MAMUT
             {
                 MessageBox.Show("Error al eliminar: " + ex.Message);
             }
-        }
-
-        private void comboCalidad_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label4_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }
