@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-<<<<<<< HEAD
             this.DGBMATERIAL = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
             this.GUARDAR = new System.Windows.Forms.Button();
@@ -337,7 +336,7 @@
             // 
             // button2
             // 
-            this.button2.BackColor = System.Drawing.Color.Chocolate;
+            /*this.button2.BackColor = System.Drawing.Color.Chocolate;
             this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button2.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.Location = new System.Drawing.Point(604, 93);
@@ -346,7 +345,7 @@
             this.button2.TabIndex = 26;
             this.button2.Text = "REGISTRAR NUEVO PROVEEDR";
             this.button2.UseVisualStyleBackColor = false;
-            this.button2.Click += new System.EventHandler(this.button2_Click);
+            this.button2.Click += new System.EventHandler(this.button2_Click);*/
             // 
             // MATERIAL
             // 
@@ -384,7 +383,7 @@
             this.ResumeLayout(false);
             this.PerformLayout();
 
-=======
+
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MATERIAL));
             this.DGBMATERIAL = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
@@ -780,8 +779,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
-
->>>>>>> 3a3a02bc8a97d7e0348cd2fb082fe0c281f83ca0
         }
 
         #endregion
@@ -808,11 +805,10 @@
         private System.Windows.Forms.Button ACTUALIZAR;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label9;
-<<<<<<< HEAD
+
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Button button2;
-=======
-        private System.Windows.Forms.Label label10;
+
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.TextBox textCantidadLlantas;
         private System.Windows.Forms.Label label11;
