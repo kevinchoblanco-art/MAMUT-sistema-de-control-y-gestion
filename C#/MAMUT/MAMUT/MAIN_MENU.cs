@@ -133,5 +133,80 @@ namespace MAMUT
             MOVIMIENTOS material = new MOVIMIENTOS();
             material.ShowDialog();
         }
+
+        private void label7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox12_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label8_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void apellidoM_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label9_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ID_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void IDuser_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void cargo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void nombre_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void apellidoP_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void usuario_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(REGISTRO_NUEVO_PROVEEDOR));
             this.salir = new System.Windows.Forms.Button();
             this.GUARDARREPO = new System.Windows.Forms.Button();
             this.COD = new System.Windows.Forms.Label();
@@ -41,6 +43,11 @@
             this.TIPO_REPO = new System.Windows.Forms.ComboBox();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // salir
@@ -51,9 +58,13 @@
             this.salir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.salir.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.salir.ForeColor = System.Drawing.Color.SeaShell;
-            this.salir.Location = new System.Drawing.Point(39, 432);
+            this.salir.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.salir.ImageIndex = 27;
+            this.salir.ImageList = this.imageList1;
+            this.salir.Location = new System.Drawing.Point(49, 397);
             this.salir.Name = "salir";
-            this.salir.Size = new System.Drawing.Size(161, 43);
+            this.salir.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
+            this.salir.Size = new System.Drawing.Size(161, 53);
             this.salir.TabIndex = 36;
             this.salir.Text = "SALIR";
             this.salir.UseVisualStyleBackColor = false;
@@ -66,9 +77,13 @@
             this.GUARDARREPO.FlatAppearance.BorderSize = 2;
             this.GUARDARREPO.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.GUARDARREPO.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.GUARDARREPO.Location = new System.Drawing.Point(212, 432);
+            this.GUARDARREPO.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.GUARDARREPO.ImageIndex = 17;
+            this.GUARDARREPO.ImageList = this.imageList1;
+            this.GUARDARREPO.Location = new System.Drawing.Point(226, 397);
             this.GUARDARREPO.Name = "GUARDARREPO";
-            this.GUARDARREPO.Size = new System.Drawing.Size(161, 43);
+            this.GUARDARREPO.Padding = new System.Windows.Forms.Padding(10, 0, 0, 0);
+            this.GUARDARREPO.Size = new System.Drawing.Size(159, 53);
             this.GUARDARREPO.TabIndex = 35;
             this.GUARDARREPO.Text = "GUARDAR PROVEEDOR";
             this.GUARDARREPO.UseCompatibleTextRendering = true;
@@ -78,7 +93,7 @@
             // 
             this.COD.AutoSize = true;
             this.COD.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.COD.Location = new System.Drawing.Point(209, 96);
+            this.COD.Location = new System.Drawing.Point(165, 110);
             this.COD.Name = "COD";
             this.COD.Size = new System.Drawing.Size(28, 16);
             this.COD.TabIndex = 31;
@@ -87,7 +102,7 @@
             // DETALLREPO
             // 
             this.DETALLREPO.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.DETALLREPO.Location = new System.Drawing.Point(49, 233);
+            this.DETALLREPO.Location = new System.Drawing.Point(49, 220);
             this.DETALLREPO.Name = "DETALLREPO";
             this.DETALLREPO.Size = new System.Drawing.Size(305, 20);
             this.DETALLREPO.TabIndex = 30;
@@ -97,7 +112,7 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(36, 199);
+            this.label7.Location = new System.Drawing.Point(36, 200);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(74, 17);
             this.label7.TabIndex = 29;
@@ -107,7 +122,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(36, 125);
+            this.label6.Location = new System.Drawing.Point(33, 146);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(67, 17);
             this.label6.TabIndex = 28;
@@ -116,7 +131,7 @@
             // NOMBREREPO
             // 
             this.NOMBREREPO.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.NOMBREREPO.Location = new System.Drawing.Point(49, 159);
+            this.NOMBREREPO.Location = new System.Drawing.Point(49, 166);
             this.NOMBREREPO.Name = "NOMBREREPO";
             this.NOMBREREPO.Size = new System.Drawing.Size(305, 20);
             this.NOMBREREPO.TabIndex = 27;
@@ -125,7 +140,7 @@
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(36, 341);
+            this.label5.Location = new System.Drawing.Point(36, 312);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(140, 17);
             this.label5.TabIndex = 25;
@@ -135,7 +150,7 @@
             // 
             this.reporte1.AutoSize = true;
             this.reporte1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.reporte1.Location = new System.Drawing.Point(36, 95);
+            this.reporte1.Location = new System.Drawing.Point(154, 93);
             this.reporte1.Name = "reporte1";
             this.reporte1.Size = new System.Drawing.Size(161, 17);
             this.reporte1.TabIndex = 21;
@@ -144,9 +159,12 @@
             // label1
             // 
             this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Segoe UI Black", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Chocolate;
-            this.label1.Location = new System.Drawing.Point(41, 23);
+            this.label1.ImageIndex = 28;
+            this.label1.ImageList = this.imageList1;
+            this.label1.Location = new System.Drawing.Point(31, 32);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(370, 47);
             this.label1.TabIndex = 20;
@@ -162,7 +180,7 @@
             "REPORTE DE LOTE",
             "REPORTE DE PROVEEDOR",
             "REPORTE DE ERROR DE SISTEMA"});
-            this.TIPO_REPO.Location = new System.Drawing.Point(49, 370);
+            this.TIPO_REPO.Location = new System.Drawing.Point(49, 342);
             this.TIPO_REPO.Name = "TIPO_REPO";
             this.TIPO_REPO.Size = new System.Drawing.Size(305, 25);
             this.TIPO_REPO.TabIndex = 26;
@@ -170,7 +188,7 @@
             // textBox1
             // 
             this.textBox1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.textBox1.Location = new System.Drawing.Point(49, 306);
+            this.textBox1.Location = new System.Drawing.Point(49, 277);
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(305, 20);
             this.textBox1.TabIndex = 38;
@@ -180,17 +198,72 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(36, 276);
+            this.label2.Location = new System.Drawing.Point(33, 257);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(77, 17);
             this.label2.TabIndex = 37;
             this.label2.Text = "DIRECCION";
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(103, 82);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(45, 50);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 39;
+            this.pictureBox1.TabStop = false;
+            // 
+            // imageList1
+            // 
+            this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
+            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
+            this.imageList1.Images.SetKeyName(0, "Gemini_Generated_Image_a2rds9a2rds9a2rd.png");
+            this.imageList1.Images.SetKeyName(1, "Gemini_Generated_Image_xegf6zxegf6zxegf.png");
+            this.imageList1.Images.SetKeyName(2, "WhatsApp Image 2026-12-03 at 5.39.55 PM (3).png");
+            this.imageList1.Images.SetKeyName(3, "Gemini_Generated_Image_jdole6jdole6jdol.png");
+            this.imageList1.Images.SetKeyName(4, "Gemini_Generated_Image_ykzjmhykzjmhykzj.png");
+            this.imageList1.Images.SetKeyName(5, "WhatsApp Image 2026-12-03 at 5.39.55 PM.png");
+            this.imageList1.Images.SetKeyName(6, "WhatsApp Image 2026-12-03 at 5.41.55 PM.png");
+            this.imageList1.Images.SetKeyName(7, "WhatsApp Image 2026-12-03 at 7.34.36 PM (3).png");
+            this.imageList1.Images.SetKeyName(8, "WhatsApp Image 2026-12-03 at 7.34.36 PM (9).png");
+            this.imageList1.Images.SetKeyName(9, "WhatsApp Image 2026-12-03 at 5.40.17 PM.png");
+            this.imageList1.Images.SetKeyName(10, "WhatsApp Image 2026-12-03 at 7.34.36 PM (4).png");
+            this.imageList1.Images.SetKeyName(11, "Gemini_Generated_Image_a2rds9a2rds9a2rd.png");
+            this.imageList1.Images.SetKeyName(12, "Gemini_Generated_Image_xegf6zxegf6zxegf.png");
+            this.imageList1.Images.SetKeyName(13, "WhatsApp Image 2026-12-03 at 5.39.55 PM (3).png");
+            this.imageList1.Images.SetKeyName(14, "WhatsApp Image 2026-12-03 at 5.41.20 PM.png");
+            this.imageList1.Images.SetKeyName(15, "WhatsApp Image 2026-12-03 at 7.34.36 PM (1).png");
+            this.imageList1.Images.SetKeyName(16, "WhatsApp Image 2026-12-03 at 7.34.36 PM (7).png");
+            this.imageList1.Images.SetKeyName(17, "Gemini_Generated_Image_vtx34svtx34svtx3.png");
+            this.imageList1.Images.SetKeyName(18, "WhatsApp Image 2026-12-03 at 5.39.55 PM (1).png");
+            this.imageList1.Images.SetKeyName(19, "WhatsApp Image 2026-12-03 at 5.40.32 PM.png");
+            this.imageList1.Images.SetKeyName(20, "WhatsApp Image 2026-12-03 at 5.49.27 PM.png");
+            this.imageList1.Images.SetKeyName(21, "WhatsApp Image 2026-12-03 at 7.34.36 PM (5).png");
+            this.imageList1.Images.SetKeyName(22, "WhatsApp Image 2026-12-03 at 7.34.36 PM.png");
+            this.imageList1.Images.SetKeyName(23, "WhatsApp Image 2026-12-03 at 5.39.55 PM (2).png");
+            this.imageList1.Images.SetKeyName(24, "WhatsApp Image 2026-12-03 at 5.41.07 PM.png");
+            this.imageList1.Images.SetKeyName(25, "WhatsApp Image 2026-12-03 at 7.34.36 PM (2).png");
+            this.imageList1.Images.SetKeyName(26, "image_8fb0261e.jpg");
+            this.imageList1.Images.SetKeyName(27, "45807648-logout-sign-icon-sign-out-button.png");
+            this.imageList1.Images.SetKeyName(28, "70536702-delete-vector-pictogram-style-is-flat-graphic-symbol (1).png");
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
+            this.pictureBox2.Location = new System.Drawing.Point(-2, -148);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(429, 722);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox2.TabIndex = 40;
+            this.pictureBox2.TabStop = false;
+            // 
             // REGISTRO_NUEVO_PROVEEDOR
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(423, 496);
+            this.ClientSize = new System.Drawing.Size(423, 478);
+            this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.textBox1);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.salir);
@@ -204,9 +277,12 @@
             this.Controls.Add(this.label5);
             this.Controls.Add(this.reporte1);
             this.Controls.Add(this.label1);
+            this.Controls.Add(this.pictureBox2);
             this.Name = "REGISTRO_NUEVO_PROVEEDOR";
             this.Text = "REGISTRO_NUEVO_PROVEEDOR";
             this.Load += new System.EventHandler(this.REGISTRO_NUEVO_PROVEEDOR_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -227,5 +303,8 @@
         private System.Windows.Forms.ComboBox TIPO_REPO;
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ImageList imageList1;
+        private System.Windows.Forms.PictureBox pictureBox2;
     }
 }
