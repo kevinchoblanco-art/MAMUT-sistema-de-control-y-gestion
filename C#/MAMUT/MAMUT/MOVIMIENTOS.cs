@@ -2,7 +2,6 @@
 
 using SistemaLogin;
 using System;
-using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using System.Windows.Forms;
@@ -14,8 +13,9 @@ namespace MAMUT
         public MOVIMIENTOS()
         {
             InitializeComponent();
+            txtFecha_Movimiento.Text = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
+            llenarTipoMovimiento();
             CargarMovimientos();
-            llenarCargo();
         }
 
         private void CargarMovimientos()
@@ -37,23 +37,30 @@ namespace MAMUT
             }
         }
 
-        
-
         private void btnActualizar_Click(object sender, EventArgs e)
         {
-            string id = txtId_movimiento.Text;
-            if (string.IsNullOrWhiteSpace(id) && dtgMovimientos.CurrentRow != null)
-                id = dtgMovimientos.CurrentRow.Cells[0].Value?.ToString();
-
-            if (string.IsNullOrWhiteSpace(id))
+            if (dtgMovimientos.CurrentRow == null)
             {
                 MessageBox.Show("Selecciona un movimiento de la tabla primero.");
+                return;
+            }
+
+            string id = dtgMovimientos.CurrentRow.Cells[0].Value?.ToString();
+            if (string.IsNullOrWhiteSpace(id))
+            {
+                MessageBox.Show("El registro seleccionado no tiene un ID válido.");
                 return;
             }
 
             if (!decimal.TryParse(txtCantidad_Movimiento.Text, out decimal cantidad))
             {
                 MessageBox.Show("Ingresa una cantidad numérica válida.");
+                return;
+            }
+
+            if (!DateTime.TryParse(txtFecha_Movimiento.Text, out DateTime fecha))
+            {
+                MessageBox.Show("Ingresa una fecha válida (ej. 2026-12-04 15:30:00).");
                 return;
             }
 
@@ -64,20 +71,16 @@ namespace MAMUT
                     con.Open();
 
                     string query = @"UPDATE MOVIMIENTO
-                         SET IdLote = @IdLote,
-                             IdPersonal = @IdPersonal,
-                             CantidadMovida = @CantidadMovida,
-                             FechaMovimiento = @FechaMovimiento,
-                             TipoMovimiento = @TipoMovimiento
-                         WHERE IdMovimiento = @IdMovimiento";
+                                     SET CantidadMovida = @CantidadMovida,
+                                         FechaMovimiento = @FechaMovimiento,
+                                         TipoMovimiento = @TipoMovimiento
+                                     WHERE IdMovimiento = @IdMovimiento";
 
                     using (SqlCommand cmd = new SqlCommand(query, con))
                     {
                         cmd.Parameters.AddWithValue("@IdMovimiento", id);
-                        cmd.Parameters.AddWithValue("@IdLote", txtId_Lote.Text.Trim());
-                        cmd.Parameters.AddWithValue("@IdPersonal", txtId_Personal.Text.Trim());
                         cmd.Parameters.AddWithValue("@CantidadMovida", cantidad);
-                        cmd.Parameters.AddWithValue("@FechaMovimiento", txtFecha_Movimiento.Text.Trim());
+                        cmd.Parameters.AddWithValue("@FechaMovimiento", fecha);
                         cmd.Parameters.AddWithValue("@TipoMovimiento", cbx_Movimiento.Text.Trim());
 
                         cmd.ExecuteNonQuery();
@@ -96,14 +99,21 @@ namespace MAMUT
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(txtId_movimiento.Text))
+            if (dtgMovimientos.CurrentRow == null)
             {
-                MessageBox.Show("Selecciona o ingresa un movimiento para eliminar.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Selecciona un movimiento de la tabla para eliminar.", "Validación", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            string id = dtgMovimientos.CurrentRow.Cells[0].Value?.ToString();
+            if (string.IsNullOrWhiteSpace(id))
+            {
+                MessageBox.Show("El registro seleccionado no tiene un ID válido.");
                 return;
             }
 
             DialogResult respuesta = MessageBox.Show(
-                "¿Seguro que deseas eliminar este movimiento?",
+                $"¿Seguro que deseas eliminar el movimiento {id}?",
                 "Confirmar",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question);
@@ -120,14 +130,8 @@ namespace MAMUT
                     string query = "DELETE FROM MOVIMIENTO WHERE IdMovimiento = @id";
                     using (SqlCommand cmd = new SqlCommand(query, con))
                     {
-                        cmd.Parameters.Add("@id", SqlDbType.VarChar, 50).Value = txtId_movimiento.Text.Trim();
-                        int filasAfectadas = cmd.ExecuteNonQuery();
-
-                        if (filasAfectadas == 0)
-                        {
-                            MessageBox.Show("No se encontró ningún movimiento con ese ID.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                            return;
-                        }
+                        cmd.Parameters.Add("@id", SqlDbType.VarChar, 50).Value = id;
+                        cmd.ExecuteNonQuery();
                     }
                 }
 
@@ -145,9 +149,6 @@ namespace MAMUT
 
         private void Limpiar()
         {
-            txtId_movimiento.Clear();
-            txtId_Lote.Clear();
-            txtId_Personal.Clear();
             txtCantidad_Movimiento.Clear();
             txtFecha_Movimiento.Text = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss");
             cbx_Movimiento.SelectedIndex = -1;
@@ -157,30 +158,67 @@ namespace MAMUT
         {
             if (e.RowIndex < 0) return;
             var f = dtgMovimientos.Rows[e.RowIndex];
-            txtId_movimiento.Text = f.Cells[0].Value?.ToString();
-            txtId_Lote.Text = f.Cells[1].Value?.ToString();
-            txtId_Personal.Text = f.Cells[2].Value?.ToString();
             txtCantidad_Movimiento.Text = f.Cells[3].Value?.ToString();
             if (DateTime.TryParse(f.Cells[4].Value?.ToString(), out DateTime fecha))
                 txtFecha_Movimiento.Text = fecha.ToString("yyyy-MM-dd HH:mm:ss");
             cbx_Movimiento.Text = f.Cells[5].Value?.ToString();
         }
 
-        private void llenarCargo()
+        private void llenarTipoMovimiento()
         {
-            cbx_Movimiento.Items.Clear(); 
-            cbx_Movimiento.DropDownStyle = ComboBoxStyle.DropDownList; 
+            cbx_Movimiento.Items.Clear();
+            cbx_Movimiento.DropDownStyle = ComboBoxStyle.DropDownList;
 
             cbx_Movimiento.Items.Add("Ingreso");
             cbx_Movimiento.Items.Add("Traslado");
             cbx_Movimiento.Items.Add("Salida");
-          
         }
 
         private void cbx_Movimiento_SelectedIndexChanged(object sender, EventArgs e)
         {
 
         }
-    }
 
+        private void button1_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (SqlConnection con = ConexionBD.Conectar())
+                {
+                    con.Open();
+                    string query = "SELECT * FROM MOVIMIENTO WHERE 1=1";
+                    SqlCommand cmd = new SqlCommand();
+                    cmd.Connection = con;
+
+                    if (decimal.TryParse(txtCantidad_Movimiento.Text, out decimal cantidad))
+                    {
+                        query += " AND CantidadMovida = @Cantidad";
+                        cmd.Parameters.AddWithValue("@Cantidad", cantidad);
+                    }
+
+                    if (DateTime.TryParse(txtFecha_Movimiento.Text, out DateTime fecha))
+                    {
+                        query += " AND CAST(FechaMovimiento AS DATE) = @Fecha";
+                        cmd.Parameters.AddWithValue("@Fecha", fecha.Date);
+                    }
+
+                    if (!string.IsNullOrWhiteSpace(cbx_Movimiento.Text))
+                    {
+                        query += " AND TipoMovimiento = @Tipo";
+                        cmd.Parameters.AddWithValue("@Tipo", cbx_Movimiento.Text);
+                    }
+
+                    cmd.CommandText = query;
+                    SqlDataAdapter da = new SqlDataAdapter(cmd);
+                    DataTable dt = new DataTable();
+                    da.Fill(dt);
+                    dtgMovimientos.DataSource = dt;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error: " + ex.Message);
+            }
+        }
+    }
 }
