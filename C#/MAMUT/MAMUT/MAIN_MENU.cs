@@ -81,13 +81,57 @@ namespace MAMUT
 
         private void gESTIONDEUSUSARIOToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            USUARIOS usuarios = new USUARIOS();
-            usuarios.ShowDialog();
+            
         }
 
         private void MAIN_MENU_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void iNICIOToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            USUARIOS usuarios = new USUARIOS();
+            usuarios.ShowDialog();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            REPORTAR report = new REPORTAR();
+            report.ShowDialog();
+        }
+
+        private void pictureBox7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void rEPORTESToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GEST_REPORTES gest_reportes = new GEST_REPORTES();
+            gest_reportes.ShowDialog();
+        }
+
+        private void uSUARIOSToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            USUARIOS usuarios = new USUARIOS();
+            usuarios.ShowDialog();
+        }
+
+        private void mOVIMIENTOSToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MOVIMIENTOS material = new MOVIMIENTOS();
+            material.ShowDialog();
         }
     }
 }
