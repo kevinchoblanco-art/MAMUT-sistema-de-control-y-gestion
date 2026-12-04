@@ -372,6 +372,23 @@ namespace MAMUT
         {
 
         }
+
+        private void menuStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
+        }
+
+        private void nUEVOPROVEEDORToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            REGISTRO_NUEVO_PROVEEDOR ventana = new REGISTRO_NUEVO_PROVEEDOR();
+            ventana.ShowDialog();
+        }
+
+        private void iNVENTARIOToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ALMACEN ventana = new ALMACEN();
+            ventana.ShowDialog();
+        }
     }
 }
 
