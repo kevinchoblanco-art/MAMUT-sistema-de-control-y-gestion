@@ -229,5 +229,11 @@ namespace MAMUT
             MATERIAL material = new MATERIAL();
             material.ShowDialog();
         }
+
+        private void mATERIALToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            REGISTRO_MATERIAL registro_material = new REGISTRO_MATERIAL();
+            registro_material.ShowDialog();
+        }
     }
 }
