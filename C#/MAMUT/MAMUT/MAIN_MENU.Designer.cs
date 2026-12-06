@@ -72,7 +72,6 @@
             this.pROVEEDORToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lOTESDECAUDHOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.uSUARIOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aLMACENToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.rEPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mOVIMIENTOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
@@ -276,7 +275,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(987, 144);
+            this.label3.Location = new System.Drawing.Point(967, 144);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(75, 17);
             this.label3.TabIndex = 10;
@@ -287,7 +286,7 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(987, 118);
+            this.label4.Location = new System.Drawing.Point(967, 118);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(72, 17);
             this.label4.TabIndex = 11;
@@ -298,7 +297,7 @@
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(987, 168);
+            this.label5.Location = new System.Drawing.Point(967, 168);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(136, 17);
             this.label5.TabIndex = 12;
@@ -309,7 +308,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(987, 228);
+            this.label6.Location = new System.Drawing.Point(967, 228);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(52, 17);
             this.label6.TabIndex = 13;
@@ -320,7 +319,7 @@
             // 
             this.usuario.AutoSize = true;
             this.usuario.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.usuario.Location = new System.Drawing.Point(1150, 118);
+            this.usuario.Location = new System.Drawing.Point(1130, 118);
             this.usuario.Name = "usuario";
             this.usuario.Size = new System.Drawing.Size(54, 17);
             this.usuario.TabIndex = 15;
@@ -331,7 +330,7 @@
             // 
             this.apellidoP.AutoSize = true;
             this.apellidoP.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.apellidoP.Location = new System.Drawing.Point(1150, 168);
+            this.apellidoP.Location = new System.Drawing.Point(1130, 168);
             this.apellidoP.Name = "apellidoP";
             this.apellidoP.Size = new System.Drawing.Size(70, 17);
             this.apellidoP.TabIndex = 16;
@@ -342,7 +341,7 @@
             // 
             this.nombre.AutoSize = true;
             this.nombre.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.nombre.Location = new System.Drawing.Point(1150, 144);
+            this.nombre.Location = new System.Drawing.Point(1130, 144);
             this.nombre.Name = "nombre";
             this.nombre.Size = new System.Drawing.Size(56, 17);
             this.nombre.TabIndex = 17;
@@ -353,7 +352,7 @@
             // 
             this.cargo.AutoSize = true;
             this.cargo.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cargo.Location = new System.Drawing.Point(1150, 228);
+            this.cargo.Location = new System.Drawing.Point(1130, 228);
             this.cargo.Name = "cargo";
             this.cargo.Size = new System.Drawing.Size(42, 17);
             this.cargo.TabIndex = 18;
@@ -364,7 +363,7 @@
             // 
             this.ID.AutoSize = true;
             this.ID.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ID.Location = new System.Drawing.Point(921, 228);
+            this.ID.Location = new System.Drawing.Point(886, 228);
             this.ID.Name = "ID";
             this.ID.Size = new System.Drawing.Size(20, 17);
             this.ID.TabIndex = 20;
@@ -375,7 +374,7 @@
             // 
             this.IDuser.AutoSize = true;
             this.IDuser.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.IDuser.Location = new System.Drawing.Point(865, 228);
+            this.IDuser.Location = new System.Drawing.Point(830, 228);
             this.IDuser.Name = "IDuser";
             this.IDuser.Size = new System.Drawing.Size(22, 17);
             this.IDuser.TabIndex = 19;
@@ -386,7 +385,7 @@
             // 
             this.apellidoM.AutoSize = true;
             this.apellidoM.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.apellidoM.Location = new System.Drawing.Point(1150, 199);
+            this.apellidoM.Location = new System.Drawing.Point(1130, 199);
             this.apellidoM.Name = "apellidoM";
             this.apellidoM.Size = new System.Drawing.Size(74, 17);
             this.apellidoM.TabIndex = 22;
@@ -397,7 +396,7 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(987, 199);
+            this.label8.Location = new System.Drawing.Point(967, 199);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(137, 17);
             this.label8.TabIndex = 21;
@@ -532,6 +531,7 @@
             this.button3.Text = "ALMACEN       ";
             this.button3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.button3.UseVisualStyleBackColor = false;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
             // menuStrip2
             // 
@@ -546,9 +546,8 @@
             this.pROVEEDORToolStripMenuItem,
             this.lOTESDECAUDHOToolStripMenuItem,
             this.uSUARIOSToolStripMenuItem,
-            this.aLMACENToolStripMenuItem,
-            this.rEPORTESToolStripMenuItem,
-            this.mOVIMIENTOSToolStripMenuItem});
+            this.mOVIMIENTOSToolStripMenuItem,
+            this.rEPORTESToolStripMenuItem});
             this.menuStrip2.LayoutStyle = System.Windows.Forms.ToolStripLayoutStyle.Table;
             this.menuStrip2.Location = new System.Drawing.Point(-4, 330);
             this.menuStrip2.Name = "menuStrip2";
@@ -568,6 +567,7 @@
             this.mATERIALToolStripMenuItem.Size = new System.Drawing.Size(151, 36);
             this.mATERIALToolStripMenuItem.Text = "MATERIAL";
             this.mATERIALToolStripMenuItem.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.mATERIALToolStripMenuItem.Click += new System.EventHandler(this.mATERIALToolStripMenuItem_Click);
             // 
             // pROVEEDORToolStripMenuItem
             // 
@@ -576,6 +576,7 @@
             this.pROVEEDORToolStripMenuItem.Name = "pROVEEDORToolStripMenuItem";
             this.pROVEEDORToolStripMenuItem.Size = new System.Drawing.Size(171, 36);
             this.pROVEEDORToolStripMenuItem.Text = "PROVEEDOR";
+            this.pROVEEDORToolStripMenuItem.Click += new System.EventHandler(this.pROVEEDORToolStripMenuItem_Click);
             // 
             // lOTESDECAUDHOToolStripMenuItem
             // 
@@ -584,6 +585,7 @@
             this.lOTESDECAUDHOToolStripMenuItem.Name = "lOTESDECAUDHOToolStripMenuItem";
             this.lOTESDECAUDHOToolStripMenuItem.Size = new System.Drawing.Size(247, 36);
             this.lOTESDECAUDHOToolStripMenuItem.Text = "LOTES DE CAUCHO";
+            this.lOTESDECAUDHOToolStripMenuItem.Click += new System.EventHandler(this.lOTESDECAUDHOToolStripMenuItem_Click);
             // 
             // uSUARIOSToolStripMenuItem
             // 
@@ -593,14 +595,6 @@
             this.uSUARIOSToolStripMenuItem.Size = new System.Drawing.Size(150, 36);
             this.uSUARIOSToolStripMenuItem.Text = "USUARIOS";
             this.uSUARIOSToolStripMenuItem.Click += new System.EventHandler(this.uSUARIOSToolStripMenuItem_Click);
-            // 
-            // aLMACENToolStripMenuItem
-            // 
-            this.aLMACENToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI Black", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.aLMACENToolStripMenuItem.ForeColor = System.Drawing.Color.White;
-            this.aLMACENToolStripMenuItem.Name = "aLMACENToolStripMenuItem";
-            this.aLMACENToolStripMenuItem.Size = new System.Drawing.Size(146, 36);
-            this.aLMACENToolStripMenuItem.Text = "ALMACEN";
             // 
             // rEPORTESToolStripMenuItem
             // 
@@ -720,9 +714,9 @@
             // pictureBox11
             // 
             this.pictureBox11.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox11.Image")));
-            this.pictureBox11.Location = new System.Drawing.Point(821, 57);
+            this.pictureBox11.Location = new System.Drawing.Point(786, 57);
             this.pictureBox11.Name = "pictureBox11";
-            this.pictureBox11.Size = new System.Drawing.Size(451, 230);
+            this.pictureBox11.Size = new System.Drawing.Size(508, 230);
             this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox11.TabIndex = 41;
             this.pictureBox11.TabStop = false;
@@ -730,7 +724,7 @@
             // pictureBox12
             // 
             this.pictureBox12.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox12.Image")));
-            this.pictureBox12.Location = new System.Drawing.Point(848, 78);
+            this.pictureBox12.Location = new System.Drawing.Point(813, 78);
             this.pictureBox12.Name = "pictureBox12";
             this.pictureBox12.Size = new System.Drawing.Size(117, 147);
             this.pictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -744,7 +738,7 @@
             this.label9.BackColor = System.Drawing.Color.Transparent;
             this.label9.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label9.ForeColor = System.Drawing.Color.Chocolate;
-            this.label9.Location = new System.Drawing.Point(987, 87);
+            this.label9.Location = new System.Drawing.Point(967, 87);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(200, 17);
             this.label9.TabIndex = 43;
@@ -757,7 +751,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1306, 635);
+            this.ClientSize = new System.Drawing.Size(1306, 593);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.pictureBox12);
             this.Controls.Add(this.label1);
@@ -866,7 +860,6 @@
         private System.Windows.Forms.ToolStripMenuItem pROVEEDORToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem lOTESDECAUDHOToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem uSUARIOSToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem aLMACENToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem rEPORTESToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem mOVIMIENTOSToolStripMenuItem;
         private System.Windows.Forms.ImageList imageList1;
