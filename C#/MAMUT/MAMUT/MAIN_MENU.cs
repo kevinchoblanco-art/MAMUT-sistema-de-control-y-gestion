@@ -230,5 +230,11 @@ namespace MAMUT
             MATERIAL material = new MATERIAL();
             material.ShowDialog();
         }
+
+        private void button3_Click_1(object sender, EventArgs e)
+        {
+            ALMACEN almacen = new ALMACEN();
+            almacen.ShowDialog();
+        }
     }
 }

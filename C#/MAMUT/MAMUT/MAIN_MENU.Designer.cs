@@ -72,7 +72,6 @@
             this.pROVEEDORToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lOTESDECAUDHOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.uSUARIOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aLMACENToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.rEPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mOVIMIENTOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
@@ -532,6 +531,7 @@
             this.button3.Text = "ALMACEN       ";
             this.button3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.button3.UseVisualStyleBackColor = false;
+            this.button3.Click += new System.EventHandler(this.button3_Click_1);
             // 
             // menuStrip2
             // 
@@ -546,9 +546,8 @@
             this.pROVEEDORToolStripMenuItem,
             this.lOTESDECAUDHOToolStripMenuItem,
             this.uSUARIOSToolStripMenuItem,
-            this.aLMACENToolStripMenuItem,
-            this.rEPORTESToolStripMenuItem,
-            this.mOVIMIENTOSToolStripMenuItem});
+            this.mOVIMIENTOSToolStripMenuItem,
+            this.rEPORTESToolStripMenuItem});
             this.menuStrip2.LayoutStyle = System.Windows.Forms.ToolStripLayoutStyle.Table;
             this.menuStrip2.Location = new System.Drawing.Point(-4, 330);
             this.menuStrip2.Name = "menuStrip2";
@@ -594,15 +593,6 @@
             this.uSUARIOSToolStripMenuItem.Size = new System.Drawing.Size(150, 36);
             this.uSUARIOSToolStripMenuItem.Text = "USUARIOS";
             this.uSUARIOSToolStripMenuItem.Click += new System.EventHandler(this.uSUARIOSToolStripMenuItem_Click);
-            // 
-            // aLMACENToolStripMenuItem
-            // 
-            this.aLMACENToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI Black", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.aLMACENToolStripMenuItem.ForeColor = System.Drawing.Color.White;
-            this.aLMACENToolStripMenuItem.Name = "aLMACENToolStripMenuItem";
-            this.aLMACENToolStripMenuItem.Size = new System.Drawing.Size(146, 36);
-            this.aLMACENToolStripMenuItem.Text = "ALMACEN";
-            this.aLMACENToolStripMenuItem.Click += new System.EventHandler(this.aLMACENToolStripMenuItem_Click);
             // 
             // rEPORTESToolStripMenuItem
             // 
@@ -868,7 +858,6 @@
         private System.Windows.Forms.ToolStripMenuItem pROVEEDORToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem lOTESDECAUDHOToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem uSUARIOSToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem aLMACENToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem rEPORTESToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem mOVIMIENTOSToolStripMenuItem;
         private System.Windows.Forms.ImageList imageList1;
