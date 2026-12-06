@@ -73,44 +73,7 @@ namespace MAMUT
             };
         }
 
-        private void btnGuardar_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                using (SqlConnection con = ConexionBD.Conectar())
-                {
-                    con.Open();
-                    DataTable schema = ObtenerEsquemaTabla(con);
-                    object[] datos = ObtenerDatosFormulario();
-
-                    var cols = new List<string>();
-                    var vals = new List<string>();
-
-                    using (SqlCommand cmd = new SqlCommand("", con))
-                    {
-                        int inicio = schema.Columns[0].AutoIncrement ? 1 : 0;
-
-                        for (int i = inicio; i < schema.Columns.Count && i < datos.Length; i++)
-                        {
-                            string colName = schema.Columns[i].ColumnName;
-                            cols.Add($"[{colName}]");
-                            vals.Add($"@p{i}");
-                            cmd.Parameters.AddWithValue($"@p{i}", datos[i]);
-                        }
-
-                        cmd.CommandText = $"INSERT INTO PERSONAL ({string.Join(", ", cols)}) VALUES ({string.Join(", ", vals)})";
-                        cmd.ExecuteNonQuery();
-                    }
-                }
-                MessageBox.Show("Usuario guardado correctamente.");
-                CargarUsuarios();
-                Limpiar();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error al guardar:\n" + ex.Message);
-            }
-        }
+        
 
         private void btnActualizar_Click(object sender, EventArgs e)
         {
@@ -179,7 +142,6 @@ namespace MAMUT
                 {
                     con.Open();
 
-                    // El nombre de la columna ID se toma del esquema, no se escribe fijo
                     string colId = ObtenerEsquemaTabla(con).Columns[0].ColumnName;
 
                     using (SqlCommand cmd = new SqlCommand($"DELETE FROM PERSONAL WHERE [{colId}] = @id", con))
@@ -255,6 +217,14 @@ namespace MAMUT
             cmbCargo.Items.Add("Supervisor");
             cmbCargo.Items.Add("Operador");
             cmbCargo.Items.Add("Almacenera");
+        }
+
+        private void NUEVO_Click(object sender, EventArgs e)
+        {
+            REGISTRO_NUEVO_PERSONAL frm = new REGISTRO_NUEVO_PERSONAL();
+            frm.ShowDialog();
+
+            CargarUsuarios(); 
         }
     }
 }
