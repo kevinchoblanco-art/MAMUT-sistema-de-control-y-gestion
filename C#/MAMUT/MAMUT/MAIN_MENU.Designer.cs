@@ -568,6 +568,7 @@
             this.mATERIALToolStripMenuItem.Size = new System.Drawing.Size(151, 36);
             this.mATERIALToolStripMenuItem.Text = "MATERIAL";
             this.mATERIALToolStripMenuItem.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.mATERIALToolStripMenuItem.Click += new System.EventHandler(this.mATERIALToolStripMenuItem_Click);
             // 
             // pROVEEDORToolStripMenuItem
             // 

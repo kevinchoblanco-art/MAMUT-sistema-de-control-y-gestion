@@ -67,5 +67,10 @@ namespace MAMUT
         {
             this.Close();
         }
+
+        private void COD_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
