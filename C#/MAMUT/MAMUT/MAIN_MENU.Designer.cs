@@ -602,6 +602,7 @@
             this.aLMACENToolStripMenuItem.Name = "aLMACENToolStripMenuItem";
             this.aLMACENToolStripMenuItem.Size = new System.Drawing.Size(146, 36);
             this.aLMACENToolStripMenuItem.Text = "ALMACEN";
+            this.aLMACENToolStripMenuItem.Click += new System.EventHandler(this.aLMACENToolStripMenuItem_Click);
             // 
             // rEPORTESToolStripMenuItem
             // 

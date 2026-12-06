@@ -214,5 +214,11 @@ namespace MAMUT
             REGISTRO_MATERIAL registro_material = new REGISTRO_MATERIAL();
             registro_material.ShowDialog();
         }
+
+        private void aLMACENToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ALMACEN almacen = new ALMACEN();
+            almacen.ShowDialog();
+        }
     }
 }
