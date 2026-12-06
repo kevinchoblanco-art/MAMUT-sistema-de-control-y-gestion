@@ -248,11 +248,11 @@
             this.btnMATERIAL.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnMATERIAL.Font = new System.Drawing.Font("Segoe UI Semibold", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnMATERIAL.ForeColor = System.Drawing.Color.Black;
-            this.btnMATERIAL.Location = new System.Drawing.Point(640, 316);
+            this.btnMATERIAL.Location = new System.Drawing.Point(626, 349);
             this.btnMATERIAL.Name = "btnMATERIAL";
-            this.btnMATERIAL.Size = new System.Drawing.Size(238, 93);
+            this.btnMATERIAL.Size = new System.Drawing.Size(315, 93);
             this.btnMATERIAL.TabIndex = 5;
-            this.btnMATERIAL.Text = "MATERIAL  ";
+            this.btnMATERIAL.Text = "MATERIAL       ";
             this.btnMATERIAL.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnMATERIAL.UseVisualStyleBackColor = false;
             this.btnMATERIAL.Click += new System.EventHandler(this.btnMATERIAL_Click);
@@ -263,9 +263,9 @@
             this.btnLOTES_CAUCHO.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnLOTES_CAUCHO.Font = new System.Drawing.Font("Segoe UI Semibold", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLOTES_CAUCHO.ForeColor = System.Drawing.Color.Black;
-            this.btnLOTES_CAUCHO.Location = new System.Drawing.Point(899, 316);
+            this.btnLOTES_CAUCHO.Location = new System.Drawing.Point(947, 349);
             this.btnLOTES_CAUCHO.Name = "btnLOTES_CAUCHO";
-            this.btnLOTES_CAUCHO.Size = new System.Drawing.Size(314, 93);
+            this.btnLOTES_CAUCHO.Size = new System.Drawing.Size(315, 93);
             this.btnLOTES_CAUCHO.TabIndex = 7;
             this.btnLOTES_CAUCHO.Text = "LOTES DE CAUCHO";
             this.btnLOTES_CAUCHO.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -410,11 +410,11 @@
             this.PROVEEDOR.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.PROVEEDOR.Font = new System.Drawing.Font("Segoe UI Semibold", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.PROVEEDOR.ForeColor = System.Drawing.Color.Black;
-            this.PROVEEDOR.Location = new System.Drawing.Point(336, 316);
+            this.PROVEEDOR.Location = new System.Drawing.Point(305, 349);
             this.PROVEEDOR.Name = "PROVEEDOR";
-            this.PROVEEDOR.Size = new System.Drawing.Size(262, 93);
+            this.PROVEEDOR.Size = new System.Drawing.Size(315, 93);
             this.PROVEEDOR.TabIndex = 23;
-            this.PROVEEDOR.Text = "PROVEEDORES";
+            this.PROVEEDOR.Text = "PROVEEDORES   ";
             this.PROVEEDOR.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.PROVEEDOR.UseVisualStyleBackColor = false;
             this.PROVEEDOR.UseWaitCursor = true;
@@ -425,9 +425,9 @@
             this.pictureBox3.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(346, 330);
+            this.pictureBox3.Location = new System.Drawing.Point(315, 363);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(71, 66);
+            this.pictureBox3.Size = new System.Drawing.Size(75, 70);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox3.TabIndex = 26;
             this.pictureBox3.TabStop = false;
@@ -436,9 +436,9 @@
             // 
             this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(653, 316);
+            this.pictureBox1.Location = new System.Drawing.Point(640, 363);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(83, 93);
+            this.pictureBox1.Size = new System.Drawing.Size(75, 70);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 24;
             this.pictureBox1.TabStop = false;
@@ -448,9 +448,9 @@
             // 
             this.pictureBox2.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(899, 330);
+            this.pictureBox2.Location = new System.Drawing.Point(955, 363);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(83, 66);
+            this.pictureBox2.Size = new System.Drawing.Size(75, 70);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 25;
             this.pictureBox2.TabStop = false;
@@ -460,9 +460,9 @@
             this.pictureBox4.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
-            this.pictureBox4.Location = new System.Drawing.Point(899, 452);
+            this.pictureBox4.Location = new System.Drawing.Point(956, 487);
             this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(92, 86);
+            this.pictureBox4.Size = new System.Drawing.Size(75, 70);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox4.TabIndex = 31;
             this.pictureBox4.TabStop = false;
@@ -471,9 +471,9 @@
             // 
             this.pictureBox5.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox5.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox5.Image")));
-            this.pictureBox5.Location = new System.Drawing.Point(640, 441);
+            this.pictureBox5.Location = new System.Drawing.Point(640, 487);
             this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(100, 100);
+            this.pictureBox5.Size = new System.Drawing.Size(75, 70);
             this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox5.TabIndex = 30;
             this.pictureBox5.TabStop = false;
@@ -484,11 +484,11 @@
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.button1.Font = new System.Drawing.Font("Segoe UI Semibold", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.Black;
-            this.button1.Location = new System.Drawing.Point(899, 441);
+            this.button1.Location = new System.Drawing.Point(947, 474);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(314, 104);
+            this.button1.Size = new System.Drawing.Size(315, 93);
             this.button1.TabIndex = 29;
-            this.button1.Text = "REPORTAR ERROR";
+            this.button1.Text = "REPORTAR ERROR ";
             this.button1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.button1.UseVisualStyleBackColor = false;
             this.button1.Click += new System.EventHandler(this.button1_Click);
@@ -499,11 +499,11 @@
             this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.button2.Font = new System.Drawing.Font("Segoe UI Semibold", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.Color.Black;
-            this.button2.Location = new System.Drawing.Point(640, 441);
+            this.button2.Location = new System.Drawing.Point(626, 474);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(238, 100);
+            this.button2.Size = new System.Drawing.Size(315, 93);
             this.button2.TabIndex = 28;
-            this.button2.Text = "USUARIOS";
+            this.button2.Text = "USUARIOS       ";
             this.button2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.button2.UseVisualStyleBackColor = false;
             this.button2.Click += new System.EventHandler(this.button2_Click);
@@ -512,9 +512,9 @@
             // 
             this.pictureBox6.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox6.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox6.Image")));
-            this.pictureBox6.Location = new System.Drawing.Point(336, 441);
+            this.pictureBox6.Location = new System.Drawing.Point(315, 487);
             this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(98, 86);
+            this.pictureBox6.Size = new System.Drawing.Size(75, 70);
             this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox6.TabIndex = 33;
             this.pictureBox6.TabStop = false;
@@ -525,11 +525,11 @@
             this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.button3.Font = new System.Drawing.Font("Segoe UI Semibold", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button3.ForeColor = System.Drawing.Color.Black;
-            this.button3.Location = new System.Drawing.Point(330, 441);
+            this.button3.Location = new System.Drawing.Point(305, 474);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(268, 97);
+            this.button3.Size = new System.Drawing.Size(315, 93);
             this.button3.TabIndex = 32;
-            this.button3.Text = "ALMACEN";
+            this.button3.Text = "ALMACEN       ";
             this.button3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.button3.UseVisualStyleBackColor = false;
             // 
@@ -758,7 +758,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1284, 701);
+            this.ClientSize = new System.Drawing.Size(1306, 635);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.pictureBox12);
             this.Controls.Add(this.label1);

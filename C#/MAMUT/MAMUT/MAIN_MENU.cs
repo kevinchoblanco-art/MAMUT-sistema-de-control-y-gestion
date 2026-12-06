@@ -34,8 +34,8 @@ namespace MAMUT
             {
                 contadores.admin_activo = false;
             }
+            
         }
-
         private void cERRARSESIONToolStripMenuItem_Click(object sender, EventArgs e)
         {
             LOGIN login = new LOGIN();
