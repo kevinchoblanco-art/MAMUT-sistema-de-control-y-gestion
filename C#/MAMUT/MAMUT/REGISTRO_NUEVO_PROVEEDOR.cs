@@ -1,11 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
+﻿using SistemaLogin;
+using System;
 using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.Data.SqlClient;
 using System.Windows.Forms;
 
 namespace MAMUT
@@ -15,11 +11,61 @@ namespace MAMUT
         public REGISTRO_NUEVO_PROVEEDOR()
         {
             InitializeComponent();
+            llenarTipoProvedor();
         }
 
         private void REGISTRO_NUEVO_PROVEEDOR_Load(object sender, EventArgs e)
         {
+        }
 
+        private void GUARDARREPO_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                using (SqlConnection conexion = ConexionBD.Conectar())
+                {
+                    if (conexion.State == ConnectionState.Closed)
+                        conexion.Open();
+
+                    string query = "INSERT INTO PROVEEDOR (Nombre, Direccion, Telefono, TipoProv) VALUES (@nombre, @direccion, @telefono, @tipo)";
+                    SqlCommand cmd = new SqlCommand(query, conexion);
+                    cmd.Parameters.AddWithValue("@nombre", NOMBRE.Text);
+                    cmd.Parameters.AddWithValue("@direccion", DIRECCION.Text);
+                    cmd.Parameters.AddWithValue("@telefono", TELEFONO.Text);
+                    cmd.Parameters.AddWithValue("@tipo", TIPO.Text);
+
+                    cmd.ExecuteNonQuery();
+                }
+
+                MessageBox.Show("Proveedor agregado correctamente.");
+                Limpiar();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al agregar: " + ex.Message);
+            }
+        }
+
+        private void Limpiar()
+        {
+            NOMBRE.Clear();
+            TELEFONO.Clear();
+            DIRECCION.Clear();
+            TIPO.SelectedIndex = -1;
+        }
+
+        private void llenarTipoProvedor()
+        {
+            TIPO.Items.Clear();
+            TIPO.DropDownStyle = ComboBoxStyle.DropDownList;
+
+            TIPO.Items.Add("Llantería");
+            TIPO.Items.Add("Mecánico");
+        }
+
+        private void salir_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

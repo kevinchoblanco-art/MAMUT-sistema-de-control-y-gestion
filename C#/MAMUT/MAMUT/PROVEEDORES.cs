@@ -77,7 +77,7 @@ namespace MAMUT
         private void AGREGAR_Click(object sender, EventArgs e)
         {
             try
-            {   
+            {
                 using (SqlConnection conexion = ConexionBD.Conectar())
                 {
                     conexion.Open();
@@ -239,19 +239,17 @@ namespace MAMUT
 
         private void LIMPIAR_Click(object sender, EventArgs e)
         {
+            textnombre.Clear();
+            textdireccion.Clear();
+            texttelefono.Clear();
+            texttipo.Clear();
+
+            if (textId.Items.Count > 0)
             {
-                textnombre.Clear();
-                textdireccion.Clear();
-                texttelefono.Clear();
-                texttipo.Clear();
-
-                if (textId.Items.Count > 0)
-                {
-                    textId.SelectedIndex = 0;
-                }
-
-                textnombre.Focus();
+                textId.SelectedIndex = 0;
             }
+
+            textnombre.Focus();
         }
 
         private void label5_Click(object sender, EventArgs e)
@@ -263,6 +261,7 @@ namespace MAMUT
         {
             REGISTRO_NUEVO_PROVEEDOR newprov = new REGISTRO_NUEVO_PROVEEDOR();
             newprov.ShowDialog();
+            CargarProveedores();
         }
     }
 }
