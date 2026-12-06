@@ -38,7 +38,7 @@
             this.lbmCargo = new System.Windows.Forms.Label();
             this.lbmUsuario = new System.Windows.Forms.Label();
             this.dtgUsuarios = new System.Windows.Forms.DataGridView();
-            this.btnGuardar = new System.Windows.Forms.Button();
+            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
             this.btnLimpiar = new System.Windows.Forms.Button();
             this.btnActualizar = new System.Windows.Forms.Button();
             this.btnEliminar = new System.Windows.Forms.Button();
@@ -53,7 +53,7 @@
             this.txtUsuario = new System.Windows.Forms.TextBox();
             this.txtContraseña = new System.Windows.Forms.TextBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.NUEVO = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dtgUsuarios)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -64,10 +64,9 @@
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Segoe UI Black", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Chocolate;
-            this.label1.Location = new System.Drawing.Point(119, 9);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label1.Location = new System.Drawing.Point(159, 11);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(216, 47);
+            this.label1.Size = new System.Drawing.Size(272, 60);
             this.label1.TabIndex = 0;
             this.label1.Text = "PERSONAL ";
             // 
@@ -75,10 +74,9 @@
             // 
             this.lbmID_Personal.AutoSize = true;
             this.lbmID_Personal.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbmID_Personal.Location = new System.Drawing.Point(22, 70);
-            this.lbmID_Personal.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lbmID_Personal.Location = new System.Drawing.Point(29, 86);
             this.lbmID_Personal.Name = "lbmID_Personal";
-            this.lbmID_Personal.Size = new System.Drawing.Size(92, 17);
+            this.lbmID_Personal.Size = new System.Drawing.Size(120, 23);
             this.lbmID_Personal.TabIndex = 1;
             this.lbmID_Personal.Text = "ID PERSONAL";
             // 
@@ -86,10 +84,9 @@
             // 
             this.lbmNombre.AutoSize = true;
             this.lbmNombre.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbmNombre.Location = new System.Drawing.Point(223, 70);
-            this.lbmNombre.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lbmNombre.Location = new System.Drawing.Point(297, 86);
             this.lbmNombre.Name = "lbmNombre";
-            this.lbmNombre.Size = new System.Drawing.Size(63, 17);
+            this.lbmNombre.Size = new System.Drawing.Size(83, 23);
             this.lbmNombre.TabIndex = 2;
             this.lbmNombre.Text = "NOMBRE";
             // 
@@ -97,10 +94,9 @@
             // 
             this.lbmApellido_Paterno.AutoSize = true;
             this.lbmApellido_Paterno.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbmApellido_Paterno.Location = new System.Drawing.Point(21, 122);
-            this.lbmApellido_Paterno.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lbmApellido_Paterno.Location = new System.Drawing.Point(28, 150);
             this.lbmApellido_Paterno.Name = "lbmApellido_Paterno";
-            this.lbmApellido_Paterno.Size = new System.Drawing.Size(132, 17);
+            this.lbmApellido_Paterno.Size = new System.Drawing.Size(171, 23);
             this.lbmApellido_Paterno.TabIndex = 3;
             this.lbmApellido_Paterno.Text = "APELLIDO PATERNO";
             // 
@@ -108,10 +104,9 @@
             // 
             this.lbmApellido_Materno.AutoSize = true;
             this.lbmApellido_Materno.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbmApellido_Materno.Location = new System.Drawing.Point(223, 122);
-            this.lbmApellido_Materno.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lbmApellido_Materno.Location = new System.Drawing.Point(297, 150);
             this.lbmApellido_Materno.Name = "lbmApellido_Materno";
-            this.lbmApellido_Materno.Size = new System.Drawing.Size(137, 17);
+            this.lbmApellido_Materno.Size = new System.Drawing.Size(178, 23);
             this.lbmApellido_Materno.TabIndex = 4;
             this.lbmApellido_Materno.Text = "APELLIDO MATERNO";
             // 
@@ -119,10 +114,9 @@
             // 
             this.lbmCargo.AutoSize = true;
             this.lbmCargo.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbmCargo.Location = new System.Drawing.Point(23, 179);
-            this.lbmCargo.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lbmCargo.Location = new System.Drawing.Point(31, 220);
             this.lbmCargo.Name = "lbmCargo";
-            this.lbmCargo.Size = new System.Drawing.Size(52, 17);
+            this.lbmCargo.Size = new System.Drawing.Size(69, 23);
             this.lbmCargo.TabIndex = 5;
             this.lbmCargo.Text = "CARGO";
             // 
@@ -130,205 +124,22 @@
             // 
             this.lbmUsuario.AutoSize = true;
             this.lbmUsuario.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbmUsuario.Location = new System.Drawing.Point(223, 179);
-            this.lbmUsuario.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lbmUsuario.Location = new System.Drawing.Point(297, 220);
             this.lbmUsuario.Name = "lbmUsuario";
-            this.lbmUsuario.Size = new System.Drawing.Size(64, 17);
+            this.lbmUsuario.Size = new System.Drawing.Size(85, 23);
             this.lbmUsuario.TabIndex = 6;
             this.lbmUsuario.Text = "USUARIO";
             // 
             // dtgUsuarios
             // 
             this.dtgUsuarios.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dtgUsuarios.Location = new System.Drawing.Point(25, 294);
-            this.dtgUsuarios.Margin = new System.Windows.Forms.Padding(2);
+            this.dtgUsuarios.Location = new System.Drawing.Point(33, 362);
+            this.dtgUsuarios.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dtgUsuarios.Name = "dtgUsuarios";
             this.dtgUsuarios.RowHeadersWidth = 51;
             this.dtgUsuarios.RowTemplate.Height = 24;
-            this.dtgUsuarios.Size = new System.Drawing.Size(435, 143);
+            this.dtgUsuarios.Size = new System.Drawing.Size(580, 176);
             this.dtgUsuarios.TabIndex = 7;
-            // 
-            // btnGuardar
-            // 
-            this.btnGuardar.AllowDrop = true;
-            this.btnGuardar.BackColor = System.Drawing.Color.Chocolate;
-            this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnGuardar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnGuardar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnGuardar.ImageIndex = 25;
-            this.btnGuardar.ImageList = this.imageList1;
-            this.btnGuardar.Location = new System.Drawing.Point(502, 304);
-            this.btnGuardar.Margin = new System.Windows.Forms.Padding(0);
-            this.btnGuardar.Name = "btnGuardar";
-            this.btnGuardar.Padding = new System.Windows.Forms.Padding(18, 0, 0, 0);
-            this.btnGuardar.Size = new System.Drawing.Size(161, 30);
-            this.btnGuardar.TabIndex = 0;
-            this.btnGuardar.Text = "GUARDAR";
-            this.btnGuardar.UseVisualStyleBackColor = false;
-            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
-            // 
-            // btnLimpiar
-            // 
-            this.btnLimpiar.BackColor = System.Drawing.Color.Silver;
-            this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLimpiar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLimpiar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnLimpiar.ImageIndex = 4;
-            this.btnLimpiar.ImageList = this.imageList1;
-            this.btnLimpiar.Location = new System.Drawing.Point(502, 336);
-            this.btnLimpiar.Margin = new System.Windows.Forms.Padding(2);
-            this.btnLimpiar.Name = "btnLimpiar";
-            this.btnLimpiar.Padding = new System.Windows.Forms.Padding(18, 0, 0, 0);
-            this.btnLimpiar.Size = new System.Drawing.Size(161, 28);
-            this.btnLimpiar.TabIndex = 9;
-            this.btnLimpiar.Text = "LIMPIAR ";
-            this.btnLimpiar.UseVisualStyleBackColor = false;
-            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
-            // 
-            // btnActualizar
-            // 
-            this.btnActualizar.BackColor = System.Drawing.Color.DimGray;
-            this.btnActualizar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnActualizar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnActualizar.ForeColor = System.Drawing.Color.Snow;
-            this.btnActualizar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnActualizar.ImageIndex = 24;
-            this.btnActualizar.ImageList = this.imageList1;
-            this.btnActualizar.Location = new System.Drawing.Point(502, 368);
-            this.btnActualizar.Margin = new System.Windows.Forms.Padding(2);
-            this.btnActualizar.Name = "btnActualizar";
-            this.btnActualizar.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
-            this.btnActualizar.Size = new System.Drawing.Size(161, 28);
-            this.btnActualizar.TabIndex = 10;
-            this.btnActualizar.Text = "ACTUALIZAR";
-            this.btnActualizar.UseVisualStyleBackColor = false;
-            this.btnActualizar.Click += new System.EventHandler(this.btnActualizar_Click);
-            // 
-            // btnEliminar
-            // 
-            this.btnEliminar.BackColor = System.Drawing.SystemColors.Desktop;
-            this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnEliminar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEliminar.ForeColor = System.Drawing.SystemColors.HighlightText;
-            this.btnEliminar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnEliminar.ImageIndex = 26;
-            this.btnEliminar.ImageList = this.imageList1;
-            this.btnEliminar.Location = new System.Drawing.Point(502, 400);
-            this.btnEliminar.Margin = new System.Windows.Forms.Padding(2);
-            this.btnEliminar.Name = "btnEliminar";
-            this.btnEliminar.Padding = new System.Windows.Forms.Padding(18, 0, 0, 0);
-            this.btnEliminar.Size = new System.Drawing.Size(161, 28);
-            this.btnEliminar.TabIndex = 11;
-            this.btnEliminar.Text = "ELIMINAR";
-            this.btnEliminar.UseVisualStyleBackColor = false;
-            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
-            // 
-            // lbmContraseña
-            // 
-            this.lbmContraseña.AutoSize = true;
-            this.lbmContraseña.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbmContraseña.Location = new System.Drawing.Point(23, 236);
-            this.lbmContraseña.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.lbmContraseña.Name = "lbmContraseña";
-            this.lbmContraseña.Size = new System.Drawing.Size(94, 17);
-            this.lbmContraseña.TabIndex = 12;
-            this.lbmContraseña.Text = "CONTRASEÑA";
-            // 
-            // txtId_Persona
-            // 
-            this.txtId_Persona.Location = new System.Drawing.Point(36, 89);
-            this.txtId_Persona.Margin = new System.Windows.Forms.Padding(2);
-            this.txtId_Persona.Name = "txtId_Persona";
-            this.txtId_Persona.Size = new System.Drawing.Size(76, 20);
-            this.txtId_Persona.TabIndex = 13;
-            // 
-            // txtNombre
-            // 
-            this.txtNombre.Location = new System.Drawing.Point(236, 89);
-            this.txtNombre.Margin = new System.Windows.Forms.Padding(2);
-            this.txtNombre.Name = "txtNombre";
-            this.txtNombre.Size = new System.Drawing.Size(138, 20);
-            this.txtNombre.TabIndex = 14;
-            // 
-            // txtApellido_Paterno
-            // 
-            this.txtApellido_Paterno.Location = new System.Drawing.Point(36, 141);
-            this.txtApellido_Paterno.Margin = new System.Windows.Forms.Padding(2);
-            this.txtApellido_Paterno.Name = "txtApellido_Paterno";
-            this.txtApellido_Paterno.Size = new System.Drawing.Size(151, 20);
-            this.txtApellido_Paterno.TabIndex = 15;
-            // 
-            // txtApellido_Materno
-            // 
-            this.txtApellido_Materno.Location = new System.Drawing.Point(236, 141);
-            this.txtApellido_Materno.Margin = new System.Windows.Forms.Padding(2);
-            this.txtApellido_Materno.Name = "txtApellido_Materno";
-            this.txtApellido_Materno.Size = new System.Drawing.Size(138, 20);
-            this.txtApellido_Materno.TabIndex = 16;
-            // 
-            // cmbCargo
-            // 
-            this.cmbCargo.FormattingEnabled = true;
-            this.cmbCargo.Location = new System.Drawing.Point(36, 198);
-            this.cmbCargo.Margin = new System.Windows.Forms.Padding(2);
-            this.cmbCargo.Name = "cmbCargo";
-            this.cmbCargo.Size = new System.Drawing.Size(151, 21);
-            this.cmbCargo.TabIndex = 17;
-            // 
-            // checactivo
-            // 
-            this.checactivo.AutoSize = true;
-            this.checactivo.BackColor = System.Drawing.Color.Transparent;
-            this.checactivo.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checactivo.Location = new System.Drawing.Point(226, 229);
-            this.checactivo.Margin = new System.Windows.Forms.Padding(2);
-            this.checactivo.Name = "checactivo";
-            this.checactivo.Size = new System.Drawing.Size(159, 21);
-            this.checactivo.TabIndex = 18;
-            this.checactivo.Text = "ACTIVO O INACTIVO ";
-            this.checactivo.UseVisualStyleBackColor = false;
-            this.checactivo.CheckedChanged += new System.EventHandler(this.checactivo_CheckedChanged);
-            // 
-            // checMostrarContraseña
-            // 
-            this.checMostrarContraseña.AutoSize = true;
-            this.checMostrarContraseña.BackColor = System.Drawing.Color.Transparent;
-            this.checMostrarContraseña.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checMostrarContraseña.Location = new System.Drawing.Point(226, 254);
-            this.checMostrarContraseña.Margin = new System.Windows.Forms.Padding(2);
-            this.checMostrarContraseña.Name = "checMostrarContraseña";
-            this.checMostrarContraseña.Size = new System.Drawing.Size(183, 21);
-            this.checMostrarContraseña.TabIndex = 19;
-            this.checMostrarContraseña.Text = "MOSTRAR CONTRASEÑA ";
-            this.checMostrarContraseña.UseVisualStyleBackColor = false;
-            this.checMostrarContraseña.CheckedChanged += new System.EventHandler(this.checMostrarContraseña_CheckedChanged);
-            // 
-            // txtUsuario
-            // 
-            this.txtUsuario.Location = new System.Drawing.Point(236, 198);
-            this.txtUsuario.Margin = new System.Windows.Forms.Padding(2);
-            this.txtUsuario.Name = "txtUsuario";
-            this.txtUsuario.Size = new System.Drawing.Size(138, 20);
-            this.txtUsuario.TabIndex = 20;
-            // 
-            // txtContraseña
-            // 
-            this.txtContraseña.Location = new System.Drawing.Point(37, 255);
-            this.txtContraseña.Margin = new System.Windows.Forms.Padding(2);
-            this.txtContraseña.Name = "txtContraseña";
-            this.txtContraseña.Size = new System.Drawing.Size(150, 20);
-            this.txtContraseña.TabIndex = 21;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(-13, -38);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(2);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(713, 487);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 22;
-            this.pictureBox1.TabStop = false;
             // 
             // imageList1
             // 
@@ -362,11 +173,184 @@
             this.imageList1.Images.SetKeyName(25, "WhatsApp Image 2026-12-03 at 7.34.36 PM (2).png");
             this.imageList1.Images.SetKeyName(26, "image_8fb0261e.jpg");
             // 
+            // btnLimpiar
+            // 
+            this.btnLimpiar.BackColor = System.Drawing.Color.Silver;
+            this.btnLimpiar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLimpiar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLimpiar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnLimpiar.ImageIndex = 4;
+            this.btnLimpiar.ImageList = this.imageList1;
+            this.btnLimpiar.Location = new System.Drawing.Point(669, 414);
+            this.btnLimpiar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnLimpiar.Name = "btnLimpiar";
+            this.btnLimpiar.Padding = new System.Windows.Forms.Padding(24, 0, 0, 0);
+            this.btnLimpiar.Size = new System.Drawing.Size(215, 34);
+            this.btnLimpiar.TabIndex = 9;
+            this.btnLimpiar.Text = "LIMPIAR ";
+            this.btnLimpiar.UseVisualStyleBackColor = false;
+            this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
+            // 
+            // btnActualizar
+            // 
+            this.btnActualizar.BackColor = System.Drawing.Color.DimGray;
+            this.btnActualizar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnActualizar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnActualizar.ForeColor = System.Drawing.Color.Snow;
+            this.btnActualizar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnActualizar.ImageIndex = 24;
+            this.btnActualizar.ImageList = this.imageList1;
+            this.btnActualizar.Location = new System.Drawing.Point(669, 453);
+            this.btnActualizar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnActualizar.Name = "btnActualizar";
+            this.btnActualizar.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.btnActualizar.Size = new System.Drawing.Size(215, 34);
+            this.btnActualizar.TabIndex = 10;
+            this.btnActualizar.Text = "ACTUALIZAR";
+            this.btnActualizar.UseVisualStyleBackColor = false;
+            this.btnActualizar.Click += new System.EventHandler(this.btnActualizar_Click);
+            // 
+            // btnEliminar
+            // 
+            this.btnEliminar.BackColor = System.Drawing.SystemColors.Desktop;
+            this.btnEliminar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnEliminar.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEliminar.ForeColor = System.Drawing.SystemColors.HighlightText;
+            this.btnEliminar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnEliminar.ImageIndex = 26;
+            this.btnEliminar.ImageList = this.imageList1;
+            this.btnEliminar.Location = new System.Drawing.Point(669, 492);
+            this.btnEliminar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnEliminar.Name = "btnEliminar";
+            this.btnEliminar.Padding = new System.Windows.Forms.Padding(24, 0, 0, 0);
+            this.btnEliminar.Size = new System.Drawing.Size(215, 34);
+            this.btnEliminar.TabIndex = 11;
+            this.btnEliminar.Text = "ELIMINAR";
+            this.btnEliminar.UseVisualStyleBackColor = false;
+            this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
+            // 
+            // lbmContraseña
+            // 
+            this.lbmContraseña.AutoSize = true;
+            this.lbmContraseña.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbmContraseña.Location = new System.Drawing.Point(31, 290);
+            this.lbmContraseña.Name = "lbmContraseña";
+            this.lbmContraseña.Size = new System.Drawing.Size(124, 23);
+            this.lbmContraseña.TabIndex = 12;
+            this.lbmContraseña.Text = "CONTRASEÑA";
+            // 
+            // txtId_Persona
+            // 
+            this.txtId_Persona.Location = new System.Drawing.Point(48, 110);
+            this.txtId_Persona.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtId_Persona.Name = "txtId_Persona";
+            this.txtId_Persona.Size = new System.Drawing.Size(100, 22);
+            this.txtId_Persona.TabIndex = 13;
+            // 
+            // txtNombre
+            // 
+            this.txtNombre.Location = new System.Drawing.Point(315, 110);
+            this.txtNombre.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtNombre.Name = "txtNombre";
+            this.txtNombre.Size = new System.Drawing.Size(183, 22);
+            this.txtNombre.TabIndex = 14;
+            // 
+            // txtApellido_Paterno
+            // 
+            this.txtApellido_Paterno.Location = new System.Drawing.Point(48, 174);
+            this.txtApellido_Paterno.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtApellido_Paterno.Name = "txtApellido_Paterno";
+            this.txtApellido_Paterno.Size = new System.Drawing.Size(200, 22);
+            this.txtApellido_Paterno.TabIndex = 15;
+            // 
+            // txtApellido_Materno
+            // 
+            this.txtApellido_Materno.Location = new System.Drawing.Point(315, 174);
+            this.txtApellido_Materno.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtApellido_Materno.Name = "txtApellido_Materno";
+            this.txtApellido_Materno.Size = new System.Drawing.Size(183, 22);
+            this.txtApellido_Materno.TabIndex = 16;
+            // 
+            // cmbCargo
+            // 
+            this.cmbCargo.FormattingEnabled = true;
+            this.cmbCargo.Location = new System.Drawing.Point(48, 244);
+            this.cmbCargo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cmbCargo.Name = "cmbCargo";
+            this.cmbCargo.Size = new System.Drawing.Size(200, 24);
+            this.cmbCargo.TabIndex = 17;
+            // 
+            // checactivo
+            // 
+            this.checactivo.AutoSize = true;
+            this.checactivo.BackColor = System.Drawing.Color.Transparent;
+            this.checactivo.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checactivo.Location = new System.Drawing.Point(301, 282);
+            this.checactivo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.checactivo.Name = "checactivo";
+            this.checactivo.Size = new System.Drawing.Size(202, 27);
+            this.checactivo.TabIndex = 18;
+            this.checactivo.Text = "ACTIVO O INACTIVO ";
+            this.checactivo.UseVisualStyleBackColor = false;
+            this.checactivo.CheckedChanged += new System.EventHandler(this.checactivo_CheckedChanged);
+            // 
+            // checMostrarContraseña
+            // 
+            this.checMostrarContraseña.AutoSize = true;
+            this.checMostrarContraseña.BackColor = System.Drawing.Color.Transparent;
+            this.checMostrarContraseña.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checMostrarContraseña.Location = new System.Drawing.Point(301, 313);
+            this.checMostrarContraseña.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.checMostrarContraseña.Name = "checMostrarContraseña";
+            this.checMostrarContraseña.Size = new System.Drawing.Size(239, 27);
+            this.checMostrarContraseña.TabIndex = 19;
+            this.checMostrarContraseña.Text = "MOSTRAR CONTRASEÑA ";
+            this.checMostrarContraseña.UseVisualStyleBackColor = false;
+            this.checMostrarContraseña.CheckedChanged += new System.EventHandler(this.checMostrarContraseña_CheckedChanged);
+            // 
+            // txtUsuario
+            // 
+            this.txtUsuario.Location = new System.Drawing.Point(315, 244);
+            this.txtUsuario.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtUsuario.Name = "txtUsuario";
+            this.txtUsuario.Size = new System.Drawing.Size(183, 22);
+            this.txtUsuario.TabIndex = 20;
+            // 
+            // txtContraseña
+            // 
+            this.txtContraseña.Location = new System.Drawing.Point(49, 314);
+            this.txtContraseña.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtContraseña.Name = "txtContraseña";
+            this.txtContraseña.Size = new System.Drawing.Size(199, 22);
+            this.txtContraseña.TabIndex = 21;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(-17, -47);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(951, 599);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 22;
+            this.pictureBox1.TabStop = false;
+            // 
+            // NUEVO
+            // 
+            this.NUEVO.Location = new System.Drawing.Point(669, 362);
+            this.NUEVO.Name = "NUEVO";
+            this.NUEVO.Size = new System.Drawing.Size(215, 37);
+            this.NUEVO.TabIndex = 23;
+            this.NUEVO.Text = "NUEVO_PERSONAL";
+            this.NUEVO.UseVisualStyleBackColor = true;
+            this.NUEVO.Click += new System.EventHandler(this.NUEVO_Click);
+            // 
             // USUARIOS
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(700, 448);
+            this.ClientSize = new System.Drawing.Size(933, 551);
+            this.Controls.Add(this.NUEVO);
             this.Controls.Add(this.txtContraseña);
             this.Controls.Add(this.txtUsuario);
             this.Controls.Add(this.checMostrarContraseña);
@@ -380,7 +364,6 @@
             this.Controls.Add(this.btnEliminar);
             this.Controls.Add(this.btnActualizar);
             this.Controls.Add(this.btnLimpiar);
-            this.Controls.Add(this.btnGuardar);
             this.Controls.Add(this.dtgUsuarios);
             this.Controls.Add(this.lbmUsuario);
             this.Controls.Add(this.lbmCargo);
@@ -390,7 +373,7 @@
             this.Controls.Add(this.lbmID_Personal);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox1);
-            this.Margin = new System.Windows.Forms.Padding(2);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "USUARIOS";
             this.Text = "USUARIOS";
             this.Load += new System.EventHandler(this.USUARIOS_Load_1);
@@ -426,6 +409,6 @@
         private System.Windows.Forms.TextBox txtContraseña;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.ImageList imageList1;
-        private System.Windows.Forms.Button btnGuardar;
+        private System.Windows.Forms.Button NUEVO;
     }
 }
