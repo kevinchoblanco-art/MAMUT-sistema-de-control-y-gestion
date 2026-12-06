@@ -32,7 +32,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MATERIAL));
             this.DGBMATERIAL = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
-            this.GUARDAR = new System.Windows.Forms.Button();
+            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
             this.LIMPIAR = new System.Windows.Forms.Button();
             this.ELIMINAR = new System.Windows.Forms.Button();
             this.comboTIPO_MATERIAL = new System.Windows.Forms.ComboBox();
@@ -62,7 +62,6 @@
             this.nUEVOPROVEEDORToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.nUEVOMATERIALToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.iNVENTARIOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.imageList1 = new System.Windows.Forms.ImageList(this.components);
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
@@ -103,22 +102,39 @@
             this.label1.Text = "GESTION DE MATERIALES";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
-            // GUARDAR
+            // imageList1
             // 
-            this.GUARDAR.BackColor = System.Drawing.Color.Chocolate;
-            this.GUARDAR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.GUARDAR.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.GUARDAR.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.GUARDAR.ImageIndex = 25;
-            this.GUARDAR.ImageList = this.imageList1;
-            this.GUARDAR.Location = new System.Drawing.Point(305, 454);
-            this.GUARDAR.Name = "GUARDAR";
-            this.GUARDAR.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
-            this.GUARDAR.Size = new System.Drawing.Size(170, 31);
-            this.GUARDAR.TabIndex = 2;
-            this.GUARDAR.Text = "GUARDAR";
-            this.GUARDAR.UseVisualStyleBackColor = false;
-            this.GUARDAR.Click += new System.EventHandler(this.GUARDAR_Click);
+            this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
+            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
+            this.imageList1.Images.SetKeyName(0, "Gemini_Generated_Image_a2rds9a2rds9a2rd.png");
+            this.imageList1.Images.SetKeyName(1, "Gemini_Generated_Image_xegf6zxegf6zxegf.png");
+            this.imageList1.Images.SetKeyName(2, "WhatsApp Image 2026-12-03 at 5.39.55 PM (3).png");
+            this.imageList1.Images.SetKeyName(3, "Gemini_Generated_Image_jdole6jdole6jdol.png");
+            this.imageList1.Images.SetKeyName(4, "Gemini_Generated_Image_ykzjmhykzjmhykzj.png");
+            this.imageList1.Images.SetKeyName(5, "WhatsApp Image 2026-12-03 at 5.39.55 PM.png");
+            this.imageList1.Images.SetKeyName(6, "WhatsApp Image 2026-12-03 at 5.41.55 PM.png");
+            this.imageList1.Images.SetKeyName(7, "WhatsApp Image 2026-12-03 at 7.34.36 PM (3).png");
+            this.imageList1.Images.SetKeyName(8, "WhatsApp Image 2026-12-03 at 7.34.36 PM (9).png");
+            this.imageList1.Images.SetKeyName(9, "WhatsApp Image 2026-12-03 at 5.40.17 PM.png");
+            this.imageList1.Images.SetKeyName(10, "WhatsApp Image 2026-12-03 at 7.34.36 PM (4).png");
+            this.imageList1.Images.SetKeyName(11, "Gemini_Generated_Image_a2rds9a2rds9a2rd.png");
+            this.imageList1.Images.SetKeyName(12, "Gemini_Generated_Image_xegf6zxegf6zxegf.png");
+            this.imageList1.Images.SetKeyName(13, "WhatsApp Image 2026-12-03 at 5.39.55 PM (3).png");
+            this.imageList1.Images.SetKeyName(14, "WhatsApp Image 2026-12-03 at 5.41.20 PM.png");
+            this.imageList1.Images.SetKeyName(15, "WhatsApp Image 2026-12-03 at 7.34.36 PM (1).png");
+            this.imageList1.Images.SetKeyName(16, "WhatsApp Image 2026-12-03 at 7.34.36 PM (7).png");
+            this.imageList1.Images.SetKeyName(17, "Gemini_Generated_Image_vtx34svtx34svtx3.png");
+            this.imageList1.Images.SetKeyName(18, "WhatsApp Image 2026-12-03 at 5.39.55 PM (1).png");
+            this.imageList1.Images.SetKeyName(19, "WhatsApp Image 2026-12-03 at 5.40.32 PM.png");
+            this.imageList1.Images.SetKeyName(20, "WhatsApp Image 2026-12-03 at 5.49.27 PM.png");
+            this.imageList1.Images.SetKeyName(21, "WhatsApp Image 2026-12-03 at 7.34.36 PM (5).png");
+            this.imageList1.Images.SetKeyName(22, "WhatsApp Image 2026-12-03 at 7.34.36 PM.png");
+            this.imageList1.Images.SetKeyName(23, "WhatsApp Image 2026-12-03 at 5.39.55 PM (2).png");
+            this.imageList1.Images.SetKeyName(24, "WhatsApp Image 2026-12-03 at 5.41.07 PM.png");
+            this.imageList1.Images.SetKeyName(25, "WhatsApp Image 2026-12-03 at 7.34.36 PM (2).png");
+            this.imageList1.Images.SetKeyName(26, "image_8fb0261e.jpg");
+            this.imageList1.Images.SetKeyName(27, "45807648-logout-sign-icon-sign-out-button.png");
+            this.imageList1.Images.SetKeyName(28, "70536702-delete-vector-pictogram-style-is-flat-graphic-symbol.png");
             // 
             // LIMPIAR
             // 
@@ -129,7 +145,7 @@
             this.LIMPIAR.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.LIMPIAR.ImageIndex = 4;
             this.LIMPIAR.ImageList = this.imageList1;
-            this.LIMPIAR.Location = new System.Drawing.Point(920, 454);
+            this.LIMPIAR.Location = new System.Drawing.Point(934, 454);
             this.LIMPIAR.Name = "LIMPIAR";
             this.LIMPIAR.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
             this.LIMPIAR.Size = new System.Drawing.Size(170, 31);
@@ -164,7 +180,7 @@
             "Caucho molido",
             "Neumatico pequeño",
             "Neumatico mediano"});
-            this.comboTIPO_MATERIAL.Location = new System.Drawing.Point(51, 323);
+            this.comboTIPO_MATERIAL.Location = new System.Drawing.Point(65, 301);
             this.comboTIPO_MATERIAL.Name = "comboTIPO_MATERIAL";
             this.comboTIPO_MATERIAL.Size = new System.Drawing.Size(152, 21);
             this.comboTIPO_MATERIAL.TabIndex = 8;
@@ -172,10 +188,11 @@
             // 
             // textCANTIDADKG
             // 
-            this.textCANTIDADKG.Location = new System.Drawing.Point(51, 270);
+            this.textCANTIDADKG.Location = new System.Drawing.Point(65, 248);
             this.textCANTIDADKG.Name = "textCANTIDADKG";
             this.textCANTIDADKG.Size = new System.Drawing.Size(152, 20);
             this.textCANTIDADKG.TabIndex = 7;
+            this.textCANTIDADKG.TextChanged += new System.EventHandler(this.textCANTIDADKG_TextChanged);
             // 
             // rbdisponible
             // 
@@ -183,7 +200,7 @@
             this.rbdisponible.BackColor = System.Drawing.Color.Transparent;
             this.rbdisponible.Checked = true;
             this.rbdisponible.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rbdisponible.Location = new System.Drawing.Point(70, 376);
+            this.rbdisponible.Location = new System.Drawing.Point(84, 354);
             this.rbdisponible.Name = "rbdisponible";
             this.rbdisponible.Size = new System.Drawing.Size(101, 21);
             this.rbdisponible.TabIndex = 10;
@@ -197,7 +214,7 @@
             this.rbenprocesso.AutoSize = true;
             this.rbenprocesso.BackColor = System.Drawing.Color.Transparent;
             this.rbenprocesso.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rbenprocesso.Location = new System.Drawing.Point(70, 394);
+            this.rbenprocesso.Location = new System.Drawing.Point(84, 372);
             this.rbenprocesso.Name = "rbenprocesso";
             this.rbenprocesso.Size = new System.Drawing.Size(105, 21);
             this.rbenprocesso.TabIndex = 11;
@@ -234,18 +251,19 @@
             this.label4.AutoSize = true;
             this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(36, 250);
+            this.label4.Location = new System.Drawing.Point(50, 228);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(107, 17);
             this.label4.TabIndex = 14;
             this.label4.Text = "CANTIDAD (KG)";
+            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // TIPO_DE_MATERIAL
             // 
             this.TIPO_DE_MATERIAL.AutoSize = true;
             this.TIPO_DE_MATERIAL.BackColor = System.Drawing.Color.Transparent;
             this.TIPO_DE_MATERIAL.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TIPO_DE_MATERIAL.Location = new System.Drawing.Point(36, 303);
+            this.TIPO_DE_MATERIAL.Location = new System.Drawing.Point(50, 281);
             this.TIPO_DE_MATERIAL.Name = "TIPO_DE_MATERIAL";
             this.TIPO_DE_MATERIAL.Size = new System.Drawing.Size(126, 17);
             this.TIPO_DE_MATERIAL.TabIndex = 15;
@@ -257,11 +275,12 @@
             this.label5.AutoSize = true;
             this.label5.BackColor = System.Drawing.Color.Transparent;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(36, 356);
+            this.label5.Location = new System.Drawing.Point(50, 334);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(58, 17);
             this.label5.TabIndex = 16;
             this.label5.Text = "ESTADO";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // combobusqueda
             // 
@@ -273,7 +292,7 @@
             "IdProveedor",
             "IdPersonal",
             "TipoMaterial"});
-            this.combobusqueda.Location = new System.Drawing.Point(264, 142);
+            this.combobusqueda.Location = new System.Drawing.Point(535, 148);
             this.combobusqueda.Name = "combobusqueda";
             this.combobusqueda.Size = new System.Drawing.Size(219, 21);
             this.combobusqueda.TabIndex = 17;
@@ -284,7 +303,7 @@
             this.label6.AutoSize = true;
             this.label6.BackColor = System.Drawing.Color.Transparent;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(167, 145);
+            this.label6.Location = new System.Drawing.Point(426, 151);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(91, 17);
             this.label6.TabIndex = 18;
@@ -294,7 +313,7 @@
             // button1
             // 
             this.button1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(635, 139);
+            this.button1.Location = new System.Drawing.Point(768, 148);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(103, 23);
             this.button1.TabIndex = 19;
@@ -304,7 +323,7 @@
             // 
             // textbusqueda
             // 
-            this.textbusqueda.Location = new System.Drawing.Point(744, 143);
+            this.textbusqueda.Location = new System.Drawing.Point(877, 148);
             this.textbusqueda.Name = "textbusqueda";
             this.textbusqueda.Size = new System.Drawing.Size(244, 20);
             this.textbusqueda.TabIndex = 20;
@@ -315,11 +334,12 @@
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(39, 431);
+            this.label7.Location = new System.Drawing.Point(53, 409);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(164, 17);
             this.label7.TabIndex = 21;
             this.label7.Text = "FECHA DE RECIBIMIENTO";
+            this.label7.Click += new System.EventHandler(this.label7_Click);
             // 
             // ACTUALIZAR
             // 
@@ -354,11 +374,12 @@
             this.label9.AutoSize = true;
             this.label9.BackColor = System.Drawing.Color.Transparent;
             this.label9.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(89, 454);
+            this.label9.Location = new System.Drawing.Point(103, 432);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(45, 17);
             this.label9.TabIndex = 24;
             this.label9.Text = "label9";
+            this.label9.Click += new System.EventHandler(this.label9_Click);
             // 
             // label10
             // 
@@ -372,7 +393,7 @@
             // 
             // textCantidadLlantas
             // 
-            this.textCantidadLlantas.Location = new System.Drawing.Point(51, 217);
+            this.textCantidadLlantas.Location = new System.Drawing.Point(65, 195);
             this.textCantidadLlantas.Name = "textCantidadLlantas";
             this.textCantidadLlantas.Size = new System.Drawing.Size(152, 20);
             this.textCantidadLlantas.TabIndex = 27;
@@ -382,7 +403,7 @@
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(36, 197);
+            this.label11.Location = new System.Drawing.Point(50, 175);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(157, 17);
             this.label11.TabIndex = 28;
@@ -434,7 +455,7 @@
             this.nUEVOMATERIALToolStripMenuItem});
             this.rEGISTROSToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("rEGISTROSToolStripMenuItem.Image")));
             this.rEGISTROSToolStripMenuItem.Name = "rEGISTROSToolStripMenuItem";
-            this.rEGISTROSToolStripMenuItem.Size = new System.Drawing.Size(94, 20);
+            this.rEGISTROSToolStripMenuItem.Size = new System.Drawing.Size(93, 20);
             this.rEGISTROSToolStripMenuItem.Text = "REGISTROS";
             // 
             // nUEVOPROVEEDORToolStripMenuItem
@@ -458,43 +479,9 @@
             // 
             this.iNVENTARIOToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("iNVENTARIOToolStripMenuItem.Image")));
             this.iNVENTARIOToolStripMenuItem.Name = "iNVENTARIOToolStripMenuItem";
-            this.iNVENTARIOToolStripMenuItem.Size = new System.Drawing.Size(102, 20);
+            this.iNVENTARIOToolStripMenuItem.Size = new System.Drawing.Size(101, 20);
             this.iNVENTARIOToolStripMenuItem.Text = "INVENTARIO";
             this.iNVENTARIOToolStripMenuItem.Click += new System.EventHandler(this.iNVENTARIOToolStripMenuItem_Click);
-            // 
-            // imageList1
-            // 
-            this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
-            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
-            this.imageList1.Images.SetKeyName(0, "Gemini_Generated_Image_a2rds9a2rds9a2rd.png");
-            this.imageList1.Images.SetKeyName(1, "Gemini_Generated_Image_xegf6zxegf6zxegf.png");
-            this.imageList1.Images.SetKeyName(2, "WhatsApp Image 2026-12-03 at 5.39.55 PM (3).png");
-            this.imageList1.Images.SetKeyName(3, "Gemini_Generated_Image_jdole6jdole6jdol.png");
-            this.imageList1.Images.SetKeyName(4, "Gemini_Generated_Image_ykzjmhykzjmhykzj.png");
-            this.imageList1.Images.SetKeyName(5, "WhatsApp Image 2026-12-03 at 5.39.55 PM.png");
-            this.imageList1.Images.SetKeyName(6, "WhatsApp Image 2026-12-03 at 5.41.55 PM.png");
-            this.imageList1.Images.SetKeyName(7, "WhatsApp Image 2026-12-03 at 7.34.36 PM (3).png");
-            this.imageList1.Images.SetKeyName(8, "WhatsApp Image 2026-12-03 at 7.34.36 PM (9).png");
-            this.imageList1.Images.SetKeyName(9, "WhatsApp Image 2026-12-03 at 5.40.17 PM.png");
-            this.imageList1.Images.SetKeyName(10, "WhatsApp Image 2026-12-03 at 7.34.36 PM (4).png");
-            this.imageList1.Images.SetKeyName(11, "Gemini_Generated_Image_a2rds9a2rds9a2rd.png");
-            this.imageList1.Images.SetKeyName(12, "Gemini_Generated_Image_xegf6zxegf6zxegf.png");
-            this.imageList1.Images.SetKeyName(13, "WhatsApp Image 2026-12-03 at 5.39.55 PM (3).png");
-            this.imageList1.Images.SetKeyName(14, "WhatsApp Image 2026-12-03 at 5.41.20 PM.png");
-            this.imageList1.Images.SetKeyName(15, "WhatsApp Image 2026-12-03 at 7.34.36 PM (1).png");
-            this.imageList1.Images.SetKeyName(16, "WhatsApp Image 2026-12-03 at 7.34.36 PM (7).png");
-            this.imageList1.Images.SetKeyName(17, "Gemini_Generated_Image_vtx34svtx34svtx3.png");
-            this.imageList1.Images.SetKeyName(18, "WhatsApp Image 2026-12-03 at 5.39.55 PM (1).png");
-            this.imageList1.Images.SetKeyName(19, "WhatsApp Image 2026-12-03 at 5.40.32 PM.png");
-            this.imageList1.Images.SetKeyName(20, "WhatsApp Image 2026-12-03 at 5.49.27 PM.png");
-            this.imageList1.Images.SetKeyName(21, "WhatsApp Image 2026-12-03 at 7.34.36 PM (5).png");
-            this.imageList1.Images.SetKeyName(22, "WhatsApp Image 2026-12-03 at 7.34.36 PM.png");
-            this.imageList1.Images.SetKeyName(23, "WhatsApp Image 2026-12-03 at 5.39.55 PM (2).png");
-            this.imageList1.Images.SetKeyName(24, "WhatsApp Image 2026-12-03 at 5.41.07 PM.png");
-            this.imageList1.Images.SetKeyName(25, "WhatsApp Image 2026-12-03 at 7.34.36 PM (2).png");
-            this.imageList1.Images.SetKeyName(26, "image_8fb0261e.jpg");
-            this.imageList1.Images.SetKeyName(27, "45807648-logout-sign-icon-sign-out-button.png");
-            this.imageList1.Images.SetKeyName(28, "70536702-delete-vector-pictogram-style-is-flat-graphic-symbol.png");
             // 
             // pictureBox2
             // 
@@ -539,12 +526,13 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(-14, -56);
+            this.pictureBox1.Location = new System.Drawing.Point(0, -78);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(1201, 587);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 36;
             this.pictureBox1.TabStop = false;
+            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
             // 
             // MATERIAL
             // 
@@ -579,7 +567,6 @@
             this.Controls.Add(this.textCANTIDADKG);
             this.Controls.Add(this.ELIMINAR);
             this.Controls.Add(this.LIMPIAR);
-            this.Controls.Add(this.GUARDAR);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.DGBMATERIAL);
             this.Controls.Add(this.menuStrip1);
@@ -605,7 +592,6 @@
 
         private System.Windows.Forms.DataGridView DGBMATERIAL;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button GUARDAR;
         private System.Windows.Forms.Button LIMPIAR;
         private System.Windows.Forms.Button ELIMINAR;
         private System.Windows.Forms.ComboBox comboTIPO_MATERIAL;

@@ -34,8 +34,8 @@ namespace MAMUT
             {
                 contadores.admin_activo = false;
             }
+            
         }
-
         private void cERRARSESIONToolStripMenuItem_Click(object sender, EventArgs e)
         {
             LOGIN login = new LOGIN();
@@ -51,14 +51,13 @@ namespace MAMUT
 
         private void btnMATERIAL_Click(object sender, EventArgs e)
         {
-            MATERIAL material = new MATERIAL();
-            material.ShowDialog();
+            REGISTRO_MATERIAL registro_material = new REGISTRO_MATERIAL();
+            registro_material.ShowDialog();
         }
 
         private void btnLOTES_CAUCHO_Click(object sender, EventArgs e)
         {
-            LOTES_DE_CAUCHO lotes = new LOTES_DE_CAUCHO();
-            lotes.ShowDialog();
+           
         }
     
         private void gESTIONDEREPORTESToolStripMenuItem_Click(object sender, EventArgs e)
@@ -69,8 +68,8 @@ namespace MAMUT
         }
         private void PROVEEDOR_Click(object sender, EventArgs e)
         {
-            PROVEEDORES gest_proveedores = new PROVEEDORES();
-            gest_proveedores.ShowDialog();
+            REGISTRO_NUEVO_PROVEEDOR newprov = new REGISTRO_NUEVO_PROVEEDOR();
+            newprov.ShowDialog();
         }
 
         private void gESTIONDEMOVIMIENTOSToolStripMenuItem_Click(object sender, EventArgs e)
@@ -101,8 +100,7 @@ namespace MAMUT
 
         private void button2_Click(object sender, EventArgs e)
         {
-            USUARIOS usuarios = new USUARIOS();
-            usuarios.ShowDialog();
+            
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -207,6 +205,30 @@ namespace MAMUT
         private void label3_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            ALMACEN almacen = new ALMACEN();
+            almacen.ShowDialog();
+        }
+
+        private void pROVEEDORToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            PROVEEDORES gest_proveedores = new PROVEEDORES();
+            gest_proveedores.ShowDialog();
+        }
+
+        private void lOTESDECAUDHOToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            LOTES_DE_CAUCHO lotes = new LOTES_DE_CAUCHO();
+            lotes.ShowDialog();
+        }
+
+        private void mATERIALToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MATERIAL material = new MATERIAL();
+            material.ShowDialog();
         }
     }
 }

@@ -52,7 +52,7 @@ namespace MAMUT
             CargarUltimoIdProveedor();
         }
 
-        private void CargarUltimoIdProveedor()
+        public void CargarUltimoIdProveedor()
         {
            
             
@@ -85,6 +85,8 @@ namespace MAMUT
                 MessageBox.Show("Error al obtener el ID de proveedor: " + ex.Message);
             }
         }
+
+
         private void label1_Click(object sender, EventArgs e)
         {
 
@@ -256,6 +258,7 @@ namespace MAMUT
 
         private void btnactualizar_Click(object sender, EventArgs e)
         {
+            int idPersonal, idProveedor;
             try
             {
                 if (DGBMATERIAL.SelectedRows.Count > 0)
@@ -268,27 +271,21 @@ namespace MAMUT
                         return;
                     }
 
-                    if (!int.TryParse(label10.Text, out int idProveedor) ||
-                        !int.TryParse(contadores.id, out int idPersonal))
-                    {
-                        MessageBox.Show("El ID de proveedor o de personal no tiene un formato numérico válido.");
-                        return;
-                    }
+                   
+
+                    idProveedor = int.Parse(label10.Text);
+                    idPersonal = int.Parse(contadores.id);
+                       
+                   
 
                     int idSeleccionado = Convert.ToInt32(DGBMATERIAL.SelectedRows[0].Cells["IdMaterial"].Value);
 
                     
                     object idAlmacenParam = DBNull.Value;
-                    if (int.TryParse(labelALmacen.Text, out int idAlm) && idAlm > 0)
-                    {
-                        idAlmacenParam = idAlm;
-                    }
-                    else if (contadores.idAlmacen > 0)
-                    {
-                        idAlmacenParam = contadores.idAlmacen;
-                    }
 
-                    
+                    idAlmacenParam = contadores.idAlmacen; 
+
+
                     DateTime fechaRecep = DateTime.TryParse(contadores.fecha, out DateTime f) ? f : DateTime.Now;
 
                     using (SqlConnection conexion = ConexionBD.Conectar())
@@ -309,7 +306,7 @@ namespace MAMUT
                         {
                             cmd.Parameters.AddWithValue("@idProv", idProveedor);
                             cmd.Parameters.AddWithValue("@idPers", idPersonal);
-                            cmd.Parameters.AddWithValue("@idAlm", idAlmacenParam); // 2. Parámetro agregado
+                            cmd.Parameters.AddWithValue("@idAlm", idAlmacenParam); 
                             cmd.Parameters.AddWithValue("@cantLlantas", cantLlantas);
                             cmd.Parameters.AddWithValue("@tipo", comboTIPO_MATERIAL.Text);
                             cmd.Parameters.AddWithValue("@estado", rbdisponible.Checked ? "Disponible" : "En proceso");
@@ -391,6 +388,36 @@ namespace MAMUT
         }
 
         private void label11_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textCANTIDADKG_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label9_Click(object sender, EventArgs e)
         {
 
         }
