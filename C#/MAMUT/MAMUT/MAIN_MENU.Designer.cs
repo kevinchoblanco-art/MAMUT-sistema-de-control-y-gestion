@@ -36,13 +36,6 @@
             this.iNICIOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.cERRARSESIONToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.sALIRToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aYUDAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.aCERCADEToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.qUEESUNMOVIMIENTOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.lOSREPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.btnMATERIAL = new System.Windows.Forms.Button();
             this.btnLOTES_CAUCHO = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
@@ -132,14 +125,13 @@
             this.menuStrip1.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.iNICIOToolStripMenuItem,
-            this.aYUDAToolStripMenuItem});
+            this.iNICIOToolStripMenuItem});
             this.menuStrip1.LayoutStyle = System.Windows.Forms.ToolStripLayoutStyle.Flow;
             this.menuStrip1.Location = new System.Drawing.Point(330, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Padding = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.menuStrip1.RenderMode = System.Windows.Forms.ToolStripRenderMode.System;
-            this.menuStrip1.Size = new System.Drawing.Size(202, 33);
+            this.menuStrip1.Size = new System.Drawing.Size(95, 33);
             this.menuStrip1.TabIndex = 4;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -175,70 +167,6 @@
             this.sALIRToolStripMenuItem.Size = new System.Drawing.Size(229, 30);
             this.sALIRToolStripMenuItem.Text = "SALIR";
             this.sALIRToolStripMenuItem.Click += new System.EventHandler(this.sALIRToolStripMenuItem_Click);
-            // 
-            // aYUDAToolStripMenuItem
-            // 
-            this.aYUDAToolStripMenuItem.BackColor = System.Drawing.Color.White;
-            this.aYUDAToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.aCERCADEToolStripMenuItem,
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem});
-            this.aYUDAToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("aYUDAToolStripMenuItem.Image")));
-            this.aYUDAToolStripMenuItem.Name = "aYUDAToolStripMenuItem";
-            this.aYUDAToolStripMenuItem.Size = new System.Drawing.Size(107, 29);
-            this.aYUDAToolStripMenuItem.Text = "AYUDA";
-            // 
-            // aCERCADEToolStripMenuItem
-            // 
-            this.aCERCADEToolStripMenuItem.BackColor = System.Drawing.Color.Silver;
-            this.aCERCADEToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem,
-            this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem,
-            this.qUEESUNMOVIMIENTOToolStripMenuItem,
-            this.lOSREPORTESToolStripMenuItem});
-            this.aCERCADEToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("aCERCADEToolStripMenuItem.Image")));
-            this.aCERCADEToolStripMenuItem.Name = "aCERCADEToolStripMenuItem";
-            this.aCERCADEToolStripMenuItem.Size = new System.Drawing.Size(366, 30);
-            this.aCERCADEToolStripMenuItem.Text = "ACERCA DE ";
-            // 
-            // cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem
-            // 
-            this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem.Image")));
-            this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem.Name = "cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem";
-            this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem.Size = new System.Drawing.Size(402, 30);
-            this.cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem.Text = "COMO AGREGAR NUEVO USUSARIO";
-            // 
-            // cOMOCAMBIARMICONTRASEÑAToolStripMenuItem
-            // 
-            this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("cOMOCAMBIARMICONTRASEÑAToolStripMenuItem.Image")));
-            this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem.Name = "cOMOCAMBIARMICONTRASEÑAToolStripMenuItem";
-            this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem.Size = new System.Drawing.Size(402, 30);
-            this.cOMOCAMBIARMICONTRASEÑAToolStripMenuItem.Text = "COMO CAMBIAR MI CONTRASEÑA";
-            // 
-            // qUEESUNMOVIMIENTOToolStripMenuItem
-            // 
-            this.qUEESUNMOVIMIENTOToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.qUEESUNMOVIMIENTOToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("qUEESUNMOVIMIENTOToolStripMenuItem.Image")));
-            this.qUEESUNMOVIMIENTOToolStripMenuItem.Name = "qUEESUNMOVIMIENTOToolStripMenuItem";
-            this.qUEESUNMOVIMIENTOToolStripMenuItem.Size = new System.Drawing.Size(402, 30);
-            this.qUEESUNMOVIMIENTOToolStripMenuItem.Text = "QUE ES UN MOVIMIENTO";
-            // 
-            // lOSREPORTESToolStripMenuItem
-            // 
-            this.lOSREPORTESToolStripMenuItem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.lOSREPORTESToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("lOSREPORTESToolStripMenuItem.Image")));
-            this.lOSREPORTESToolStripMenuItem.Name = "lOSREPORTESToolStripMenuItem";
-            this.lOSREPORTESToolStripMenuItem.Size = new System.Drawing.Size(402, 30);
-            this.lOSREPORTESToolStripMenuItem.Text = "LOS REPORTES";
-            // 
-            // rEPORTARERRORDELSISTEMAToolStripMenuItem
-            // 
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.BackColor = System.Drawing.Color.Silver;
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("rEPORTARERRORDELSISTEMAToolStripMenuItem.Image")));
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Name = "rEPORTARERRORDELSISTEMAToolStripMenuItem";
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Size = new System.Drawing.Size(366, 30);
-            this.rEPORTARERRORDELSISTEMAToolStripMenuItem.Text = "REPORTAR ERROR DEL SISTEMA";
             // 
             // btnMATERIAL
             // 
@@ -823,14 +751,8 @@
         private System.Windows.Forms.ToolStripMenuItem iNICIOToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem cERRARSESIONToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem sALIRToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem aYUDAToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem aCERCADEToolStripMenuItem;
         private System.Windows.Forms.Button btnMATERIAL;
         private System.Windows.Forms.Button btnLOTES_CAUCHO;
-        private System.Windows.Forms.ToolStripMenuItem cOMOAGREGARNUEVOUSUSARIOToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem cOMOCAMBIARMICONTRASEÑAToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem qUEESUNMOVIMIENTOToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem lOSREPORTESToolStripMenuItem;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
@@ -844,7 +766,6 @@
         private System.Windows.Forms.Label apellidoM;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Button PROVEEDOR;
-        private System.Windows.Forms.ToolStripMenuItem rEPORTARERRORDELSISTEMAToolStripMenuItem;
         private System.Windows.Forms.PictureBox pictureBox3;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.PictureBox pictureBox2;
