@@ -57,7 +57,7 @@ namespace MAMUT
 
         private void btnLOTES_CAUCHO_Click(object sender, EventArgs e)
         {
-           
+            
         }
     
         private void gESTIONDEREPORTESToolStripMenuItem_Click(object sender, EventArgs e)
@@ -235,6 +235,12 @@ namespace MAMUT
         {
             ALMACEN almacen = new ALMACEN();
             almacen.ShowDialog();
+        }
+
+        private void lOTESDECAUDHOToolStripMenuItem_Click_1(object sender, EventArgs e)
+        {
+            LOTES_DE_CAUCHO lotes = new LOTES_DE_CAUCHO(); 
+            lotes.ShowDialog();
         }
     }
 }

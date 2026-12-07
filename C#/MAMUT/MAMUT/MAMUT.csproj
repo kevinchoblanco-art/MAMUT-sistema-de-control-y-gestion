@@ -169,6 +169,12 @@
     <Compile Include="ALMACEN.Designer.cs">
       <DependentUpon>ALMACEN.cs</DependentUpon>
     </Compile>
+    <Compile Include="REGISTRO_LOTE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REGISTRO_LOTE.Designer.cs">
+      <DependentUpon>REGISTRO_LOTE.cs</DependentUpon>
+    </Compile>
     <Compile Include="REGISTRO_MATERIAL.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -276,6 +282,9 @@
     </Compile>
     <EmbeddedResource Include="PROVEEDORES.resx">
       <DependentUpon>PROVEEDORES.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REGISTRO_LOTE.resx">
+      <DependentUpon>REGISTRO_LOTE.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="REGISTRO_NUEVO_PERSONAL.resx">
       <DependentUpon>REGISTRO_NUEVO_PERSONAL.cs</DependentUpon>

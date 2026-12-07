@@ -72,8 +72,8 @@
             this.pROVEEDORToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lOTESDECAUDHOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.uSUARIOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.rEPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mOVIMIENTOSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.rEPORTESToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
             this.pictureBox7 = new System.Windows.Forms.PictureBox();
             this.pictureBox8 = new System.Windows.Forms.PictureBox();
@@ -584,6 +584,7 @@
             this.lOTESDECAUDHOToolStripMenuItem.Name = "lOTESDECAUDHOToolStripMenuItem";
             this.lOTESDECAUDHOToolStripMenuItem.Size = new System.Drawing.Size(247, 36);
             this.lOTESDECAUDHOToolStripMenuItem.Text = "LOTES DE CAUCHO";
+            this.lOTESDECAUDHOToolStripMenuItem.Click += new System.EventHandler(this.lOTESDECAUDHOToolStripMenuItem_Click_1);
             // 
             // uSUARIOSToolStripMenuItem
             // 
@@ -594,15 +595,6 @@
             this.uSUARIOSToolStripMenuItem.Text = "USUARIOS";
             this.uSUARIOSToolStripMenuItem.Click += new System.EventHandler(this.uSUARIOSToolStripMenuItem_Click);
             // 
-            // rEPORTESToolStripMenuItem
-            // 
-            this.rEPORTESToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI Black", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rEPORTESToolStripMenuItem.ForeColor = System.Drawing.Color.White;
-            this.rEPORTESToolStripMenuItem.Name = "rEPORTESToolStripMenuItem";
-            this.rEPORTESToolStripMenuItem.Size = new System.Drawing.Size(147, 36);
-            this.rEPORTESToolStripMenuItem.Text = "REPORTES";
-            this.rEPORTESToolStripMenuItem.Click += new System.EventHandler(this.rEPORTESToolStripMenuItem_Click);
-            // 
             // mOVIMIENTOSToolStripMenuItem
             // 
             this.mOVIMIENTOSToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI Black", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -611,6 +603,15 @@
             this.mOVIMIENTOSToolStripMenuItem.Size = new System.Drawing.Size(204, 36);
             this.mOVIMIENTOSToolStripMenuItem.Text = "MOVIMIENTOS";
             this.mOVIMIENTOSToolStripMenuItem.Click += new System.EventHandler(this.mOVIMIENTOSToolStripMenuItem_Click);
+            // 
+            // rEPORTESToolStripMenuItem
+            // 
+            this.rEPORTESToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI Black", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rEPORTESToolStripMenuItem.ForeColor = System.Drawing.Color.White;
+            this.rEPORTESToolStripMenuItem.Name = "rEPORTESToolStripMenuItem";
+            this.rEPORTESToolStripMenuItem.Size = new System.Drawing.Size(147, 36);
+            this.rEPORTESToolStripMenuItem.Text = "REPORTES";
+            this.rEPORTESToolStripMenuItem.Click += new System.EventHandler(this.rEPORTESToolStripMenuItem_Click);
             // 
             // imageList1
             // 
