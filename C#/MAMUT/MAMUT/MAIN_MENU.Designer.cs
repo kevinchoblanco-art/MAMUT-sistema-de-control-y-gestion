@@ -247,7 +247,7 @@
             // 
             this.usuario.AutoSize = true;
             this.usuario.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.usuario.Location = new System.Drawing.Point(1150, 118);
+            this.usuario.Location = new System.Drawing.Point(1133, 118);
             this.usuario.Name = "usuario";
             this.usuario.Size = new System.Drawing.Size(54, 17);
             this.usuario.TabIndex = 15;
@@ -258,7 +258,7 @@
             // 
             this.apellidoP.AutoSize = true;
             this.apellidoP.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.apellidoP.Location = new System.Drawing.Point(1150, 168);
+            this.apellidoP.Location = new System.Drawing.Point(1133, 168);
             this.apellidoP.Name = "apellidoP";
             this.apellidoP.Size = new System.Drawing.Size(70, 17);
             this.apellidoP.TabIndex = 16;
@@ -269,7 +269,7 @@
             // 
             this.nombre.AutoSize = true;
             this.nombre.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.nombre.Location = new System.Drawing.Point(1150, 144);
+            this.nombre.Location = new System.Drawing.Point(1133, 144);
             this.nombre.Name = "nombre";
             this.nombre.Size = new System.Drawing.Size(56, 17);
             this.nombre.TabIndex = 17;
@@ -280,7 +280,7 @@
             // 
             this.cargo.AutoSize = true;
             this.cargo.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cargo.Location = new System.Drawing.Point(1150, 228);
+            this.cargo.Location = new System.Drawing.Point(1133, 228);
             this.cargo.Name = "cargo";
             this.cargo.Size = new System.Drawing.Size(42, 17);
             this.cargo.TabIndex = 18;
@@ -313,7 +313,7 @@
             // 
             this.apellidoM.AutoSize = true;
             this.apellidoM.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.apellidoM.Location = new System.Drawing.Point(1150, 199);
+            this.apellidoM.Location = new System.Drawing.Point(1133, 199);
             this.apellidoM.Name = "apellidoM";
             this.apellidoM.Size = new System.Drawing.Size(74, 17);
             this.apellidoM.TabIndex = 22;
@@ -678,7 +678,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1306, 635);
+            this.ClientSize = new System.Drawing.Size(1284, 635);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.pictureBox12);
             this.Controls.Add(this.label1);

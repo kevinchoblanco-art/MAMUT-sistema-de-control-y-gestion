@@ -145,7 +145,7 @@
             this.LIMPIAR.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.LIMPIAR.ImageIndex = 4;
             this.LIMPIAR.ImageList = this.imageList1;
-            this.LIMPIAR.Location = new System.Drawing.Point(934, 454);
+            this.LIMPIAR.Location = new System.Drawing.Point(868, 454);
             this.LIMPIAR.Name = "LIMPIAR";
             this.LIMPIAR.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
             this.LIMPIAR.Size = new System.Drawing.Size(170, 31);
@@ -162,7 +162,7 @@
             this.ELIMINAR.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.ELIMINAR.ImageIndex = 28;
             this.ELIMINAR.ImageList = this.imageList1;
-            this.ELIMINAR.Location = new System.Drawing.Point(506, 454);
+            this.ELIMINAR.Location = new System.Drawing.Point(372, 454);
             this.ELIMINAR.Name = "ELIMINAR";
             this.ELIMINAR.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
             this.ELIMINAR.Size = new System.Drawing.Size(170, 31);
@@ -350,7 +350,7 @@
             this.ACTUALIZAR.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.ACTUALIZAR.ImageIndex = 24;
             this.ACTUALIZAR.ImageList = this.imageList1;
-            this.ACTUALIZAR.Location = new System.Drawing.Point(710, 454);
+            this.ACTUALIZAR.Location = new System.Drawing.Point(628, 454);
             this.ACTUALIZAR.Name = "ACTUALIZAR";
             this.ACTUALIZAR.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
             this.ACTUALIZAR.Size = new System.Drawing.Size(170, 31);
@@ -443,7 +443,7 @@
             this.menuStrip1.LayoutStyle = System.Windows.Forms.ToolStripLayoutStyle.HorizontalStackWithOverflow;
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(1133, 24);
+            this.menuStrip1.Size = new System.Drawing.Size(1134, 24);
             this.menuStrip1.TabIndex = 40;
             this.menuStrip1.Text = "menuStrip1";
             this.menuStrip1.ItemClicked += new System.Windows.Forms.ToolStripItemClickedEventHandler(this.menuStrip1_ItemClicked);
@@ -455,7 +455,7 @@
             this.nUEVOMATERIALToolStripMenuItem});
             this.rEGISTROSToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("rEGISTROSToolStripMenuItem.Image")));
             this.rEGISTROSToolStripMenuItem.Name = "rEGISTROSToolStripMenuItem";
-            this.rEGISTROSToolStripMenuItem.Size = new System.Drawing.Size(93, 20);
+            this.rEGISTROSToolStripMenuItem.Size = new System.Drawing.Size(94, 20);
             this.rEGISTROSToolStripMenuItem.Text = "REGISTROS";
             // 
             // nUEVOPROVEEDORToolStripMenuItem
@@ -479,7 +479,7 @@
             // 
             this.iNVENTARIOToolStripMenuItem.Image = ((System.Drawing.Image)(resources.GetObject("iNVENTARIOToolStripMenuItem.Image")));
             this.iNVENTARIOToolStripMenuItem.Name = "iNVENTARIOToolStripMenuItem";
-            this.iNVENTARIOToolStripMenuItem.Size = new System.Drawing.Size(101, 20);
+            this.iNVENTARIOToolStripMenuItem.Size = new System.Drawing.Size(102, 20);
             this.iNVENTARIOToolStripMenuItem.Text = "INVENTARIO";
             this.iNVENTARIOToolStripMenuItem.Click += new System.EventHandler(this.iNVENTARIOToolStripMenuItem_Click);
             // 
@@ -538,7 +538,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1133, 497);
+            this.ClientSize = new System.Drawing.Size(1134, 501);
             this.Controls.Add(this.pictureBox5);
             this.Controls.Add(this.pictureBox4);
             this.Controls.Add(this.pictureBox3);
@@ -571,9 +571,12 @@
             this.Controls.Add(this.DGBMATERIAL);
             this.Controls.Add(this.menuStrip1);
             this.Controls.Add(this.pictureBox1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MainMenuStrip = this.menuStrip1;
+            this.MaximizeBox = false;
             this.Name = "MATERIAL";
-            this.Text = "MATERIAL";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "GESTION DE MATERIAL";
             this.Load += new System.EventHandler(this.MATERIAL_Load);
             ((System.ComponentModel.ISupportInitialize)(this.DGBMATERIAL)).EndInit();
             this.menuStrip1.ResumeLayout(false);
