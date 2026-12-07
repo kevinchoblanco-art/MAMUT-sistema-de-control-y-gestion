@@ -46,8 +46,8 @@
             this.USERREPO = new System.Windows.Forms.Label();
             this.FECHAREPO = new System.Windows.Forms.Label();
             this.GUARDARREPO = new System.Windows.Forms.Button();
-            this.salir = new System.Windows.Forms.Button();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.salir = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -57,13 +57,13 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI Black", 26.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Segoe UI Black", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Chocolate;
-            this.label1.Location = new System.Drawing.Point(105, 27);
+            this.label1.Location = new System.Drawing.Point(90, 34);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(313, 47);
+            this.label1.Size = new System.Drawing.Size(393, 40);
             this.label1.TabIndex = 0;
-            this.label1.Text = "NUEVO REPORTE";
+            this.label1.Text = "REPORTAR OBSERVACION";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // reporte1
@@ -212,8 +212,8 @@
             // 
             // GUARDARREPO
             // 
+            this.GUARDARREPO.AllowDrop = true;
             this.GUARDARREPO.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.GUARDARREPO.Enabled = false;
             this.GUARDARREPO.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.GUARDARREPO.FlatAppearance.BorderSize = 2;
             this.GUARDARREPO.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -222,34 +222,13 @@
             this.GUARDARREPO.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.GUARDARREPO.ImageIndex = 17;
             this.GUARDARREPO.ImageList = this.imageList1;
-            this.GUARDARREPO.Location = new System.Drawing.Point(266, 435);
+            this.GUARDARREPO.Location = new System.Drawing.Point(265, 435);
             this.GUARDARREPO.Name = "GUARDARREPO";
             this.GUARDARREPO.Size = new System.Drawing.Size(208, 43);
             this.GUARDARREPO.TabIndex = 18;
             this.GUARDARREPO.Text = "GUARDAR REPORTE";
-            this.GUARDARREPO.UseCompatibleTextRendering = true;
-            this.GUARDARREPO.UseVisualStyleBackColor = false;
+            this.GUARDARREPO.UseVisualStyleBackColor = true;
             this.GUARDARREPO.Click += new System.EventHandler(this.GUARDARREPO_Click);
-            // 
-            // salir
-            // 
-            this.salir.BackColor = System.Drawing.Color.Chocolate;
-            this.salir.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.salir.FlatAppearance.BorderSize = 2;
-            this.salir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.salir.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.salir.ForeColor = System.Drawing.Color.SeaShell;
-            this.salir.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.salir.ImageIndex = 27;
-            this.salir.ImageList = this.imageList1;
-            this.salir.Location = new System.Drawing.Point(55, 435);
-            this.salir.Name = "salir";
-            this.salir.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
-            this.salir.Size = new System.Drawing.Size(181, 43);
-            this.salir.TabIndex = 19;
-            this.salir.Text = "SALIR";
-            this.salir.UseVisualStyleBackColor = false;
-            this.salir.Click += new System.EventHandler(this.salir_Click);
             // 
             // imageList1
             // 
@@ -283,6 +262,26 @@
             this.imageList1.Images.SetKeyName(25, "WhatsApp Image 2026-12-03 at 7.34.36 PM (2).png");
             this.imageList1.Images.SetKeyName(26, "image_8fb0261e.jpg");
             this.imageList1.Images.SetKeyName(27, "45807648-logout-sign-icon-sign-out-button.png");
+            // 
+            // salir
+            // 
+            this.salir.BackColor = System.Drawing.Color.Chocolate;
+            this.salir.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.salir.FlatAppearance.BorderSize = 2;
+            this.salir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.salir.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.salir.ForeColor = System.Drawing.Color.SeaShell;
+            this.salir.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.salir.ImageIndex = 27;
+            this.salir.ImageList = this.imageList1;
+            this.salir.Location = new System.Drawing.Point(55, 435);
+            this.salir.Name = "salir";
+            this.salir.Padding = new System.Windows.Forms.Padding(15, 0, 0, 0);
+            this.salir.Size = new System.Drawing.Size(181, 43);
+            this.salir.TabIndex = 19;
+            this.salir.Text = "SALIR";
+            this.salir.UseVisualStyleBackColor = false;
+            this.salir.Click += new System.EventHandler(this.salir_Click);
             // 
             // pictureBox1
             // 

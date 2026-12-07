@@ -57,7 +57,8 @@ namespace MAMUT
 
         private void btnLOTES_CAUCHO_Click(object sender, EventArgs e)
         {
-            
+            REGISTRO_LOTE newlote = new REGISTRO_LOTE();
+            newlote.ShowDialog();
         }
     
         private void gESTIONDEREPORTESToolStripMenuItem_Click(object sender, EventArgs e)
@@ -100,13 +101,14 @@ namespace MAMUT
 
         private void button2_Click(object sender, EventArgs e)
         {
-            
+            REGISTRO_NUEVO_PERSONAL newperson = new REGISTRO_NUEVO_PERSONAL();
+            newperson.ShowDialog();
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-            REPORTAR report = new REPORTAR();
-            report.ShowDialog();
+            REPORTAR newreport = new REPORTAR();
+            newreport.ShowDialog();
         }
 
         private void pictureBox7_Click(object sender, EventArgs e)

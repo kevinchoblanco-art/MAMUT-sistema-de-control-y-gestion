@@ -30,7 +30,7 @@ namespace MAMUT
                 }
 
                 string idLote = textID_Lote.Text.Trim();
-                int idAlmacen = int.Parse(lblIdAlmacen.Text.Trim());
+                int idAlmacen = int.Parse(comboAlmacen.Text.Trim());
                 decimal pesoKg = decimal.Parse(textPeso.Text.Trim());
                 decimal capacidadMax = decimal.Parse(textCapacidad.Text.Trim());
                 decimal disponible = string.IsNullOrWhiteSpace(textDisponible.Text)
@@ -67,10 +67,11 @@ namespace MAMUT
                         cmd.ExecuteNonQuery();
                     }
                 }
+                int id = int.Parse(contadores.id);
 
                 MovimientoService.RegistrarMovimientoSilencioso(
                     idLote: idLote,
-                    idPersonal: _idPersonalActual,
+                    idPersonal: id,
                     cantidadMovida: pesoKg,
                     fechaMovimiento: DateTime.Now,
                     tipoMovimiento: "Ingreso"
@@ -96,7 +97,22 @@ namespace MAMUT
 
         private void button5_Click(object sender, EventArgs e)
         {
+            LimpiarCampos();
+        }
+        private void LimpiarCampos()
+        {
+            textID_Lote.Clear();
+            textPeso.Clear();
+            textCapacidad.Clear();
+            textDisponible.Clear();
+            comboEstado.SelectedIndex = -1;
+            comboCalidad.SelectedIndex = -1;
+            textID_Lote.Focus();
+        }
 
+        private void Listar_lotes()
+        {
+         
         }
     }
 }
