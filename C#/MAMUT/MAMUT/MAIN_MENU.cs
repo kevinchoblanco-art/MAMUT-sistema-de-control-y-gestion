@@ -244,5 +244,11 @@ namespace MAMUT
             LOTES_DE_CAUCHO lotes = new LOTES_DE_CAUCHO(); 
             lotes.ShowDialog();
         }
+
+        private void pROVEEDORToolStripMenuItem_Click_1(object sender, EventArgs e)
+        {
+            PROVEEDORES gestprov = new PROVEEDORES();
+            gestprov.ShowDialog();
+        }
     }
 }

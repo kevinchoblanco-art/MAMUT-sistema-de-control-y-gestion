@@ -114,5 +114,10 @@ namespace MAMUT
         {
          
         }
+
+        private void REGISTRO_LOTE_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
