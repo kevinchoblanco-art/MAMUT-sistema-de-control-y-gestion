@@ -100,7 +100,8 @@ namespace MAMUT
 
         private void button2_Click(object sender, EventArgs e)
         {
-            
+            REGISTRO_NUEVO_PERSONAL NEWPERSON = new REGISTRO_NUEVO_PERSONAL();
+            NEWPERSON.ShowDialog();
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -235,6 +236,11 @@ namespace MAMUT
         {
             ALMACEN almacen = new ALMACEN();
             almacen.ShowDialog();
+        }
+
+        private void lOTESDECAUDHOToolStripMenuItem_Click_1(object sender, EventArgs e)
+        {
+
         }
     }
 }
